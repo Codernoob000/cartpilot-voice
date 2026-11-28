@@ -23,18 +23,33 @@ if (existsSync(envFile)) {
 const env = (k) => (process.env[k] || "").trim() || undefined;
 
 const PORT = Number(env("PORT") || 8787);
+// Gnani Vachana platform (docs.gnani.ai): one key for Prisma STT and Timbre TTS,
+// sent in the X-API-Key-ID header.
 const GNANI_API_KEY = env("GNANI_API_KEY");
-const GNANI_STT_URL = env("GNANI_STT_URL");     // from Gnani Prisma docs — confirm at Sync 1
-const TIMBRE_API_KEY = env("TIMBRE_API_KEY");
-const TIMBRE_TTS_URL = env("TIMBRE_TTS_URL");   // from Gnani Timbre docs — confirm at Sync 1
+const GNANI_STT_URL = env("GNANI_STT_URL") || "https://api.vachana.ai/stt/v3";
+const GNANI_STT_MODEL = env("GNANI_STT_MODEL") || "prisma-v3.0";
+// Prisma v3.0 takes 1–4 comma-separated codes, so mixed English/Hindi/Telugu lists work.
+const GNANI_LANGUAGE = env("GNANI_LANGUAGE") || "en-IN,hi-IN,te-IN";
+const TIMBRE_API_KEY = env("TIMBRE_API_KEY") || GNANI_API_KEY;
+const TIMBRE_TTS_URL = env("TIMBRE_TTS_URL") || "https://api.vachana.ai/api/v1/tts/inference";
+const TIMBRE_MODEL = env("TIMBRE_MODEL") || "timbre-v2.5";
+const TIMBRE_VOICE = env("TIMBRE_VOICE") || "Nalini";        // case-sensitive, per-model catalog
+const TIMBRE_LANGUAGE = env("TIMBRE_LANGUAGE") || "en-IN";
 const GEMINI_API_KEY = env("GEMINI_API_KEY");
 const GEMINI_MODEL = env("GEMINI_MODEL") || "gemini-2.5-flash";
 
 const keys = () => ({
-  gnani: Boolean(GNANI_API_KEY && GNANI_STT_URL),
-  timbre: Boolean(TIMBRE_API_KEY && TIMBRE_TTS_URL),
+  gnani: Boolean(GNANI_API_KEY),
+  timbre: Boolean(TIMBRE_API_KEY),
   gemini: Boolean(GEMINI_API_KEY),
 });
+
+/** Gnani error bodies come in a few shapes; pull out something readable. */
+function gnaniError(status, body) {
+  const msg = body?.error?.message ?? body?.message ?? body?.detail?.error_code ??
+    (Array.isArray(body?.detail) ? body.detail.map((d) => d.msg).join("; ") : undefined);
+  return `gnani HTTP ${status}${msg ? `: ${msg}` : ""}`;
+}
 
 // ---------- helpers ----------
 const MAX_BODY = 10 * 1024 * 1024;
@@ -85,22 +100,23 @@ async function stt(req, res) {
   if (!keys().gnani) return send(res, 503, { error: "key not set", service: "gnani" });
   const audio = await readBody(req);
   if (!audio.length) return send(res, 400, { error: "empty audio" });
-  const wav = await toWav16k(audio);
-  // TODO(Sync 1): match the exact Gnani Prisma request format (auth header name,
-  // language code, multipart vs raw body) once the docs/credentials are confirmed.
+  // Browsers record webm/opus (Gnani does not list webm), so normalise to 16 kHz mono WAV.
+  // Gnani REST limit: 30 s per clip.
+  const isWav = audio.subarray(0, 4).toString("ascii") === "RIFF";
+  const wav = isWav ? audio : await toWav16k(audio);
   const form = new FormData();
   form.append("audio_file", new Blob([wav], { type: "audio/wav" }), "speech.wav");
-  form.append("language_code", env("GNANI_LANGUAGE") || "en-IN");
+  form.append("model", GNANI_STT_MODEL);
+  form.append("language_code", GNANI_LANGUAGE);
   const r = await fetch(GNANI_STT_URL, {
     method: "POST",
-    headers: { Authorization: `Bearer ${GNANI_API_KEY}` },
+    headers: { "X-API-Key-ID": GNANI_API_KEY },
     body: form,
     signal: AbortSignal.timeout(20000),
   });
-  if (!r.ok) return send(res, 502, { error: `gnani HTTP ${r.status}` });
-  const data = await r.json();
-  const transcript = data.transcript ?? data.text ?? data.result?.transcript ?? "";
-  return send(res, 200, { transcript });
+  const data = await r.json().catch(() => ({}));
+  if (!r.ok || data.success === false) return send(res, 502, { error: gnaniError(r.status, data) });
+  return send(res, 200, { transcript: data.transcript ?? "", language: data.detected_language_code ?? null });
 }
 
 // POST /api/tts   { text }  ->  audio bytes
@@ -108,14 +124,23 @@ async function tts(req, res) {
   if (!keys().timbre) return send(res, 503, { error: "key not set", service: "timbre" });
   const { text } = JSON.parse((await readBody(req)).toString() || "{}");
   if (!text || typeof text !== "string") return send(res, 400, { error: "text required" });
-  // TODO(Sync 1): match the exact Timbre request format once the docs are confirmed.
   const r = await fetch(TIMBRE_TTS_URL, {
     method: "POST",
-    headers: { Authorization: `Bearer ${TIMBRE_API_KEY}`, "Content-Type": "application/json" },
-    body: JSON.stringify({ text: text.slice(0, 500), language_code: env("GNANI_LANGUAGE") || "en-IN" }),
+    headers: { "X-API-Key-ID": TIMBRE_API_KEY, "Content-Type": "application/json" },
+    body: JSON.stringify({
+      text: text.slice(0, 500),
+      model: TIMBRE_MODEL,
+      voice: TIMBRE_VOICE,
+      language: TIMBRE_LANGUAGE,
+      speed: 1.0,
+      audio_config: { sample_rate: 24000, num_channels: 1, sample_width: 2, encoding: "linear_pcm", container: "wav" },
+    }),
     signal: AbortSignal.timeout(20000),
   });
-  if (!r.ok) return send(res, 502, { error: `timbre HTTP ${r.status}` });
+  if (!r.ok) {
+    const body = await r.json().catch(() => ({}));
+    return send(res, 502, { error: gnaniError(r.status, body).replace("gnani", "timbre") });
+  }
   return send(res, 200, Buffer.from(await r.arrayBuffer()), r.headers.get("content-type") || "audio/wav");
 }
 
