@@ -54,6 +54,11 @@ create table if not exists offers (
   value int not null
 );
 
+-- Data API access: SELECT only. New Supabase projects do not auto-grant table access,
+-- so grant read explicitly. No insert/update/delete grant for anon.
+grant usage on schema public to anon, authenticated;
+grant select on shops, products, shop_prices, fees, offers to anon, authenticated;
+
 -- RLS: read-open, write-closed. No write policy for the anon key.
 alter table shops enable row level security;
 alter table products enable row level security;
