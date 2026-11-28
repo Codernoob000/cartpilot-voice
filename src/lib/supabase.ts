@@ -20,8 +20,12 @@ const TIMEOUT_MS = 4000;
 /** GET /rest/v1/<table>?<query>. Throws on missing config, timeout or a non-2xx reply. */
 export async function selectRows<T>(table: string, query: string): Promise<T[]> {
   if (!supabaseConfigured) throw new Error("Supabase not configured");
+  // Legacy anon keys are JWTs (eyJ...) and also go in Authorization; new publishable
+  // keys (sb_publishable_...) go in the apikey header only.
+  const headers: Record<string, string> = { apikey: SUPABASE_ANON_KEY! };
+  if (SUPABASE_ANON_KEY!.startsWith("eyJ")) headers.Authorization = `Bearer ${SUPABASE_ANON_KEY}`;
   const res = await fetch(`${SUPABASE_URL}/rest/v1/${table}?${query}`, {
-    headers: { apikey: SUPABASE_ANON_KEY!, Authorization: `Bearer ${SUPABASE_ANON_KEY}` },
+    headers,
     signal: AbortSignal.timeout(TIMEOUT_MS),
   });
   if (!res.ok) throw new Error(`Supabase ${table}: HTTP ${res.status}`);
