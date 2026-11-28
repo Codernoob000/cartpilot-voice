@@ -42,6 +42,10 @@ VITE_SUPABASE_URL=... VITE_SUPABASE_ANON_KEY=... npx tsx supabase/check-catalog.
 Every function reads Supabase if configured and silently falls back to the bundled copy if not.
 Money is integer paise. Shapes are the section 6 contracts.
 
+**Shop names (team decision, 28 Nov):** the `shop` field is always exactly `"Blinkit"`, `"Swiggy Instamart"`
+or `"Zepto"`, everywhere (engine, proposal cards, prepared carts). Section 6's example uses `"Instamart"`;
+use `"Swiggy Instamart"` instead.
+
 **Cherish (engine)** — prices + fees for the worked example:
 
 ```ts
