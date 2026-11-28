@@ -1,0 +1,301 @@
+product_id,item,category,brand,unit,platform,price_inr,mrp_inr,discount_pct,rating,review_count,stock_qty,in_stock,delivery_fee_inr,free_above_inr,avg_delivery_min,platform_rating,aliases,real_example_product
+P001,atta,Grocery,Generic,kg,Zepto,80,93,19.4,4.3,4091,148,yes,30,150,15,4.4,wheat flour|gehu atta|godhuma pindi,"Aashirvaad Atta - Superior MP Whole Wheat, No Maida | Pouch | 1 kg | Rs 65.0"
+P002,maida,Grocery,Generic,kg,Zepto,49,55,20.0,4.8,4465,151,yes,30,150,15,4.4,refined flour|maida,"Aashirvaad Atta - Superior MP Whole Wheat, No Maida | Pouch | 1 kg | Rs 65.0"
+P003,besan,Grocery,Generic,kg,Zepto,66,76,14.5,4.0,1646,33,yes,30,150,15,4.4,gram flour|senaga pindi,Fortune Besan | 500 g | Rs 56.0
+P004,sooji,Grocery,Generic,kg,Zepto,54,60,13.3,4.1,3547,138,yes,30,150,15,4.4,rava|bombay rava,Daily Good Sooji / Rava | 500 g | Rs 25.0
+P005,rice basmati,Grocery,Generic,kg,Zepto,117,131,21.4,4.1,4691,110,yes,30,150,15,4.4,basmati rice|basmati biyyam,Daawat Rozana Super Basmati Rice | Medium Grain | 1 kg | Rs 85.0
+P006,rice sona masoori,Grocery,Generic,kg,Zepto,67,76,17.1,4.3,4349,58,yes,30,150,15,4.4,sona masoori|sona masoori biyyam,Daawat Rozana Super Basmati Rice | Medium Grain | 1 kg | Rs 85.0
+P007,poha,Grocery,Generic,kg,Zepto,53,62,14.5,4.5,2512,187,yes,30,150,15,4.4,flattened rice|atukulu,Organic Tattva Poha | 500 g | Rs 75.0
+P008,oats,Grocery,Generic,kg,Zepto,134,162,17.3,4.1,3319,100,yes,30,150,15,4.4,oats,Quaker Oats | 1 kg | Rs 166.0
+P009,wheat,Grocery,Generic,kg,Zepto,46,52,13.5,4.1,53,44,yes,30,150,15,4.4,gehun|godhuma,"Aashirvaad Atta - Superior MP Whole Wheat, No Maida | Pouch | 1 kg | Rs 65.0"
+P010,jowar,Grocery,Generic,kg,Zepto,55,66,16.7,4.4,1598,179,yes,30,150,15,4.4,sorghum|jonna,"Parle Classic Jowar Digestive Biscuit | Cholesterol-free, Maida-freeand Trans Fa | 1 kg | Rs 213.0"
+P011,bajra,Grocery,Generic,kg,Zepto,58,65,21.5,4.7,2156,195,yes,30,150,15,4.4,pearl millet|sajja,Humpy Farms Bajra Flour | 1 kg | Rs 115.0
+P012,corn flour,Grocery,Generic,kg,Zepto,65,73,15.1,4.5,3178,18,yes,30,150,15,4.4,makka pindi,Golden Crown Corn Flakes | 500 g | Rs 119.0
+P013,idli rice,Grocery,Generic,kg,Zepto,58,67,14.9,4.5,3545,132,yes,30,150,15,4.4,idli biyyam,iD Idli & Dosa Batter | 1 kg | Rs 93.0
+P014,toor dal,Grocery,Generic,kg,Zepto,166,186,18.8,4.2,963,54,yes,30,150,15,4.4,arhar dal|kandi pappu,Daily Good Unpolished Masoor Dal | 500 g | Rs 69.0
+P015,moong dal,Grocery,Generic,kg,Zepto,122,146,16.4,4.3,3440,95,yes,30,150,15,4.4,pesara pappu,Tata Sampann Unpolished Moong Dal | 500 g | Rs 81.0
+P016,chana dal,Grocery,Generic,kg,Zepto,100,112,15.2,4.0,158,91,yes,30,150,15,4.4,senaga pappu,Daily Good Chana Brown | 500 g | Rs 67.0
+P017,masoor dal,Grocery,Generic,kg,Zepto,110,123,14.6,4.4,3205,14,yes,30,150,15,4.4,red lentil|erra pappu,Daily Good Unpolished Masoor Dal | 500 g | Rs 69.0
+P018,urad dal,Grocery,Generic,kg,Zepto,141,169,17.2,4.6,434,126,yes,30,150,15,4.4,minapa pappu,Daily Good Unpolished Urad Dal | Split White | 500 g | Rs 82.0
+P019,rajma,Grocery,Generic,kg,Zepto,147,169,13.0,4.1,382,188,yes,30,150,15,4.4,kidney beans|rajma,Daily Good Unpolished Rajma | Kidney Beans Red | 500 g | Rs 92.0
+P020,chana,Grocery,Generic,kg,Zepto,95,106,15.1,4.4,779,122,yes,30,150,15,4.4,chickpeas|senagalu,Daily Good Chana Brown | 500 g | Rs 67.0
+P021,moong whole,Grocery,Generic,kg,Zepto,132,148,15.5,4.2,1078,105,yes,30,150,15,4.4,whole moong|pesalu,Tata Sampann Unpolished Moong Dal | 500 g | Rs 81.0
+P022,green peas,Grocery,Generic,kg,Zepto,88,99,20.2,4.7,3489,49,yes,30,150,15,4.4,matar|batani,Wheel Green Lemon & Jasmine Detergent Powder | 1 kg | Rs 73.0
+P023,soya chunks,Grocery,Generic,kg,Zepto,115,134,14.2,4.6,964,44,yes,30,150,15,4.4,soya,Fortune Soya Chunks | Pouch | 1 kg | Rs 145.0
+P024,sunflower oil,Grocery,Generic,litre,Zepto,154,185,16.8,4.5,3908,33,yes,30,150,15,4.4,sunflower oil,Freedom Refined Sunflower Oil | 1 L | Rs 144.0
+P025,groundnut oil,Grocery,Generic,litre,Zepto,173,207,16.4,4.4,1079,154,yes,30,150,15,4.4,peanut oil|palli noone,Freedom Double Filtered Groundnut Cooking Oil | Pouch | 1 L | Rs 175.0
+P026,mustard oil,Grocery,Generic,litre,Zepto,179,200,14.5,4.1,2580,20,yes,30,150,15,4.4,sarso tel|avalu noone,Fortune Kachi Ghani Mustard Oil | Bottle | 1 L | Rs 186.0
+P027,coconut oil,Grocery,Generic,litre,Zepto,215,246,14.6,4.7,4288,123,yes,30,150,15,4.4,kobbari noone,Dabur Real Activ Tender Coconut Water | 1 L | Rs 91.0
+P028,olive oil,Grocery,Generic,litre,Zepto,433,539,19.7,4.5,2736,129,yes,30,150,15,4.4,olive oil,Borges Extra Virgin Olive Oil | 1 L | Rs 1477.0
+P029,ghee,Grocery,Generic,litre,Zepto,665,745,12.8,4.7,2579,140,yes,30,150,15,4.4,ghee|neyyi,Amul Pure Ghee Pouch | 500 ml | Rs 321.0
+P030,sugar,Grocery,Generic,kg,Zepto,43,53,18.9,4.8,634,22,yes,30,150,15,4.4,cheeni|chakera,Parrys White Label Sugar | 1 kg | Rs 51.0
+P031,jaggery,Grocery,Generic,kg,Zepto,66,78,15.4,4.7,2680,53,yes,30,150,15,4.4,gur|bellam,Parry's Jaggery Powder | 500 g | Rs 50.0
+P032,salt,Grocery,Generic,kg,Zepto,30,34,17.6,4.2,4380,158,yes,30,150,15,4.4,namak|uppu,Amul Salted Butter | 500 g | Rs 305.0
+P033,oil,Grocery,Generic,litre,Zepto,167,190,13.2,4.4,2942,65,yes,30,150,15,4.4,tel|noone,Fortune Kachi Ghani Mustard Oil | Bottle | 1 L | Rs 186.0
+P034,turmeric powder,Grocery,Generic,kg,Zepto,232,260,15.4,4.7,4594,107,yes,30,150,15,4.4,haldi|pasupu,Eastern Turmeric Powder | 500 g | Rs 152.0
+P035,chilli powder,Grocery,Generic,kg,Zepto,249,291,17.2,4.1,3731,146,yes,30,150,15,4.4,lal mirch|karam,Maggi Hot & Sweet - Tomato Chilli Sauce | 1 kg | Rs 162.0
+P036,coriander powder,Grocery,Generic,kg,Zepto,233,269,14.1,4.0,4419,59,yes,30,150,15,4.4,dhaniya|dhaniyalu,Badshah Coriander Powder | 500 g | Rs 149.0
+P037,garam masala,Grocery,Generic,pack,Zepto,81,102,20.6,4.2,4307,102,yes,30,150,15,4.4,garam masala,iD Garam Masala | 100 g | Rs 132.0
+P038,cumin seeds,Grocery,Generic,kg,Zepto,403,451,18.2,4.1,2347,129,yes,30,150,15,4.4,jeera|jeelakarra,Daily Good Jeera / Cumin | 500 g | Rs 247.0
+P039,mustard seeds,Grocery,Generic,kg,Zepto,143,160,13.8,4.1,1084,125,yes,30,150,15,4.4,rai|avalu,Fortune Kachi Ghani Mustard Oil | Bottle | 1 L | Rs 186.0
+P040,black pepper,Grocery,Generic,pack,Zepto,101,113,16.8,4.3,827,145,yes,30,150,15,4.4,kali mirch|miriyalu,Tata Tea Premium Desh Ki Chai Black Tea | 500 g | Rs 268.0
+P041,cardamom,Grocery,Generic,pack,Zepto,115,134,14.2,4.5,4703,48,yes,30,150,15,4.4,elaichi|elakulu,Tata Tea Gold Care Cardamom and Ginger Tea | 250 g | Rs 169.0
+P042,cinnamon,Grocery,Generic,pack,Zepto,76,85,15.3,4.1,4831,28,yes,30,150,15,4.4,dalchini|dalchina chekka,Catwalk Cinnamon Tonic Water | 250 ml | Rs 125.0
+P043,cloves,Grocery,Generic,pack,Zepto,111,131,16.0,4.2,1356,126,yes,30,150,15,4.4,laung|lavangalu,Organic Tattva Cloves | 50 g | Rs 231.0
+P044,bay leaves,Grocery,Generic,pack,Zepto,44,50,14.0,4.3,888,84,yes,30,150,15,4.4,tej patta|biryani aaku,BAY6 Dishwash Gel | Lemon | Pack of 2 | 1 L | Rs 142.0
+P045,ginger powder,Grocery,Generic,pack,Zepto,70,78,16.7,4.6,97,52,yes,30,150,15,4.4,sonth|shonti,Dew Fresh Ginger & Lemon Round Dishwash Tub | 500 g | Rs 45.0
+P046,milk,Grocery,Generic,litre,Zepto,175,232,25.9,4.4,4299,39,yes,30,150,15,4.4,doodh|paalu,Amul Gold Full Cream Fresh Milk (Pouch) | 500 ml | Rs 33.0
+P047,curd,Grocery,Generic,pack,Zepto,33,39,17.9,4.3,3896,200,yes,30,150,15,4.4,dahi|perugu,Nandini Thick Curd Pouch | 500 ml | Rs 28.0
+P048,paneer,Grocery,Generic,pack,Zepto,89,109,18.3,4.7,1550,64,yes,30,150,15,4.4,paneer,Milky Mist Paneer | 500 g | Rs 278.0
+P049,cheese,Grocery,Generic,pack,Zepto,136,152,15.8,4.3,3557,85,yes,30,150,15,4.4,cheese,Kurkure Yummy PuffCorn Yummy Cheese Chips | 52 g | Rs 20.0
+P050,butter,Grocery,Generic,pack,Zepto,54,65,16.9,4.7,1522,112,yes,30,150,15,4.4,makhan|venna,Amul Salted Butter | 500 g | Rs 305.0
+P051,buttermilk,Grocery,Generic,litre,Zepto,27,30,16.7,4.7,4765,98,yes,30,150,15,4.4,chaas|majjiga,Amul Masti Spiced Buttermilk | 1 L | Rs 70.0
+P052,milk powder,Grocery,Generic,pack,Zepto,237,265,17.0,4.7,1224,199,yes,30,150,15,4.4,milk powder,Amul Gold Full Cream Fresh Milk (Pouch) | 500 ml | Rs 33.0
+P053,eggs,Grocery,Generic,dozen,Zepto,78,99,21.2,4.1,3140,195,yes,30,150,15,4.4,ande|guddu,Fresh White Eggs | 1 pack (12 pcs) | Rs 101.0
+P054,cream,Grocery,Generic,pack,Zepto,72,81,13.6,4.2,759,181,yes,30,150,15,4.4,cream,Amul Gold Full Cream Fresh Milk (Pouch) | 500 ml | Rs 33.0
+P055,yogurt,Grocery,Generic,pack,Zepto,43,52,17.3,4.1,3155,96,yes,30,150,15,4.4,yogurt,Milky Mist Fruit Yogurt Blueberry | 100 g | Rs 30.0
+P056,onions,Grocery,Generic,kg,Zepto,95,112,19.6,4.5,3911,75,yes,30,150,15,4.4,pyaaz|ullipayalu,Organic Onion | 500 g | Rs 67.0
+P057,tomato,Grocery,Generic,kg,Zepto,38,45,15.6,4.1,562,50,yes,30,150,15,4.4,tamatar|tomata,Tomato Hybrid | 500 g | Rs 25.0
+P058,potato,Grocery,Generic,kg,Zepto,35,43,18.6,4.6,2013,63,yes,30,150,15,4.4,aloo|bangaladumpa,Sweet Potato | 500 g | Rs 54.0
+P059,brinjal,Grocery,Generic,kg,Zepto,48,54,20.4,4.1,4186,113,yes,30,150,15,4.4,baingan|vankaya,Brinjal Small | 500 g | Rs 27.0
+P060,ladyfinger,Grocery,Generic,kg,Zepto,55,62,16.1,4.7,2561,72,yes,30,150,15,4.4,bhindi|bendakaya,none - mock price
+P061,cauliflower,Grocery,Generic,kg,Zepto,51,57,15.8,4.7,1117,112,yes,30,150,15,4.4,phool gobhi|cauliflower,Cauliflower | 300 g | Rs 41.0
+P062,cabbage,Grocery,Generic,kg,Zepto,31,37,16.2,4.6,4347,143,yes,30,150,15,4.4,patta gobhi|cabbage,Cabbage | 600 g | Rs 29.0
+P063,carrot,Grocery,Generic,kg,Zepto,61,68,16.2,4.6,342,147,yes,30,150,15,4.4,gajar|carrot,Carrot Local | 500 g | Rs 53.0
+P064,beans,Grocery,Generic,kg,Zepto,68,76,14.5,4.6,803,137,yes,30,150,15,4.4,green beans|beans,Daily Good Unpolished Rajma | Kidney Beans Red | 500 g | Rs 92.0
+P065,capsicum,Grocery,Generic,kg,Zepto,73,82,14.6,4.5,1267,83,yes,30,150,15,4.4,shimla mirch|capsicum,Organic Capsicum Green | 500 g | Rs 68.0
+P066,cucumber,Grocery,Generic,kg,Zepto,35,43,18.6,4.1,1039,47,yes,30,150,15,4.4,kheera|dosakaya,Cucumber English | 500 g | Rs 22.0
+P067,lemon,Grocery,Generic,kg,Zepto,74,95,22.1,4.0,4392,187,yes,30,150,15,4.4,nimbu|nimma,Wheel Green Lemon & Jasmine Detergent Powder | 1 kg | Rs 73.0
+P068,ginger,Grocery,Generic,kg,Zepto,127,142,15.5,4.7,4815,23,yes,30,150,15,4.4,adrak|allam,Dew Fresh Ginger & Lemon Round Dishwash Tub | 500 g | Rs 45.0
+P069,garlic,Grocery,Generic,kg,Zepto,174,202,17.3,4.6,2603,193,yes,30,150,15,4.4,lehsun|vellulli,Garlic | 200 g | Rs 55.0
+P070,coriander leaves,Grocery,Generic,pack,Zepto,16,18,16.7,4.1,2407,161,yes,30,150,15,4.4,hara dhaniya|kothimeera,Badshah Coriander Powder | 500 g | Rs 149.0
+P071,curry leaves,Grocery,Generic,pack,Zepto,11,13,15.4,4.2,3445,115,yes,30,150,15,4.4,kadi patta|karivepaku,Nandus Chicken Curry Cut without Skin | 500 g | Rs 154.0
+P072,spinach,Grocery,Generic,pack,Zepto,23,29,20.7,4.1,3072,72,yes,30,150,15,4.4,palak|palakura,"Spinach - Cleaned, without roots | 250 g | Rs 31.0"
+P073,beetroot,Grocery,Generic,kg,Zepto,52,58,19.0,4.0,1026,193,yes,30,150,15,4.4,chukandar|beetroot,Beetroot | 500 g | Rs 33.0
+P074,radish,Grocery,Generic,kg,Zepto,43,48,16.7,4.3,4191,43,yes,30,150,15,4.4,mooli|mullangi,Radish White | 500 g | Rs 31.0
+P075,pumpkin,Grocery,Generic,kg,Zepto,34,41,17.1,4.2,2093,189,yes,30,150,15,4.4,kaddu|gummadikaya,Pumpkin Disco | 500 g | Rs 51.0
+P076,bottle gourd,Grocery,Generic,kg,Zepto,41,47,14.9,4.5,3368,130,yes,30,150,15,4.4,lauki|sorakaya,Fortune Kachi Ghani Mustard Oil | Bottle | 1 L | Rs 186.0
+P077,bitter gourd,Grocery,Generic,kg,Zepto,58,67,13.4,4.2,823,193,yes,30,150,15,4.4,karela|kakarakaya,Bitter Gourd | 500 g | Rs 55.0
+P078,drumstick,Grocery,Generic,kg,Zepto,86,101,14.9,4.0,3375,189,yes,30,150,15,4.4,sahjan|munagakaya,Zorabian Chicken Drumsticks Skinless | 500 g | Rs 292.0
+P079,raw banana,Grocery,Generic,kg,Zepto,49,55,18.2,4.0,4463,140,yes,30,150,15,4.4,kacha kela|arati kaya,Daily Good Raw Peanut / Singdana | 500 g | Rs 71.0
+P080,sweet corn,Grocery,Generic,pack,Zepto,38,43,18.6,4.7,2752,154,yes,30,150,15,4.4,makka|sweet corn,Sweet Potato | 500 g | Rs 54.0
+P081,banana,Grocery,Generic,dozen,Zepto,47,56,16.1,4.4,4770,17,yes,30,150,15,4.4,kela|arati pandu,Banana Elaichi / Yelakki | 500 g | Rs 85.0
+P082,apple,Grocery,Generic,kg,Zepto,136,159,14.5,4.0,1180,96,yes,30,150,15,4.4,seb|apple,Appy Fizz Apple Soft Drink | Pet | 1 L | Rs 66.0
+P083,orange,Grocery,Generic,kg,Zepto,86,101,14.9,4.4,4401,113,yes,30,150,15,4.4,santra|orange,Nandini Standardised Fresh Milk (Pouch Orange) | 500 ml | Rs 27.0
+P084,mango,Grocery,Generic,kg,Zepto,112,138,18.8,4.5,3193,22,yes,30,150,15,4.4,aam|mamidi,Mango Langra | 1 kg | Rs 197.0
+P085,papaya,Grocery,Generic,kg,Zepto,53,66,19.7,4.7,4123,111,yes,30,150,15,4.4,papita|boppayi,Papaya | 600 g - 1.2 kg | Rs 75.0
+P086,grapes,Grocery,Generic,kg,Zepto,116,130,21.5,4.5,3346,147,yes,30,150,15,4.4,angoor|draksha,Grapes Bangalore Blue | 500 g | Rs 61.0
+P087,pomegranate,Grocery,Generic,kg,Zepto,144,172,16.3,4.4,377,57,yes,30,150,15,4.4,anar|danimma,Dabur Real Masala Pomegranate Fruit Juice | 1 L | Rs 75.0
+P088,watermelon,Grocery,Generic,kg,Zepto,33,39,15.4,4.6,3071,98,yes,30,150,15,4.4,tarbooz|puchakaya,Prime Hydration Strawberry and Watermelon Energy Drink | 500 ml | Rs 360.0
+P089,guava,Grocery,Generic,kg,Zepto,75,84,16.7,4.5,2934,157,yes,30,150,15,4.4,amrood|jama,Dabur Real Masala Guava Fruit Juice | 1 L | Rs 75.0
+P090,pineapple,Grocery,Generic,kg,Zepto,85,100,15.0,4.5,776,140,yes,30,150,15,4.4,ananas|pineapple,O'cean Beverages Pineapple Flavoured Water | 500 ml | Rs 68.0
+P091,lemon fruit,Grocery,Generic,kg,Zepto,84,94,19.1,4.4,2033,180,yes,30,150,15,4.4,nimbu,Wheel Green Lemon & Jasmine Detergent Powder | 1 kg | Rs 73.0
+P092,coconut,Grocery,Generic,piece,Zepto,33,39,15.4,4.5,3765,127,yes,30,150,15,4.4,nariyal|kobbari kaya,Dabur Real Activ Tender Coconut Water | 1 L | Rs 91.0
+P093,bread,Grocery,Generic,pack,Zepto,44,50,12.0,4.3,1432,10,yes,30,150,15,4.4,bread,Britannia Milk Slice White Bread | 400 g | Rs 55.0
+P094,biscuits,Grocery,Generic,pack,Zepto,31,35,14.3,4.8,2067,99,yes,30,150,15,4.4,biscuit,Parle Gold Glucose Biscuits | Trans Fat-free | 1 kg | Rs 139.0
+P095,chips,Grocery,Generic,pack,Zepto,27,30,23.3,4.3,222,42,yes,30,150,15,4.4,chips,Lay's American Cream & Onion Potato Chips | 48 g | Rs 20.0
+P096,namkeen,Grocery,Generic,pack,Zepto,54,62,12.9,4.0,2187,152,yes,30,150,15,4.4,namkeen,Let's Try Namkeen Combo Pack Of 6 (Crunchy Party Mix Peanut Party Mix Aloo Bhuji | 6 x 28 g | Rs 72.0
+P097,noodles,Grocery,Generic,pack,Zepto,48,54,20.4,4.1,3283,127,yes,30,150,15,4.4,noodles|maggi,YiPPee! Magic Masala Noodles with Added Veggies - The Better Noodles | 280 g | Rs 54.0
+P098,pasta,Grocery,Generic,pack,Zepto,81,95,14.7,4.7,3555,70,yes,30,150,15,4.4,pasta,Chef's Basket - Durum Wheat Penne Pasta Pouch | 500 g | Rs 89.0
+P099,tea,Grocery,Generic,pack,Zepto,138,157,14.0,4.0,181,166,yes,30,150,15,4.4,chai|tea,Tata Tea Premium Desh Ki Chai Black Tea | 500 g | Rs 268.0
+P100,coffee,Grocery,Generic,pack,Zepto,173,215,19.5,4.2,2129,33,yes,30,150,15,4.4,coffee,Bru Green Label Light Filter Coffee | 500 g | Rs 397.0
+P101,juice,Grocery,Generic,litre,Zepto,94,112,16.1,4.4,3553,81,yes,30,150,15,4.4,juice,Dabur Real Fruit Power Masala Mixed Fruit Juice | 1 L | Rs 75.0
+P102,soft drink,Grocery,Generic,litre,Zepto,55,62,17.7,4.7,847,187,yes,30,150,15,4.4,cold drink,Appy Fizz Apple Soft Drink | Pet | 1 L | Rs 66.0
+P103,water bottle,Grocery,Generic,litre,Zepto,24,27,18.5,4.2,2851,19,yes,30,150,15,4.4,water bottle,Bisleri Packaged Drinking Water | 1 L | Rs 20.0
+P104,sugar free,Grocery,Generic,pack,Zepto,97,109,17.4,4.1,3374,10,yes,30,150,15,4.4,sugar free,Parrys White Label Sugar | 1 kg | Rs 51.0
+P105,honey,Grocery,Generic,pack,Zepto,158,177,19.8,4.0,3813,35,yes,30,150,15,4.4,shahad|thene,"Dabur Honey - 100% Pure, World's No.1 Honey Brand (No Sugar Adulteration) | 1 kg | Rs 409.0"
+P106,jam,Grocery,Generic,pack,Zepto,95,106,14.2,4.3,3465,111,yes,30,150,15,4.4,jam,Kissan Mixed Fruit Jam | 500 g | Rs 200.0
+P107,ketchup,Grocery,Generic,pack,Zepto,84,95,16.8,4.5,898,83,yes,30,150,15,4.4,ketchup,Kissan Fresh Tomato Ketchup | 500 g | Rs 120.0
+P108,pickle,Grocery,Generic,pack,Zepto,108,133,18.8,4.6,3657,77,yes,30,150,15,4.4,achar|ooragaya,JhaJi Taste of Mithila Aam ka Sookha Bharua Achar Dry Stuffed Mango Pickle | 500 g | Rs 433.0
+P109,papad,Grocery,Generic,pack,Zepto,38,47,19.1,4.7,4534,132,yes,30,150,15,4.4,papad|appadam,Lijjat Urad Papad | 200 g | Rs 77.0
+P110,vermicelli,Grocery,Generic,pack,Zepto,45,50,12.0,4.1,2594,14,yes,30,150,15,4.4,seviyan|semiya,none - mock price
+P111,cornflakes,Grocery,Generic,pack,Zepto,129,146,17.8,4.2,2728,59,yes,30,150,15,4.4,cornflakes,Lal Cornflakes Mixture | 150 g | Rs 59.0
+P112,peanut butter,Grocery,Generic,pack,Zepto,161,186,14.0,4.2,525,37,yes,30,150,15,4.4,peanut butter,Daily Good Raw Peanut / Singdana | 500 g | Rs 71.0
+P113,chocolate,Grocery,Generic,pack,Zepto,61,73,16.4,4.7,3884,56,yes,30,150,15,4.4,chocolate,Bournvita Chocolate | Cereal Based Drink Mix Jar | 500 g | Rs 277.0
+P114,ice cream,Grocery,Generic,pack,Zepto,150,168,16.7,4.3,2905,165,yes,30,150,15,4.4,ice cream,Amul Masti Spiced Buttermilk | 1 L | Rs 70.0
+P115,detergent,Grocery,Generic,pack,Zepto,121,140,14.3,4.6,2070,81,yes,30,150,15,4.4,detergent,Wheel Green Lemon & Jasmine Detergent Powder | 1 kg | Rs 73.0
+P116,soap,Grocery,Generic,pack,Zepto,42,52,19.2,4.2,113,138,yes,30,150,15,4.4,soap|sabun,Mysore Sandal Soap | 150 g | Rs 81.0
+P117,shampoo,Grocery,Generic,pack,Zepto,130,153,15.0,4.7,704,20,yes,30,150,15,4.4,shampoo,Johnson's Baby No More Tears Shampoo BMR For Kids | 0+ months | 500 ml | Rs 420.0
+P118,toothpaste,Grocery,Generic,pack,Zepto,80,102,21.6,4.3,975,86,yes,30,150,15,4.4,toothpaste,Dabur Red Ayurvedic Toothpaste | 500 g | Rs 276.0
+P119,toilet cleaner,Grocery,Generic,pack,Zepto,103,123,16.3,4.5,1089,43,yes,30,150,15,4.4,toilet cleaner,Harpic Original Toilet Cleaner Liquid | 1 L | Rs 228.0
+P120,green chilli,Vegetables,Generic,kg,Zepto,59,68,13.2,4.0,3035,79,yes,30,150,15,4.4,hari mirch|pachi mirchi,none - mock price
+P121,spring onion,Vegetables,Generic,kg,Zepto,56,63,15.9,4.5,2134,136,yes,30,150,15,4.4,hara pyaaz,none - mock price
+P122,mint leaves,Vegetables,Generic,pack,Zepto,17,20,15.0,4.3,100,91,yes,30,150,15,4.4,pudina,none - mock price
+P123,fenugreek leaves,Vegetables,Generic,pack,Zepto,23,26,15.4,4.3,4475,173,yes,30,150,15,4.4,methi|menthaku,none - mock price
+P124,amaranth leaves,Vegetables,Generic,pack,Zepto,26,29,13.8,4.4,1187,25,yes,30,150,15,4.4,thotakura,none - mock price
+P125,raw mango,Vegetables,Generic,kg,Zepto,85,101,15.8,4.3,1457,98,yes,30,150,15,4.4,kacha aam|mamidi kaya,none - mock price
+P126,tender coconut,Vegetables,Generic,piece,Zepto,41,46,13.0,4.1,2927,29,yes,30,150,15,4.4,nariyal pani,none - mock price
+P127,green peas fresh,Vegetables,Generic,kg,Zepto,96,113,15.9,4.1,4047,102,yes,30,150,15,4.4,matar,none - mock price
+P128,baby corn,Vegetables,Generic,pack,Zepto,46,52,15.4,4.2,473,145,yes,30,150,15,4.4,baby corn,none - mock price
+P129,mushroom,Vegetables,Generic,pack,Zepto,55,62,16.1,4.5,1055,15,yes,30,150,15,4.4,mushroom|puttagodugu,none - mock price
+P130,sweet potato,Vegetables,Generic,kg,Zepto,46,55,16.4,4.2,1177,17,yes,30,150,15,4.4,shakarkand|chilakada dumpa,none - mock price
+P131,yam,Vegetables,Generic,kg,Zepto,63,71,12.7,4.8,245,192,yes,30,150,15,4.4,suran|kandagadda,none - mock price
+P132,cluster beans,Vegetables,Generic,kg,Zepto,54,65,16.9,4.5,4041,26,yes,30,150,15,4.4,gavar|goruchikkudu,none - mock price
+P133,ridge gourd,Vegetables,Generic,kg,Zepto,49,55,20.0,4.2,4120,29,yes,30,150,15,4.4,turai|beerakaya,none - mock price
+P134,snake gourd,Vegetables,Generic,kg,Zepto,46,53,17.0,4.3,4312,60,yes,30,150,15,4.4,padwal|potlakaya,none - mock price
+P135,ash gourd,Vegetables,Generic,kg,Zepto,36,43,16.3,4.8,1629,142,yes,30,150,15,4.4,petha|boodida gummadikaya,none - mock price
+P136,curry banana,Vegetables,Generic,kg,Zepto,49,58,15.5,4.3,3312,68,yes,30,150,15,4.4,curry banana,none - mock price
+P137,ivy gourd,Vegetables,Generic,kg,Zepto,47,59,20.3,4.4,859,17,yes,30,150,15,4.4,kundru|dondakaya,none - mock price
+P138,broad beans,Vegetables,Generic,kg,Zepto,73,82,17.1,4.2,4768,139,yes,30,150,15,4.4,sem|chikkudu,none - mock price
+P139,turnip,Vegetables,Generic,kg,Zepto,40,47,14.9,4.3,2600,114,yes,30,150,15,4.4,shaljam,none - mock price
+P140,kiwi,Fruits,Zespri,kg,Zepto,263,337,22.0,4.1,727,87,yes,30,150,15,4.4,kiwi,none - mock price
+P141,strawberry,Fruits,Generic,pack,Zepto,116,144,19.4,4.1,3338,187,yes,30,150,15,4.4,strawberry,none - mock price
+P142,plum,Fruits,Generic,kg,Zepto,158,184,14.1,4.3,3696,166,yes,30,150,15,4.4,aloo bukhara,none - mock price
+P143,peach,Fruits,Generic,kg,Zepto,174,206,15.5,4.6,224,173,yes,30,150,15,4.4,aadu,none - mock price
+P144,pear,Fruits,Generic,kg,Zepto,135,151,13.9,4.2,158,89,yes,30,150,15,4.4,nashpati,none - mock price
+P145,muskmelon,Fruits,Generic,kg,Zepto,50,56,17.9,4.4,2097,30,yes,30,150,15,4.4,kharbooja,none - mock price
+P146,dates,Fruits,Generic,pack,Zepto,130,157,17.8,4.6,4483,184,yes,30,150,15,4.4,khajoor|kharjuram,none - mock price
+P147,figs,Fruits,Generic,pack,Zepto,175,202,13.4,4.3,4353,13,yes,30,150,15,4.4,anjeer,none - mock price
+P148,raisins,Fruits,Generic,pack,Zepto,113,127,18.9,4.2,1016,85,yes,30,150,15,4.4,kishmish|endu draksha,none - mock price
+P149,cashew nuts,Fruits,Generic,pack,Zepto,216,246,17.9,4.2,1615,193,yes,30,150,15,4.4,kaju|jeedipappu,none - mock price
+P150,almonds,Fruits,Generic,pack,Zepto,279,312,21.5,4.1,1237,110,yes,30,150,15,4.4,badam,none - mock price
+P151,walnuts,Fruits,Generic,pack,Zepto,300,363,17.4,4.0,1104,132,yes,30,150,15,4.4,akhrot,none - mock price
+P152,pistachios,Fruits,Generic,pack,Zepto,329,381,13.6,4.3,2547,94,yes,30,150,15,4.4,pista,none - mock price
+P153,peanuts,Fruits,Generic,kg,Zepto,99,114,16.7,4.2,4427,133,yes,30,150,15,4.4,moongphali|palli,none - mock price
+P154,coconut dry,Fruits,Generic,pack,Zepto,64,74,13.5,4.2,4451,176,yes,30,150,15,4.4,khopra|endu kobbari,none - mock price
+P155,ragi flour,Grains & Flour,Aashirvaad,kg,Zepto,59,71,16.9,4.7,255,107,yes,30,150,15,4.4,ragi|nachni,none - mock price
+P156,jowar flour,Grains & Flour,Generic,kg,Zepto,59,66,18.2,4.6,3869,121,yes,30,150,15,4.4,jonna pindi,none - mock price
+P157,bajra flour,Grains & Flour,Generic,kg,Zepto,58,65,13.8,4.6,2855,151,yes,30,150,15,4.4,sajja pindi,none - mock price
+P158,rice flour,Grains & Flour,Generic,kg,Zepto,57,64,17.2,4.1,4400,122,yes,30,150,15,4.4,chawal atta|biyyam pindi,none - mock price
+P159,quinoa,Grains & Flour,Generic,kg,Zepto,283,338,17.2,4.8,1276,112,yes,30,150,15,4.4,quinoa,none - mock price
+P160,semolina fine,Grains & Flour,Generic,kg,Zepto,54,60,13.3,4.2,3994,14,yes,30,150,15,4.4,rava,none - mock price
+P161,barley,Grains & Flour,Generic,kg,Zepto,75,84,20.2,4.6,595,154,yes,30,150,15,4.4,jau,none - mock price
+P162,millet mix,Grains & Flour,Generic,kg,Zepto,122,137,16.8,4.5,659,108,yes,30,150,15,4.4,millet,none - mock price
+P163,brown rice,Grains & Flour,Generic,kg,Zepto,102,114,16.7,4.2,3912,151,yes,30,150,15,4.4,brown rice,none - mock price
+P164,idli batter,Grains & Flour,Generic,pack,Zepto,53,64,17.2,4.2,4537,168,yes,30,150,15,4.4,idli batter,none - mock price
+P165,dosa batter,Grains & Flour,Generic,pack,Zepto,59,66,16.7,4.2,1865,25,yes,30,150,15,4.4,dosa batter,none - mock price
+P166,horse gram,Pulses & Dal,Generic,kg,Zepto,105,128,18.0,4.7,1055,84,yes,30,150,15,4.4,kulthi|ulavalu,none - mock price
+P167,black chana,Pulses & Dal,Generic,kg,Zepto,91,110,17.3,4.2,3353,28,yes,30,150,15,4.4,kala chana|nalla senagalu,none - mock price
+P168,kabuli chana,Pulses & Dal,Generic,kg,Zepto,124,139,21.6,4.8,3169,24,yes,30,150,15,4.4,kabuli chana,none - mock price
+P169,red kidney beans,Pulses & Dal,Generic,kg,Zepto,154,178,13.5,4.2,2496,180,yes,30,150,15,4.4,rajma,none - mock price
+P170,lobiya,Pulses & Dal,Generic,kg,Zepto,128,143,16.8,4.0,2885,56,yes,30,150,15,4.4,lobiya|bobbarlu,none - mock price
+P171,sprouted moong,Pulses & Dal,Generic,pack,Zepto,48,54,18.5,4.8,599,177,yes,30,150,15,4.4,sprouted moong,none - mock price
+P172,flavoured milk,Dairy & Eggs,Amul,litre,Zepto,83,95,15.8,4.7,1651,172,yes,30,150,15,4.4,flavoured milk,none - mock price
+P173,lassi,Dairy & Eggs,Amul,litre,Zepto,44,50,12.0,4.3,490,11,yes,30,150,15,4.4,lassi,none - mock price
+P174,cheese slices,Dairy & Eggs,Amul,pack,Zepto,140,157,14.0,4.1,452,114,yes,30,150,15,4.4,cheese slices,none - mock price
+P175,mozzarella,Dairy & Eggs,Amul,pack,Zepto,161,180,17.8,4.8,581,10,yes,30,150,15,4.4,mozzarella,none - mock price
+P176,condensed milk,Dairy & Eggs,Amul,pack,Zepto,125,150,16.7,4.4,4902,80,yes,30,150,15,4.4,condensed milk,none - mock price
+P177,khoya,Dairy & Eggs,Generic,pack,Zepto,105,123,14.6,4.5,491,87,yes,30,150,15,4.4,khoya,none - mock price
+P178,mustard oil small,Oil & Ghee,Fortune,litre,Zepto,174,209,16.7,4.8,1285,39,yes,30,150,15,4.4,mustard oil,none - mock price
+P179,sesame oil,Oil & Ghee,Generic,litre,Zepto,252,283,15.2,4.7,3442,149,yes,30,150,15,4.4,til oil|nuvvula noone,none - mock price
+P180,vanaspati,Oil & Ghee,Generic,kg,Zepto,142,159,11.9,4.3,2433,143,yes,30,150,15,4.4,vanaspati,none - mock price
+P181,turmeric whole,Spices,Generic,kg,Zepto,247,282,14.9,4.5,3926,118,yes,30,150,15,4.4,haldi whole,none - mock price
+P182,red chilli whole,Spices,Generic,kg,Zepto,291,326,19.0,4.4,2512,116,yes,30,150,15,4.4,lal mirch whole|endu mirchi,none - mock price
+P183,fenugreek seeds,Spices,Generic,kg,Zepto,163,186,14.0,4.4,4778,90,yes,30,150,15,4.4,methi dana|menthulu,none - mock price
+P184,ajwain,Spices,Generic,pack,Zepto,73,82,19.5,4.5,3680,93,yes,30,150,15,4.4,ajwain|vamu,none - mock price
+P185,asafoetida,Spices,Generic,pack,Zepto,91,102,16.7,4.1,1335,133,yes,30,150,15,4.4,hing|inguva,none - mock price
+P186,sambar powder,Spices,Generic,pack,Zepto,74,84,11.9,4.1,4059,74,yes,30,150,15,4.4,sambar powder,none - mock price
+P187,rasam powder,Spices,Generic,pack,Zepto,68,82,17.1,4.7,4989,105,yes,30,150,15,4.4,rasam powder,none - mock price
+P188,biryani masala,Spices,Generic,pack,Zepto,100,114,16.7,4.1,2628,144,yes,30,150,15,4.4,biryani masala,none - mock price
+P189,chicken masala,Spices,Generic,pack,Zepto,96,108,21.3,4.8,1521,167,yes,30,150,15,4.4,chicken masala,none - mock price
+P190,chat masala,Spices,Generic,pack,Zepto,62,78,20.5,4.7,3928,149,yes,30,150,15,4.4,chat masala,none - mock price
+P191,popcorn,Snacks,Act II,pack,Zepto,36,40,15.0,4.4,3287,130,yes,30,150,15,4.4,popcorn,none - mock price
+P192,murukku,Snacks,Generic,pack,Zepto,58,65,15.4,4.6,908,103,yes,30,150,15,4.4,murukku|chakralu,none - mock price
+P193,mixture,Snacks,Haldiram,pack,Zepto,63,71,15.5,4.7,2517,159,yes,30,150,15,4.4,mixture,none - mock price
+P194,rusk,Bakery,Britannia,pack,Zepto,51,57,15.8,4.5,1277,14,yes,30,150,15,4.4,rusk,none - mock price
+P195,muffin,Bakery,Generic,pack,Zepto,65,73,16.4,4.5,1591,146,yes,30,150,15,4.4,muffin,none - mock price
+P196,croissant,Bakery,Generic,pack,Zepto,76,88,14.8,4.6,3748,106,yes,30,150,15,4.4,croissant,none - mock price
+P197,cake mix,Bakery,Generic,pack,Zepto,116,130,15.4,4.2,1341,95,yes,30,150,15,4.4,cake mix,none - mock price
+P198,wafers,Snacks,Lays,pack,Zepto,32,36,19.4,4.4,2079,73,yes,30,150,15,4.4,wafers,none - mock price
+P199,peanut chikki,Snacks,Generic,pack,Zepto,43,50,14.0,4.1,4143,87,yes,30,150,15,4.4,chikki,none - mock price
+P200,energy bar,Snacks,Generic,pack,Zepto,51,62,17.7,4.6,4364,158,yes,30,150,15,4.4,energy bar,none - mock price
+P201,green tea,Beverages,Lipton,pack,Zepto,152,193,21.2,4.5,2947,71,yes,30,150,15,4.4,green tea,none - mock price
+P202,cold coffee,Beverages,Generic,pack,Zepto,82,101,18.8,4.4,1430,171,yes,30,150,15,4.4,cold coffee,none - mock price
+P203,energy drink,Beverages,Red Bull,litre,Zepto,105,123,14.6,4.1,2949,194,yes,30,150,15,4.4,energy drink,none - mock price
+P204,soda,Beverages,Generic,litre,Zepto,36,40,17.5,4.4,4726,103,yes,30,150,15,4.4,soda,none - mock price
+P205,buttermilk flavoured,Beverages,Amul,litre,Zepto,30,35,14.3,4.1,2502,81,yes,30,150,15,4.4,buttermilk,none - mock price
+P206,rose syrup,Beverages,Rooh Afza,pack,Zepto,114,143,20.3,4.6,4067,78,yes,30,150,15,4.4,rose syrup,none - mock price
+P207,horlicks,Beverages,Horlicks,pack,Zepto,222,249,16.5,4.4,4768,46,yes,30,150,15,4.4,horlicks,none - mock price
+P208,bournvita,Beverages,Bournvita,pack,Zepto,222,258,15.5,4.4,3487,136,yes,30,150,15,4.4,bournvita,none - mock price
+P209,coconut water,Beverages,Generic,litre,Zepto,55,65,15.4,4.6,3494,63,yes,30,150,15,4.4,coconut water,none - mock price
+P210,sugarcane juice,Beverages,Generic,litre,Zepto,60,67,14.9,4.5,4567,83,yes,30,150,15,4.4,sugarcane juice,none - mock price
+P211,frozen peas,Frozen,Generic,pack,Zepto,73,84,17.9,4.1,1048,46,yes,30,150,15,4.4,frozen peas,none - mock price
+P212,frozen corn,Frozen,Generic,pack,Zepto,73,82,15.9,4.0,3648,46,yes,30,150,15,4.4,frozen corn,none - mock price
+P213,frozen paneer,Frozen,Generic,pack,Zepto,99,118,16.1,4.0,1129,168,yes,30,150,15,4.4,frozen paneer,none - mock price
+P214,ice cream vanilla,Frozen,Amul,pack,Zepto,144,168,14.3,4.3,1754,49,yes,30,150,15,4.4,ice cream vanilla,none - mock price
+P215,ice cream chocolate,Frozen,Amul,pack,Zepto,154,179,14.0,4.1,2365,44,yes,30,150,15,4.4,ice cream chocolate,none - mock price
+P216,ready dosa mix,Frozen,MTR,pack,Zepto,66,74,12.2,4.7,2000,148,yes,30,150,15,4.4,ready dosa,none - mock price
+P217,floor cleaner,Household,Lizol,pack,Zepto,118,140,15.7,4.6,3349,60,yes,30,150,15,4.4,floor cleaner,none - mock price
+P218,dishwash liquid,Household,Vim,pack,Zepto,143,160,22.5,4.8,3095,143,yes,30,150,15,4.4,dishwash,none - mock price
+P219,dishwash bar,Household,Vim,pack,Zepto,43,52,17.3,4.5,281,94,yes,30,150,15,4.4,dishwash bar,none - mock price
+P220,phenyl,Household,Generic,litre,Zepto,89,102,16.7,4.8,544,111,yes,30,150,15,4.4,phenyl,none - mock price
+P221,mosquito repellent,Household,Good Knight,pack,Zepto,78,87,17.2,4.1,2579,74,yes,30,150,15,4.4,mosquito repellent,none - mock price
+P222,air freshener,Household,Godrej,pack,Zepto,145,167,16.2,4.1,3213,166,yes,30,150,15,4.4,air freshener,none - mock price
+P223,laundry powder,Household,Surf Excel,pack,Zepto,192,215,16.3,4.8,2398,144,yes,30,150,15,4.4,laundry powder,none - mock price
+P224,toilet paper,Household,Generic,pack,Zepto,94,105,19.0,4.2,140,157,yes,30,150,15,4.4,toilet paper,none - mock price
+P225,tissue paper,Household,Generic,pack,Zepto,52,62,16.1,4.7,1003,131,yes,30,150,15,4.4,tissue,none - mock price
+P226,aluminium foil,Household,Generic,pack,Zepto,95,106,14.2,4.8,1799,57,yes,30,150,15,4.4,aluminium foil,none - mock price
+P227,garbage bags,Household,Generic,pack,Zepto,75,84,16.7,4.8,3602,96,yes,30,150,15,4.4,garbage bags,none - mock price
+P228,sponge,Household,Scotch-Brite,pack,Zepto,35,39,15.4,4.6,4699,88,yes,30,150,15,4.4,sponge,none - mock price
+P229,face wash,Personal Care,Himalaya,pack,Zepto,142,168,15.5,4.5,1297,200,yes,30,150,15,4.4,face wash,none - mock price
+P230,body lotion,Personal Care,Nivea,pack,Zepto,168,202,17.3,4.7,915,152,yes,30,150,15,4.4,body lotion,none - mock price
+P231,sunscreen,Personal Care,Generic,pack,Zepto,224,264,16.7,4.7,1084,198,yes,30,150,15,4.4,sunscreen,none - mock price
+P232,hair oil,Personal Care,Parachute,pack,Zepto,124,155,20.0,4.2,1253,33,yes,30,150,15,4.4,hair oil,none - mock price
+P233,conditioner,Personal Care,Generic,pack,Zepto,154,181,14.9,4.3,3083,76,yes,30,150,15,4.4,conditioner,none - mock price
+P234,razor,Personal Care,Gillette,pack,Zepto,95,114,16.7,4.3,4566,60,yes,30,150,15,4.4,razor,none - mock price
+P235,sanitary pads,Personal Care,Whisper,pack,Zepto,113,127,16.5,4.1,3481,110,yes,30,150,15,4.4,sanitary pads,none - mock price
+P236,hand wash,Personal Care,Dettol,pack,Zepto,79,95,16.8,4.6,4412,152,yes,30,150,15,4.4,hand wash,none - mock price
+P237,toothbrush,Personal Care,Colgate,pack,Zepto,54,62,14.5,4.6,2096,67,yes,30,150,15,4.4,toothbrush,none - mock price
+P238,mouthwash,Personal Care,Listerine,pack,Zepto,141,171,17.5,4.2,443,112,yes,30,150,15,4.4,mouthwash,none - mock price
+P239,deodorant,Personal Care,Axe,pack,Zepto,195,218,15.1,4.2,4606,193,yes,30,150,15,4.4,deodorant,none - mock price
+P240,lip balm,Personal Care,Generic,pack,Zepto,73,86,15.1,4.5,3092,17,yes,30,150,15,4.4,lip balm,none - mock price
+P241,diapers,Baby Care,Pampers,pack,Zepto,276,314,14.6,4.3,3885,106,yes,30,150,15,4.4,diapers,none - mock price
+P242,baby food,Baby Care,Cerelac,pack,Zepto,250,282,14.9,4.4,1378,117,yes,30,150,15,4.4,baby food,none - mock price
+P243,baby oil,Baby Care,Johnson,pack,Zepto,157,189,16.9,4.7,1082,33,yes,30,150,15,4.4,baby oil,none - mock price
+P244,baby soap,Baby Care,Johnson,pack,Zepto,69,84,17.9,4.5,2339,37,yes,30,150,15,4.4,baby soap,none - mock price
+P245,dog food,Pet Care,Pedigree,pack,Zepto,326,365,14.2,4.2,499,69,yes,30,150,15,4.4,dog food,none - mock price
+P246,cat food,Pet Care,Whiskas,pack,Zepto,301,337,17.5,4.0,3299,111,yes,30,150,15,4.4,cat food,none - mock price
+P247,salt iodised,Sugar & Salt,Tata,kg,Zepto,30,34,17.6,4.0,2249,90,yes,30,150,15,4.4,salt,none - mock price
+P248,rock salt,Sugar & Salt,Generic,kg,Zepto,56,63,14.3,4.8,330,139,yes,30,150,15,4.4,rock salt|saindhava lavanam,none - mock price
+P249,brown sugar,Sugar & Salt,Generic,kg,Zepto,72,84,14.3,4.7,1708,130,yes,30,150,15,4.4,brown sugar,none - mock price
+P250,vinegar,Grocery,Generic,litre,Zepto,63,73,13.7,4.7,3911,62,yes,30,150,15,4.4,vinegar,none - mock price
+P251,soya sauce,Grocery,Generic,pack,Zepto,86,102,16.7,4.4,2000,13,yes,30,150,15,4.4,soya sauce,none - mock price
+P252,tomato sauce,Grocery,Kissan,pack,Zepto,94,109,13.8,4.0,661,179,yes,30,150,15,4.4,tomato sauce,none - mock price
+P253,mayonnaise,Grocery,Generic,pack,Zepto,107,132,18.9,4.4,3774,44,yes,30,150,15,4.4,mayonnaise,none - mock price
+P254,oats instant,Grocery,Quaker,pack,Zepto,97,109,19.3,4.4,1462,102,yes,30,150,15,4.4,oats instant,none - mock price
+P255,cornflakes plain,Grocery,Kellogg,pack,Zepto,132,148,15.5,4.2,1369,42,yes,30,150,15,4.4,cornflakes,none - mock price
+P256,muesli,Grocery,Generic,pack,Zepto,214,240,17.9,4.6,1589,170,yes,30,150,15,4.4,muesli,none - mock price
+P257,dry fruits mix,Grocery,Generic,pack,Zepto,254,300,15.3,4.0,883,183,yes,30,150,15,4.4,dry fruits mix,none - mock price
+P258,saffron,Spices,Generic,pack,Zepto,472,529,16.8,4.8,2217,149,yes,30,150,15,4.4,kesar|kunkuma puvvu,none - mock price
+P259,tamarind,Grocery,Generic,kg,Zepto,121,157,22.9,4.0,3614,97,yes,30,150,15,4.4,imli|chintapandu,none - mock price
+P260,coconut milk,Grocery,Generic,pack,Zepto,80,90,22.2,4.6,412,131,yes,30,150,15,4.4,coconut milk,none - mock price
+P261,peanut oil,Oil & Ghee,Generic,litre,Zepto,203,227,16.3,4.5,1660,55,yes,30,150,15,4.4,peanut oil,none - mock price
+P262,rice bran oil,Oil & Ghee,Fortune,litre,Zepto,162,190,15.3,4.6,1026,24,yes,30,150,15,4.4,rice bran oil,none - mock price
+P263,atta multigrain,Grains & Flour,Aashirvaad,kg,Zepto,99,111,14.4,4.4,2535,175,yes,30,150,15,4.4,multigrain atta,none - mock price
+P264,wheat flour chakki,Grains & Flour,Generic,kg,Zepto,82,92,18.5,4.7,1663,189,yes,30,150,15,4.4,chakki atta,none - mock price
+P265,suji halwa mix,Grains & Flour,Generic,pack,Zepto,56,67,16.4,4.8,3926,92,yes,30,150,15,4.4,suji mix,none - mock price
+P266,custard powder,Grocery,Generic,pack,Zepto,51,62,17.7,4.6,4027,152,yes,30,150,15,4.4,custard powder,none - mock price
+P267,baking powder,Grocery,Generic,pack,Zepto,42,50,16.0,4.1,3944,31,yes,30,150,15,4.4,baking powder,none - mock price
+P268,yeast,Grocery,Generic,pack,Zepto,49,57,14.0,4.1,4453,134,yes,30,150,15,4.4,yeast,none - mock price
+P269,gelatin,Grocery,Generic,pack,Zepto,67,75,13.3,4.5,4452,25,yes,30,150,15,4.4,gelatin,none - mock price
+P270,chana masala,Spices,Generic,pack,Zepto,77,91,15.4,4.1,169,94,yes,30,150,15,4.4,chana masala,none - mock price
+P271,pav bhaji masala,Spices,Generic,pack,Zepto,85,95,12.6,4.1,992,168,yes,30,150,15,4.4,pav bhaji masala,none - mock price
+P272,tea masala,Spices,Generic,pack,Zepto,71,84,15.5,4.8,3303,75,yes,30,150,15,4.4,tea masala,none - mock price
+P273,pepper powder,Spices,Generic,pack,Zepto,91,102,11.8,4.6,2186,67,yes,30,150,15,4.4,pepper powder,none - mock price
+P274,cumin powder,Spices,Generic,pack,Zepto,82,95,15.8,4.2,4543,35,yes,30,150,15,4.4,cumin powder|jeera powder,none - mock price
+P275,coriander seeds,Spices,Generic,kg,Zepto,224,251,13.5,4.2,395,109,yes,30,150,15,4.4,coriander seeds,none - mock price
+P276,fennel seeds,Spices,Generic,kg,Zepto,235,288,18.4,4.6,4863,135,yes,30,150,15,4.4,saunf|sompu,none - mock price
+P277,poppy seeds,Spices,Generic,pack,Zepto,130,152,14.5,4.3,705,97,yes,30,150,15,4.4,khus khus|gasagasalu,none - mock price
+P278,nutmeg,Spices,Generic,pack,Zepto,141,167,16.2,4.6,1388,181,yes,30,150,15,4.4,jaiphal|jajikaya,none - mock price
+P279,mace,Spices,Generic,pack,Zepto,166,186,18.8,4.3,3332,134,yes,30,150,15,4.4,javantri,none - mock price
+P280,star anise,Spices,Generic,pack,Zepto,158,177,16.9,4.4,2462,30,yes,30,150,15,4.4,star anise,none - mock price
+P281,black cardamom,Spices,Generic,pack,Zepto,173,204,16.7,4.6,1542,83,yes,30,150,15,4.4,black cardamom,none - mock price
+P282,green chilli pickle,Grocery,Generic,pack,Zepto,90,108,16.7,4.2,1002,68,yes,30,150,15,4.4,chilli pickle,none - mock price
+P283,mango pickle,Grocery,Generic,pack,Zepto,117,134,12.7,4.4,987,83,yes,30,150,15,4.4,mango pickle|avakaya,none - mock price
+P284,lemon pickle,Grocery,Generic,pack,Zepto,114,129,14.7,4.5,2109,46,yes,30,150,15,4.4,lemon pickle|nimma kaya,none - mock price
+P285,garlic pickle,Grocery,Generic,pack,Zepto,118,132,12.9,4.0,1593,122,yes,30,150,15,4.4,garlic pickle,none - mock price
+P286,mixed pickle,Grocery,Generic,pack,Zepto,101,127,20.5,4.6,1010,164,yes,30,150,15,4.4,mixed pickle,none - mock price
+P287,curry paste,Grocery,Generic,pack,Zepto,99,114,16.7,4.7,2717,20,yes,30,150,15,4.4,curry paste,none - mock price
+P288,ginger garlic paste,Grocery,Generic,pack,Zepto,69,80,13.8,4.6,3341,85,yes,30,150,15,4.4,ginger garlic paste,none - mock price
+P289,tamarind paste,Grocery,Generic,pack,Zepto,62,74,16.2,4.1,1902,84,yes,30,150,15,4.4,tamarind paste,none - mock price
+P290,aloo bhujia,Snacks,Haldiram,pack,Zepto,58,65,15.4,4.0,453,147,yes,30,150,15,4.4,aloo bhujia,none - mock price
+P291,sev,Snacks,Generic,pack,Zepto,49,55,12.7,4.4,4199,38,yes,30,150,15,4.4,sev,none - mock price
+P292,khakra,Snacks,Generic,pack,Zepto,63,71,16.9,4.1,4229,51,yes,30,150,15,4.4,khakra,none - mock price
+P293,thepla mix,Grocery,Generic,pack,Zepto,73,82,14.6,4.7,3056,98,yes,30,150,15,4.4,thepla mix,none - mock price
+P294,upma mix,Grocery,MTR,pack,Zepto,57,64,20.3,4.1,1633,85,yes,30,150,15,4.4,upma mix,none - mock price
+P295,poha mix,Grocery,Generic,pack,Zepto,48,60,20.0,4.8,2963,98,yes,30,150,15,4.4,poha mix,none - mock price
+P296,idli mix,Grocery,MTR,pack,Zepto,57,68,16.2,4.3,1481,46,yes,30,150,15,4.4,idli mix,none - mock price
+P297,vada mix,Grocery,Generic,pack,Zepto,61,73,17.8,4.1,1322,75,yes,30,150,15,4.4,vada mix,none - mock price
+P298,gulab jamun mix,Grocery,Generic,pack,Zepto,94,106,12.3,4.7,864,180,yes,30,150,15,4.4,gulab jamun mix,none - mock price
+P299,kheer mix,Grocery,Generic,pack,Zepto,88,99,14.1,4.6,2853,41,yes,30,150,15,4.4,kheer mix,none - mock price
+P300,custard apple,Fruits,Generic,kg,Zepto,136,157,17.2,4.8,2868,171,yes,30,150,15,4.4,custard apple|sitaphal,none - mock price

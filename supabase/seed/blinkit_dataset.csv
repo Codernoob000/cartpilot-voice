@@ -1,0 +1,301 @@
+product_id,item,category,brand,unit,platform,price_inr,mrp_inr,discount_pct,rating,review_count,stock_qty,in_stock,delivery_fee_inr,free_above_inr,avg_delivery_min,platform_rating,aliases,real_example_product
+P001,atta,Grocery,Generic,kg,Blinkit,75,93,19.4,4.3,4091,148,yes,25,150,18,4.3,wheat flour|gehu atta|godhuma pindi,none - mock price
+P002,maida,Grocery,Generic,kg,Blinkit,48,55,20.0,4.8,4465,151,yes,25,150,18,4.3,refined flour|maida,none - mock price
+P003,besan,Grocery,Generic,kg,Blinkit,68,76,14.5,4.0,1646,33,yes,25,150,18,4.3,gram flour|senaga pindi,none - mock price
+P004,sooji,Grocery,Generic,kg,Blinkit,52,60,13.3,4.1,3547,138,yes,25,150,18,4.3,rava|bombay rava,none - mock price
+P005,rice basmati,Grocery,Generic,kg,Blinkit,110,131,21.4,4.1,4691,110,yes,25,150,18,4.3,basmati rice|basmati biyyam,Delight Basmati Rice - Superior Flavour Absorption (Long Grain) | 1 kg | Rs 126.0
+P006,rice sona masoori,Grocery,Generic,kg,Blinkit,68,76,17.1,4.3,4349,58,yes,25,150,18,4.3,sona masoori|sona masoori biyyam,Delight Basmati Rice - Superior Flavour Absorption (Long Grain) | 1 kg | Rs 126.0
+P007,poha,Grocery,Generic,kg,Blinkit,55,62,14.5,4.5,2512,187,yes,25,150,18,4.3,flattened rice|atukulu,none - mock price
+P008,oats,Grocery,Generic,kg,Blinkit,145,162,17.3,4.1,3319,100,yes,25,150,18,4.3,oats,none - mock price
+P009,wheat,Grocery,Generic,kg,Blinkit,45,52,13.5,4.1,53,44,yes,25,150,18,4.3,gehun|godhuma,none - mock price
+P010,jowar,Grocery,Generic,kg,Blinkit,58,66,16.7,4.4,1598,179,yes,25,150,18,4.3,sorghum|jonna,none - mock price
+P011,bajra,Grocery,Generic,kg,Blinkit,55,65,21.5,4.7,2156,195,yes,25,150,18,4.3,pearl millet|sajja,none - mock price
+P012,corn flour,Grocery,Generic,kg,Blinkit,62,73,15.1,4.5,3178,18,yes,25,150,18,4.3,makka pindi,none - mock price
+P013,idli rice,Grocery,Generic,kg,Blinkit,60,67,14.9,4.5,3545,132,yes,25,150,18,4.3,idli biyyam,none - mock price
+P014,toor dal,Grocery,Generic,kg,Blinkit,155,186,18.8,4.2,963,54,yes,25,150,18,4.3,arhar dal|kandi pappu,Tur / Arhar Dal | 1 kg | Rs 221.0
+P015,moong dal,Grocery,Generic,kg,Blinkit,130,146,16.4,4.3,3440,95,yes,25,150,18,4.3,pesara pappu,none - mock price
+P016,chana dal,Grocery,Generic,kg,Blinkit,95,112,15.2,4.0,158,91,yes,25,150,18,4.3,senaga pappu,none - mock price
+P017,masoor dal,Grocery,Generic,kg,Blinkit,105,123,14.6,4.4,3205,14,yes,25,150,18,4.3,red lentil|erra pappu,none - mock price
+P018,urad dal,Grocery,Generic,kg,Blinkit,140,169,17.2,4.6,434,126,yes,25,150,18,4.3,minapa pappu,none - mock price
+P019,rajma,Grocery,Generic,kg,Blinkit,150,169,13.0,4.1,382,188,yes,25,150,18,4.3,kidney beans|rajma,none - mock price
+P020,chana,Grocery,Generic,kg,Blinkit,90,106,15.1,4.4,779,122,yes,25,150,18,4.3,chickpeas|senagalu,none - mock price
+P021,moong whole,Grocery,Generic,kg,Blinkit,125,148,15.5,4.2,1078,105,yes,25,150,18,4.3,whole moong|pesalu,none - mock price
+P022,green peas,Grocery,Generic,kg,Blinkit,85,99,20.2,4.7,3489,49,yes,25,150,18,4.3,matar|batani,none - mock price
+P023,soya chunks,Grocery,Generic,kg,Blinkit,120,134,14.2,4.6,964,44,yes,25,150,18,4.3,soya,none - mock price
+P024,sunflower oil,Grocery,Generic,litre,Blinkit,165,185,16.8,4.5,3908,33,yes,25,150,18,4.3,sunflower oil,none - mock price
+P025,groundnut oil,Grocery,Generic,litre,Blinkit,185,207,16.4,4.4,1079,154,yes,25,150,18,4.3,peanut oil|palli noone,none - mock price
+P026,mustard oil,Grocery,Generic,litre,Blinkit,175,200,14.5,4.1,2580,20,yes,25,150,18,4.3,sarso tel|avalu noone,none - mock price
+P027,coconut oil,Grocery,Generic,litre,Blinkit,220,246,14.6,4.7,4288,123,yes,25,150,18,4.3,kobbari noone,none - mock price
+P028,olive oil,Grocery,Generic,litre,Blinkit,450,539,19.7,4.5,2736,129,yes,25,150,18,4.3,olive oil,none - mock price
+P029,ghee,Grocery,Generic,litre,Blinkit,650,745,12.8,4.7,2579,140,yes,25,150,18,4.3,ghee|neyyi,Cultured Desi Cow A2 Gir Ghee | 250 ml | Rs 888.0
+P030,sugar,Grocery,Generic,kg,Blinkit,45,53,18.9,4.8,634,22,yes,25,150,18,4.3,cheeni|chakera,Sugar | 1 kg | Rs 129.0
+P031,jaggery,Grocery,Generic,kg,Blinkit,70,78,15.4,4.7,2680,53,yes,25,150,18,4.3,gur|bellam,none - mock price
+P032,salt,Grocery,Generic,kg,Blinkit,28,34,17.6,4.2,4380,158,yes,25,150,18,4.3,namak|uppu,none - mock price
+P033,oil,Grocery,Generic,litre,Blinkit,165,190,13.2,4.4,2942,65,yes,25,150,18,4.3,tel|noone,Rice Bran Oil (Akki Enne) | 870 g | Rs 162.0
+P034,turmeric powder,Grocery,Generic,kg,Blinkit,220,260,15.4,4.7,4594,107,yes,25,150,18,4.3,haldi|pasupu,none - mock price
+P035,chilli powder,Grocery,Generic,kg,Blinkit,260,291,17.2,4.1,3731,146,yes,25,150,18,4.3,lal mirch|karam,none - mock price
+P036,coriander powder,Grocery,Generic,kg,Blinkit,240,269,14.1,4.0,4419,59,yes,25,150,18,4.3,dhaniya|dhaniyalu,none - mock price
+P037,garam masala,Grocery,Generic,pack,Blinkit,85,102,20.6,4.2,4307,102,yes,25,150,18,4.3,garam masala,none - mock price
+P038,cumin seeds,Grocery,Generic,kg,Blinkit,380,451,18.2,4.1,2347,129,yes,25,150,18,4.3,jeera|jeelakarra,none - mock price
+P039,mustard seeds,Grocery,Generic,kg,Blinkit,140,160,13.8,4.1,1084,125,yes,25,150,18,4.3,rai|avalu,none - mock price
+P040,black pepper,Grocery,Generic,pack,Blinkit,95,113,16.8,4.3,827,145,yes,25,150,18,4.3,kali mirch|miriyalu,none - mock price
+P041,cardamom,Grocery,Generic,pack,Blinkit,120,134,14.2,4.5,4703,48,yes,25,150,18,4.3,elaichi|elakulu,none - mock price
+P042,cinnamon,Grocery,Generic,pack,Blinkit,75,85,15.3,4.1,4831,28,yes,25,150,18,4.3,dalchini|dalchina chekka,none - mock price
+P043,cloves,Grocery,Generic,pack,Blinkit,110,131,16.0,4.2,1356,126,yes,25,150,18,4.3,laung|lavangalu,none - mock price
+P044,bay leaves,Grocery,Generic,pack,Blinkit,45,50,14.0,4.3,888,84,yes,25,150,18,4.3,tej patta|biryani aaku,none - mock price
+P045,ginger powder,Grocery,Generic,pack,Blinkit,65,78,16.7,4.6,97,52,yes,25,150,18,4.3,sonth|shonti,none - mock price
+P046,milk,Grocery,Generic,litre,Blinkit,207,232,25.9,4.4,4299,39,yes,25,150,18,4.3,doodh|paalu,Gold Full Cream Milk | 500 ml | Rs 34.0
+P047,curd,Grocery,Generic,pack,Blinkit,35,39,17.9,4.3,3896,200,yes,25,150,18,4.3,dahi|perugu,none - mock price
+P048,paneer,Grocery,Generic,pack,Blinkit,95,109,18.3,4.7,1550,64,yes,25,150,18,4.3,paneer,High Protein Paneer | 200 g | Rs 173.0
+P049,cheese,Grocery,Generic,pack,Blinkit,130,152,15.8,4.3,3557,85,yes,25,150,18,4.3,cheese,none - mock price
+P050,butter,Grocery,Generic,pack,Blinkit,58,65,16.9,4.7,1522,112,yes,25,150,18,4.3,makhan|venna,French Style Butter Cookies | 112.5 g | Rs 178.0
+P051,buttermilk,Grocery,Generic,litre,Blinkit,25,30,16.7,4.7,4765,98,yes,25,150,18,4.3,chaas|majjiga,none - mock price
+P052,milk powder,Grocery,Generic,pack,Blinkit,220,265,17.0,4.7,1224,199,yes,25,150,18,4.3,milk powder,Gold Full Cream Milk | 500 ml | Rs 34.0
+P053,eggs,Grocery,Generic,dozen,Blinkit,85,99,21.2,4.1,3140,195,yes,25,150,18,4.3,ande|guddu,none - mock price
+P054,cream,Grocery,Generic,pack,Blinkit,70,81,13.6,4.2,759,181,yes,25,150,18,4.3,cream,none - mock price
+P055,yogurt,Grocery,Generic,pack,Blinkit,45,52,17.3,4.1,3155,96,yes,25,150,18,4.3,yogurt,none - mock price
+P056,onions,Grocery,Generic,kg,Blinkit,90,112,19.6,4.5,3911,75,yes,25,150,18,4.3,pyaaz|ullipayalu,none - mock price
+P057,tomato,Grocery,Generic,kg,Blinkit,40,45,15.6,4.1,562,50,yes,25,150,18,4.3,tamatar|tomata,none - mock price
+P058,potato,Grocery,Generic,kg,Blinkit,35,43,18.6,4.6,2013,63,yes,25,150,18,4.3,aloo|bangaladumpa,none - mock price
+P059,brinjal,Grocery,Generic,kg,Blinkit,45,54,20.4,4.1,4186,113,yes,25,150,18,4.3,baingan|vankaya,none - mock price
+P060,ladyfinger,Grocery,Generic,kg,Blinkit,55,62,16.1,4.7,2561,72,yes,25,150,18,4.3,bhindi|bendakaya,none - mock price
+P061,cauliflower,Grocery,Generic,kg,Blinkit,48,57,15.8,4.7,1117,112,yes,25,150,18,4.3,phool gobhi|cauliflower,none - mock price
+P062,cabbage,Grocery,Generic,kg,Blinkit,32,37,16.2,4.6,4347,143,yes,25,150,18,4.3,patta gobhi|cabbage,none - mock price
+P063,carrot,Grocery,Generic,kg,Blinkit,60,68,16.2,4.6,342,147,yes,25,150,18,4.3,gajar|carrot,none - mock price
+P064,beans,Grocery,Generic,kg,Blinkit,65,76,14.5,4.6,803,137,yes,25,150,18,4.3,green beans|beans,none - mock price
+P065,capsicum,Grocery,Generic,kg,Blinkit,70,82,14.6,4.5,1267,83,yes,25,150,18,4.3,shimla mirch|capsicum,none - mock price
+P066,cucumber,Grocery,Generic,kg,Blinkit,38,43,18.6,4.1,1039,47,yes,25,150,18,4.3,kheera|dosakaya,none - mock price
+P067,lemon,Grocery,Generic,kg,Blinkit,80,95,22.1,4.0,4392,187,yes,25,150,18,4.3,nimbu|nimma,none - mock price
+P068,ginger,Grocery,Generic,kg,Blinkit,120,142,15.5,4.7,4815,23,yes,25,150,18,4.3,adrak|allam,none - mock price
+P069,garlic,Grocery,Generic,kg,Blinkit,180,202,17.3,4.6,2603,193,yes,25,150,18,4.3,lehsun|vellulli,none - mock price
+P070,coriander leaves,Grocery,Generic,pack,Blinkit,15,18,16.7,4.1,2407,161,yes,25,150,18,4.3,hara dhaniya|kothimeera,none - mock price
+P071,curry leaves,Grocery,Generic,pack,Blinkit,12,13,15.4,4.2,3445,115,yes,25,150,18,4.3,kadi patta|karivepaku,none - mock price
+P072,spinach,Grocery,Generic,pack,Blinkit,25,29,20.7,4.1,3072,72,yes,25,150,18,4.3,palak|palakura,none - mock price
+P073,beetroot,Grocery,Generic,kg,Blinkit,50,58,19.0,4.0,1026,193,yes,25,150,18,4.3,chukandar|beetroot,none - mock price
+P074,radish,Grocery,Generic,kg,Blinkit,40,48,16.7,4.3,4191,43,yes,25,150,18,4.3,mooli|mullangi,none - mock price
+P075,pumpkin,Grocery,Generic,kg,Blinkit,35,41,17.1,4.2,2093,189,yes,25,150,18,4.3,kaddu|gummadikaya,none - mock price
+P076,bottle gourd,Grocery,Generic,kg,Blinkit,42,47,14.9,4.5,3368,130,yes,25,150,18,4.3,lauki|sorakaya,none - mock price
+P077,bitter gourd,Grocery,Generic,kg,Blinkit,58,67,13.4,4.2,823,193,yes,25,150,18,4.3,karela|kakarakaya,none - mock price
+P078,drumstick,Grocery,Generic,kg,Blinkit,90,101,14.9,4.0,3375,189,yes,25,150,18,4.3,sahjan|munagakaya,none - mock price
+P079,raw banana,Grocery,Generic,kg,Blinkit,45,55,18.2,4.0,4463,140,yes,25,150,18,4.3,kacha kela|arati kaya,none - mock price
+P080,sweet corn,Grocery,Generic,pack,Blinkit,35,43,18.6,4.7,2752,154,yes,25,150,18,4.3,makka|sweet corn,none - mock price
+P081,banana,Grocery,Generic,dozen,Blinkit,50,56,16.1,4.4,4770,17,yes,25,150,18,4.3,kela|arati pandu,none - mock price
+P082,apple,Grocery,Generic,kg,Blinkit,140,159,14.5,4.0,1180,96,yes,25,150,18,4.3,seb|apple,none - mock price
+P083,orange,Grocery,Generic,kg,Blinkit,90,101,14.9,4.4,4401,113,yes,25,150,18,4.3,santra|orange,none - mock price
+P084,mango,Grocery,Generic,kg,Blinkit,120,138,18.8,4.5,3193,22,yes,25,150,18,4.3,aam|mamidi,none - mock price
+P085,papaya,Grocery,Generic,kg,Blinkit,55,66,19.7,4.7,4123,111,yes,25,150,18,4.3,papita|boppayi,none - mock price
+P086,grapes,Grocery,Generic,kg,Blinkit,110,130,21.5,4.5,3346,147,yes,25,150,18,4.3,angoor|draksha,none - mock price
+P087,pomegranate,Grocery,Generic,kg,Blinkit,150,172,16.3,4.4,377,57,yes,25,150,18,4.3,anar|danimma,none - mock price
+P088,watermelon,Grocery,Generic,kg,Blinkit,35,39,15.4,4.6,3071,98,yes,25,150,18,4.3,tarbooz|puchakaya,none - mock price
+P089,guava,Grocery,Generic,kg,Blinkit,70,84,16.7,4.5,2934,157,yes,25,150,18,4.3,amrood|jama,none - mock price
+P090,pineapple,Grocery,Generic,kg,Blinkit,85,100,15.0,4.5,776,140,yes,25,150,18,4.3,ananas|pineapple,none - mock price
+P091,lemon fruit,Grocery,Generic,kg,Blinkit,80,94,19.1,4.4,2033,180,yes,25,150,18,4.3,nimbu,none - mock price
+P092,coconut,Grocery,Generic,piece,Blinkit,35,39,15.4,4.5,3765,127,yes,25,150,18,4.3,nariyal|kobbari kaya,none - mock price
+P093,bread,Grocery,Generic,pack,Blinkit,45,50,12.0,4.3,1432,10,yes,25,150,18,4.3,bread,Zero Maida 100% Whole Wheat Bread | 400 g | Rs 65.0
+P094,biscuits,Grocery,Generic,pack,Blinkit,30,35,14.3,4.8,2067,99,yes,25,150,18,4.3,biscuit,none - mock price
+P095,chips,Grocery,Generic,pack,Blinkit,25,30,23.3,4.3,222,42,yes,25,150,18,4.3,chips,Kettle Chips (Basil Thai) No Palm Oil Snacks | 58 g | Rs 51.0
+P096,namkeen,Grocery,Generic,pack,Blinkit,55,62,12.9,4.0,2187,152,yes,25,150,18,4.3,namkeen,none - mock price
+P097,noodles,Grocery,Generic,pack,Blinkit,45,54,20.4,4.1,3283,127,yes,25,150,18,4.3,noodles|maggi,Veg Hakka Noodles | 150 g | Rs 22.0
+P098,pasta,Grocery,Generic,pack,Blinkit,85,95,14.7,4.7,3555,70,yes,25,150,18,4.3,pasta,none - mock price
+P099,tea,Grocery,Generic,pack,Blinkit,140,157,14.0,4.0,181,166,yes,25,150,18,4.3,chai|tea,none - mock price
+P100,coffee,Grocery,Generic,pack,Blinkit,180,215,19.5,4.2,2129,33,yes,25,150,18,4.3,coffee,Xpresso Intense Java Strong Instant Coffee | 100 g | Rs 439.0
+P101,juice,Grocery,Generic,litre,Blinkit,95,112,16.1,4.4,3553,81,yes,25,150,18,4.3,juice,Litchi Juice | 1 ltr | Rs 79.0
+P102,soft drink,Grocery,Generic,litre,Blinkit,55,62,17.7,4.7,847,187,yes,25,150,18,4.3,cold drink,none - mock price
+P103,water bottle,Grocery,Generic,litre,Blinkit,22,27,18.5,4.2,2851,19,yes,25,150,18,4.3,water bottle,none - mock price
+P104,sugar free,Grocery,Generic,pack,Blinkit,90,109,17.4,4.1,3374,10,yes,25,150,18,4.3,sugar free,Sugar | 1 kg | Rs 129.0
+P105,honey,Grocery,Generic,pack,Blinkit,150,177,19.8,4.0,3813,35,yes,25,150,18,4.3,shahad|thene,none - mock price
+P106,jam,Grocery,Generic,pack,Blinkit,95,106,14.2,4.3,3465,111,yes,25,150,18,4.3,jam,none - mock price
+P107,ketchup,Grocery,Generic,pack,Blinkit,85,95,16.8,4.5,898,83,yes,25,150,18,4.3,ketchup,none - mock price
+P108,pickle,Grocery,Generic,pack,Blinkit,110,133,18.8,4.6,3657,77,yes,25,150,18,4.3,achar|ooragaya,none - mock price
+P109,papad,Grocery,Generic,pack,Blinkit,40,47,19.1,4.7,4534,132,yes,25,150,18,4.3,papad|appadam,none - mock price
+P110,vermicelli,Grocery,Generic,pack,Blinkit,45,50,12.0,4.1,2594,14,yes,25,150,18,4.3,seviyan|semiya,none - mock price
+P111,cornflakes,Grocery,Generic,pack,Blinkit,120,146,17.8,4.2,2728,59,yes,25,150,18,4.3,cornflakes,none - mock price
+P112,peanut butter,Grocery,Generic,pack,Blinkit,160,186,14.0,4.2,525,37,yes,25,150,18,4.3,peanut butter,none - mock price
+P113,chocolate,Grocery,Generic,pack,Blinkit,65,73,16.4,4.7,3884,56,yes,25,150,18,4.3,chocolate,Best Bite Chocolate Filled Waffle Cones - Belgian Chocolate | 50 g | Rs 97.0
+P114,ice cream,Grocery,Generic,pack,Blinkit,140,168,16.7,4.3,2905,165,yes,25,150,18,4.3,ice cream,none - mock price
+P115,detergent,Grocery,Generic,pack,Blinkit,120,140,14.3,4.6,2070,81,yes,25,150,18,4.3,detergent,Plus Double Power Washing Detergent Powder (Jasmine & Rose) | 10 kg | Rs 894.0
+P116,soap,Grocery,Generic,pack,Blinkit,45,52,19.2,4.2,113,138,yes,25,150,18,4.3,soap|sabun,Cream Beauty Bathing Soap (125 g) - Buy 4 Get 1 Free | 5 x 125 g | Rs 380.0
+P117,shampoo,Grocery,Generic,pack,Blinkit,130,153,15.0,4.7,704,20,yes,25,150,18,4.3,shampoo,Absolut Repair Damage Shampoo | 300 ml | Rs 795.0
+P118,toothpaste,Grocery,Generic,pack,Blinkit,85,102,21.6,4.3,975,86,yes,25,150,18,4.3,toothpaste,White Now Stain Eraser Whitening Toothpaste | 100 g | Rs 145.0
+P119,toilet cleaner,Grocery,Generic,pack,Blinkit,110,123,16.3,4.5,1089,43,yes,25,150,18,4.3,toilet cleaner,none - mock price
+P120,green chilli,Vegetables,Generic,kg,Blinkit,60,68,13.2,4.0,3035,79,yes,25,150,18,4.3,hari mirch|pachi mirchi,none - mock price
+P121,spring onion,Vegetables,Generic,kg,Blinkit,55,63,15.9,4.5,2134,136,yes,25,150,18,4.3,hara pyaaz,none - mock price
+P122,mint leaves,Vegetables,Generic,pack,Blinkit,18,20,15.0,4.3,100,91,yes,25,150,18,4.3,pudina,none - mock price
+P123,fenugreek leaves,Vegetables,Generic,pack,Blinkit,22,26,15.4,4.3,4475,173,yes,25,150,18,4.3,methi|menthaku,none - mock price
+P124,amaranth leaves,Vegetables,Generic,pack,Blinkit,25,29,13.8,4.4,1187,25,yes,25,150,18,4.3,thotakura,none - mock price
+P125,raw mango,Vegetables,Generic,kg,Blinkit,85,101,15.8,4.3,1457,98,yes,25,150,18,4.3,kacha aam|mamidi kaya,none - mock price
+P126,tender coconut,Vegetables,Generic,piece,Blinkit,40,46,13.0,4.1,2927,29,yes,25,150,18,4.3,nariyal pani,none - mock price
+P127,green peas fresh,Vegetables,Generic,kg,Blinkit,95,113,15.9,4.1,4047,102,yes,25,150,18,4.3,matar,none - mock price
+P128,baby corn,Vegetables,Generic,pack,Blinkit,45,52,15.4,4.2,473,145,yes,25,150,18,4.3,baby corn,none - mock price
+P129,mushroom,Vegetables,Generic,pack,Blinkit,55,62,16.1,4.5,1055,15,yes,25,150,18,4.3,mushroom|puttagodugu,none - mock price
+P130,sweet potato,Vegetables,Generic,kg,Blinkit,48,55,16.4,4.2,1177,17,yes,25,150,18,4.3,shakarkand|chilakada dumpa,none - mock price
+P131,yam,Vegetables,Generic,kg,Blinkit,62,71,12.7,4.8,245,192,yes,25,150,18,4.3,suran|kandagadda,none - mock price
+P132,cluster beans,Vegetables,Generic,kg,Blinkit,58,65,16.9,4.5,4041,26,yes,25,150,18,4.3,gavar|goruchikkudu,none - mock price
+P133,ridge gourd,Vegetables,Generic,kg,Blinkit,46,55,20.0,4.2,4120,29,yes,25,150,18,4.3,turai|beerakaya,none - mock price
+P134,snake gourd,Vegetables,Generic,kg,Blinkit,44,53,17.0,4.3,4312,60,yes,25,150,18,4.3,padwal|potlakaya,none - mock price
+P135,ash gourd,Vegetables,Generic,kg,Blinkit,38,43,16.3,4.8,1629,142,yes,25,150,18,4.3,petha|boodida gummadikaya,none - mock price
+P136,curry banana,Vegetables,Generic,kg,Blinkit,52,58,15.5,4.3,3312,68,yes,25,150,18,4.3,curry banana,none - mock price
+P137,ivy gourd,Vegetables,Generic,kg,Blinkit,50,59,20.3,4.4,859,17,yes,25,150,18,4.3,kundru|dondakaya,none - mock price
+P138,broad beans,Vegetables,Generic,kg,Blinkit,68,82,17.1,4.2,4768,139,yes,25,150,18,4.3,sem|chikkudu,none - mock price
+P139,turnip,Vegetables,Generic,kg,Blinkit,42,47,14.9,4.3,2600,114,yes,25,150,18,4.3,shaljam,none - mock price
+P140,kiwi,Fruits,Zespri,kg,Blinkit,280,337,22.0,4.1,727,87,yes,25,150,18,4.3,kiwi,none - mock price
+P141,strawberry,Fruits,Generic,pack,Blinkit,120,144,19.4,4.1,3338,187,yes,25,150,18,4.3,strawberry,none - mock price
+P142,plum,Fruits,Generic,kg,Blinkit,160,184,14.1,4.3,3696,166,yes,25,150,18,4.3,aloo bukhara,none - mock price
+P143,peach,Fruits,Generic,kg,Blinkit,180,206,15.5,4.6,224,173,yes,25,150,18,4.3,aadu,none - mock price
+P144,pear,Fruits,Generic,kg,Blinkit,130,151,13.9,4.2,158,89,yes,25,150,18,4.3,nashpati,none - mock price
+P145,muskmelon,Fruits,Generic,kg,Blinkit,48,56,17.9,4.4,2097,30,yes,25,150,18,4.3,kharbooja,none - mock price
+P146,dates,Fruits,Generic,pack,Blinkit,140,157,17.8,4.6,4483,184,yes,25,150,18,4.3,khajoor|kharjuram,none - mock price
+P147,figs,Fruits,Generic,pack,Blinkit,180,202,13.4,4.3,4353,13,yes,25,150,18,4.3,anjeer,none - mock price
+P148,raisins,Fruits,Generic,pack,Blinkit,110,127,18.9,4.2,1016,85,yes,25,150,18,4.3,kishmish|endu draksha,none - mock price
+P149,cashew nuts,Fruits,Generic,pack,Blinkit,220,246,17.9,4.2,1615,193,yes,25,150,18,4.3,kaju|jeedipappu,none - mock price
+P150,almonds,Fruits,Generic,pack,Blinkit,260,312,21.5,4.1,1237,110,yes,25,150,18,4.3,badam,none - mock price
+P151,walnuts,Fruits,Generic,pack,Blinkit,320,363,17.4,4.0,1104,132,yes,25,150,18,4.3,akhrot,none - mock price
+P152,pistachios,Fruits,Generic,pack,Blinkit,340,381,13.6,4.3,2547,94,yes,25,150,18,4.3,pista,none - mock price
+P153,peanuts,Fruits,Generic,kg,Blinkit,95,114,16.7,4.2,4427,133,yes,25,150,18,4.3,moongphali|palli,none - mock price
+P154,coconut dry,Fruits,Generic,pack,Blinkit,65,74,13.5,4.2,4451,176,yes,25,150,18,4.3,khopra|endu kobbari,none - mock price
+P155,ragi flour,Grains & Flour,Aashirvaad,kg,Blinkit,62,71,16.9,4.7,255,107,yes,25,150,18,4.3,ragi|nachni,none - mock price
+P156,jowar flour,Grains & Flour,Generic,kg,Blinkit,58,66,18.2,4.6,3869,121,yes,25,150,18,4.3,jonna pindi,none - mock price
+P157,bajra flour,Grains & Flour,Generic,kg,Blinkit,56,65,13.8,4.6,2855,151,yes,25,150,18,4.3,sajja pindi,none - mock price
+P158,rice flour,Grains & Flour,Generic,kg,Blinkit,54,64,17.2,4.1,4400,122,yes,25,150,18,4.3,chawal atta|biyyam pindi,none - mock price
+P159,quinoa,Grains & Flour,Generic,kg,Blinkit,280,338,17.2,4.8,1276,112,yes,25,150,18,4.3,quinoa,none - mock price
+P160,semolina fine,Grains & Flour,Generic,kg,Blinkit,52,60,13.3,4.2,3994,14,yes,25,150,18,4.3,rava,none - mock price
+P161,barley,Grains & Flour,Generic,kg,Blinkit,72,84,20.2,4.6,595,154,yes,25,150,18,4.3,jau,none - mock price
+P162,millet mix,Grains & Flour,Generic,kg,Blinkit,120,137,16.8,4.5,659,108,yes,25,150,18,4.3,millet,none - mock price
+P163,brown rice,Grains & Flour,Generic,kg,Blinkit,95,114,16.7,4.2,3912,151,yes,25,150,18,4.3,brown rice,none - mock price
+P164,idli batter,Grains & Flour,Generic,pack,Blinkit,55,64,17.2,4.2,4537,168,yes,25,150,18,4.3,idli batter,none - mock price
+P165,dosa batter,Grains & Flour,Generic,pack,Blinkit,55,66,16.7,4.2,1865,25,yes,25,150,18,4.3,dosa batter,none - mock price
+P166,horse gram,Pulses & Dal,Generic,kg,Blinkit,110,128,18.0,4.7,1055,84,yes,25,150,18,4.3,kulthi|ulavalu,none - mock price
+P167,black chana,Pulses & Dal,Generic,kg,Blinkit,98,110,17.3,4.2,3353,28,yes,25,150,18,4.3,kala chana|nalla senagalu,none - mock price
+P168,kabuli chana,Pulses & Dal,Generic,kg,Blinkit,115,139,21.6,4.8,3169,24,yes,25,150,18,4.3,kabuli chana,none - mock price
+P169,red kidney beans,Pulses & Dal,Generic,kg,Blinkit,155,178,13.5,4.2,2496,180,yes,25,150,18,4.3,rajma,none - mock price
+P170,lobiya,Pulses & Dal,Generic,kg,Blinkit,120,143,16.8,4.0,2885,56,yes,25,150,18,4.3,lobiya|bobbarlu,none - mock price
+P171,sprouted moong,Pulses & Dal,Generic,pack,Blinkit,45,54,18.5,4.8,599,177,yes,25,150,18,4.3,sprouted moong,none - mock price
+P172,flavoured milk,Dairy & Eggs,Amul,litre,Blinkit,85,95,15.8,4.7,1651,172,yes,25,150,18,4.3,flavoured milk,none - mock price
+P173,lassi,Dairy & Eggs,Amul,litre,Blinkit,45,50,12.0,4.3,490,11,yes,25,150,18,4.3,lassi,none - mock price
+P174,cheese slices,Dairy & Eggs,Amul,pack,Blinkit,135,157,14.0,4.1,452,114,yes,25,150,18,4.3,cheese slices,none - mock price
+P175,mozzarella,Dairy & Eggs,Amul,pack,Blinkit,150,180,17.8,4.8,581,10,yes,25,150,18,4.3,mozzarella,none - mock price
+P176,condensed milk,Dairy & Eggs,Amul,pack,Blinkit,125,150,16.7,4.4,4902,80,yes,25,150,18,4.3,condensed milk,none - mock price
+P177,khoya,Dairy & Eggs,Generic,pack,Blinkit,110,123,14.6,4.5,491,87,yes,25,150,18,4.3,khoya,none - mock price
+P178,mustard oil small,Oil & Ghee,Fortune,litre,Blinkit,180,209,16.7,4.8,1285,39,yes,25,150,18,4.3,mustard oil,none - mock price
+P179,sesame oil,Oil & Ghee,Generic,litre,Blinkit,240,283,15.2,4.7,3442,149,yes,25,150,18,4.3,til oil|nuvvula noone,none - mock price
+P180,vanaspati,Oil & Ghee,Generic,kg,Blinkit,140,159,11.9,4.3,2433,143,yes,25,150,18,4.3,vanaspati,none - mock price
+P181,turmeric whole,Spices,Generic,kg,Blinkit,240,282,14.9,4.5,3926,118,yes,25,150,18,4.3,haldi whole,none - mock price
+P182,red chilli whole,Spices,Generic,kg,Blinkit,280,326,19.0,4.4,2512,116,yes,25,150,18,4.3,lal mirch whole|endu mirchi,none - mock price
+P183,fenugreek seeds,Spices,Generic,kg,Blinkit,160,186,14.0,4.4,4778,90,yes,25,150,18,4.3,methi dana|menthulu,none - mock price
+P184,ajwain,Spices,Generic,pack,Blinkit,70,82,19.5,4.5,3680,93,yes,25,150,18,4.3,ajwain|vamu,none - mock price
+P185,asafoetida,Spices,Generic,pack,Blinkit,85,102,16.7,4.1,1335,133,yes,25,150,18,4.3,hing|inguva,none - mock price
+P186,sambar powder,Spices,Generic,pack,Blinkit,75,84,11.9,4.1,4059,74,yes,25,150,18,4.3,sambar powder,none - mock price
+P187,rasam powder,Spices,Generic,pack,Blinkit,70,82,17.1,4.7,4989,105,yes,25,150,18,4.3,rasam powder,none - mock price
+P188,biryani masala,Spices,Generic,pack,Blinkit,95,114,16.7,4.1,2628,144,yes,25,150,18,4.3,biryani masala,none - mock price
+P189,chicken masala,Spices,Generic,pack,Blinkit,90,108,21.3,4.8,1521,167,yes,25,150,18,4.3,chicken masala,none - mock price
+P190,chat masala,Spices,Generic,pack,Blinkit,65,78,20.5,4.7,3928,149,yes,25,150,18,4.3,chat masala,none - mock price
+P191,popcorn,Snacks,Act II,pack,Blinkit,35,40,15.0,4.4,3287,130,yes,25,150,18,4.3,popcorn,none - mock price
+P192,murukku,Snacks,Generic,pack,Blinkit,55,65,15.4,4.6,908,103,yes,25,150,18,4.3,murukku|chakralu,none - mock price
+P193,mixture,Snacks,Haldiram,pack,Blinkit,60,71,15.5,4.7,2517,159,yes,25,150,18,4.3,mixture,none - mock price
+P194,rusk,Bakery,Britannia,pack,Blinkit,48,57,15.8,4.5,1277,14,yes,25,150,18,4.3,rusk,none - mock price
+P195,muffin,Bakery,Generic,pack,Blinkit,65,73,16.4,4.5,1591,146,yes,25,150,18,4.3,muffin,none - mock price
+P196,croissant,Bakery,Generic,pack,Blinkit,75,88,14.8,4.6,3748,106,yes,25,150,18,4.3,croissant,none - mock price
+P197,cake mix,Bakery,Generic,pack,Blinkit,110,130,15.4,4.2,1341,95,yes,25,150,18,4.3,cake mix,none - mock price
+P198,wafers,Snacks,Lays,pack,Blinkit,30,36,19.4,4.4,2079,73,yes,25,150,18,4.3,wafers,none - mock price
+P199,peanut chikki,Snacks,Generic,pack,Blinkit,45,50,14.0,4.1,4143,87,yes,25,150,18,4.3,chikki,none - mock price
+P200,energy bar,Snacks,Generic,pack,Blinkit,55,62,17.7,4.6,4364,158,yes,25,150,18,4.3,energy bar,none - mock price
+P201,green tea,Beverages,Lipton,pack,Blinkit,160,193,21.2,4.5,2947,71,yes,25,150,18,4.3,green tea,none - mock price
+P202,cold coffee,Beverages,Generic,pack,Blinkit,85,101,18.8,4.4,1430,171,yes,25,150,18,4.3,cold coffee,none - mock price
+P203,energy drink,Beverages,Red Bull,litre,Blinkit,110,123,14.6,4.1,2949,194,yes,25,150,18,4.3,energy drink,none - mock price
+P204,soda,Beverages,Generic,litre,Blinkit,35,40,17.5,4.4,4726,103,yes,25,150,18,4.3,soda,none - mock price
+P205,buttermilk flavoured,Beverages,Amul,litre,Blinkit,30,35,14.3,4.1,2502,81,yes,25,150,18,4.3,buttermilk,none - mock price
+P206,rose syrup,Beverages,Rooh Afza,pack,Blinkit,120,143,20.3,4.6,4067,78,yes,25,150,18,4.3,rose syrup,none - mock price
+P207,horlicks,Beverages,Horlicks,pack,Blinkit,220,249,16.5,4.4,4768,46,yes,25,150,18,4.3,horlicks,none - mock price
+P208,bournvita,Beverages,Bournvita,pack,Blinkit,230,258,15.5,4.4,3487,136,yes,25,150,18,4.3,bournvita,none - mock price
+P209,coconut water,Beverages,Generic,litre,Blinkit,55,65,15.4,4.6,3494,63,yes,25,150,18,4.3,coconut water,none - mock price
+P210,sugarcane juice,Beverages,Generic,litre,Blinkit,60,67,14.9,4.5,4567,83,yes,25,150,18,4.3,sugarcane juice,none - mock price
+P211,frozen peas,Frozen,Generic,pack,Blinkit,75,84,17.9,4.1,1048,46,yes,25,150,18,4.3,frozen peas,none - mock price
+P212,frozen corn,Frozen,Generic,pack,Blinkit,70,82,15.9,4.0,3648,46,yes,25,150,18,4.3,frozen corn,none - mock price
+P213,frozen paneer,Frozen,Generic,pack,Blinkit,105,118,16.1,4.0,1129,168,yes,25,150,18,4.3,frozen paneer,none - mock price
+P214,ice cream vanilla,Frozen,Amul,pack,Blinkit,150,168,14.3,4.3,1754,49,yes,25,150,18,4.3,ice cream vanilla,none - mock price
+P215,ice cream chocolate,Frozen,Amul,pack,Blinkit,160,179,14.0,4.1,2365,44,yes,25,150,18,4.3,ice cream chocolate,none - mock price
+P216,ready dosa mix,Frozen,MTR,pack,Blinkit,65,74,12.2,4.7,2000,148,yes,25,150,18,4.3,ready dosa,none - mock price
+P217,floor cleaner,Household,Lizol,pack,Blinkit,125,140,15.7,4.6,3349,60,yes,25,150,18,4.3,floor cleaner,none - mock price
+P218,dishwash liquid,Household,Vim,pack,Blinkit,135,160,22.5,4.8,3095,143,yes,25,150,18,4.3,dishwash,none - mock price
+P219,dishwash bar,Household,Vim,pack,Blinkit,45,52,17.3,4.5,281,94,yes,25,150,18,4.3,dishwash bar,none - mock price
+P220,phenyl,Household,Generic,litre,Blinkit,85,102,16.7,4.8,544,111,yes,25,150,18,4.3,phenyl,none - mock price
+P221,mosquito repellent,Household,Good Knight,pack,Blinkit,75,87,17.2,4.1,2579,74,yes,25,150,18,4.3,mosquito repellent,none - mock price
+P222,air freshener,Household,Godrej,pack,Blinkit,140,167,16.2,4.1,3213,166,yes,25,150,18,4.3,air freshener,none - mock price
+P223,laundry powder,Household,Surf Excel,pack,Blinkit,180,215,16.3,4.8,2398,144,yes,25,150,18,4.3,laundry powder,none - mock price
+P224,toilet paper,Household,Generic,pack,Blinkit,90,105,19.0,4.2,140,157,yes,25,150,18,4.3,toilet paper,none - mock price
+P225,tissue paper,Household,Generic,pack,Blinkit,55,62,16.1,4.7,1003,131,yes,25,150,18,4.3,tissue,none - mock price
+P226,aluminium foil,Household,Generic,pack,Blinkit,95,106,14.2,4.8,1799,57,yes,25,150,18,4.3,aluminium foil,none - mock price
+P227,garbage bags,Household,Generic,pack,Blinkit,70,84,16.7,4.8,3602,96,yes,25,150,18,4.3,garbage bags,none - mock price
+P228,sponge,Household,Scotch-Brite,pack,Blinkit,35,39,15.4,4.6,4699,88,yes,25,150,18,4.3,sponge,none - mock price
+P229,face wash,Personal Care,Himalaya,pack,Blinkit,145,168,15.5,4.5,1297,200,yes,25,150,18,4.3,face wash,none - mock price
+P230,body lotion,Personal Care,Nivea,pack,Blinkit,180,202,17.3,4.7,915,152,yes,25,150,18,4.3,body lotion,none - mock price
+P231,sunscreen,Personal Care,Generic,pack,Blinkit,220,264,16.7,4.7,1084,198,yes,25,150,18,4.3,sunscreen,none - mock price
+P232,hair oil,Personal Care,Parachute,pack,Blinkit,130,155,20.0,4.2,1253,33,yes,25,150,18,4.3,hair oil,none - mock price
+P233,conditioner,Personal Care,Generic,pack,Blinkit,160,181,14.9,4.3,3083,76,yes,25,150,18,4.3,conditioner,none - mock price
+P234,razor,Personal Care,Gillette,pack,Blinkit,95,114,16.7,4.3,4566,60,yes,25,150,18,4.3,razor,none - mock price
+P235,sanitary pads,Personal Care,Whisper,pack,Blinkit,110,127,16.5,4.1,3481,110,yes,25,150,18,4.3,sanitary pads,none - mock price
+P236,hand wash,Personal Care,Dettol,pack,Blinkit,85,95,16.8,4.6,4412,152,yes,25,150,18,4.3,hand wash,none - mock price
+P237,toothbrush,Personal Care,Colgate,pack,Blinkit,55,62,14.5,4.6,2096,67,yes,25,150,18,4.3,toothbrush,none - mock price
+P238,mouthwash,Personal Care,Listerine,pack,Blinkit,150,171,17.5,4.2,443,112,yes,25,150,18,4.3,mouthwash,none - mock price
+P239,deodorant,Personal Care,Axe,pack,Blinkit,190,218,15.1,4.2,4606,193,yes,25,150,18,4.3,deodorant,none - mock price
+P240,lip balm,Personal Care,Generic,pack,Blinkit,75,86,15.1,4.5,3092,17,yes,25,150,18,4.3,lip balm,none - mock price
+P241,diapers,Baby Care,Pampers,pack,Blinkit,280,314,14.6,4.3,3885,106,yes,25,150,18,4.3,diapers,none - mock price
+P242,baby food,Baby Care,Cerelac,pack,Blinkit,240,282,14.9,4.4,1378,117,yes,25,150,18,4.3,baby food,none - mock price
+P243,baby oil,Baby Care,Johnson,pack,Blinkit,160,189,16.9,4.7,1082,33,yes,25,150,18,4.3,baby oil,none - mock price
+P244,baby soap,Baby Care,Johnson,pack,Blinkit,70,84,17.9,4.5,2339,37,yes,25,150,18,4.3,baby soap,none - mock price
+P245,dog food,Pet Care,Pedigree,pack,Blinkit,320,365,14.2,4.2,499,69,yes,25,150,18,4.3,dog food,none - mock price
+P246,cat food,Pet Care,Whiskas,pack,Blinkit,300,337,17.5,4.0,3299,111,yes,25,150,18,4.3,cat food,none - mock price
+P247,salt iodised,Sugar & Salt,Tata,kg,Blinkit,30,34,17.6,4.0,2249,90,yes,25,150,18,4.3,salt,none - mock price
+P248,rock salt,Sugar & Salt,Generic,kg,Blinkit,55,63,14.3,4.8,330,139,yes,25,150,18,4.3,rock salt|saindhava lavanam,none - mock price
+P249,brown sugar,Sugar & Salt,Generic,kg,Blinkit,75,84,14.3,4.7,1708,130,yes,25,150,18,4.3,brown sugar,none - mock price
+P250,vinegar,Grocery,Generic,litre,Blinkit,65,73,13.7,4.7,3911,62,yes,25,150,18,4.3,vinegar,none - mock price
+P251,soya sauce,Grocery,Generic,pack,Blinkit,85,102,16.7,4.4,2000,13,yes,25,150,18,4.3,soya sauce,none - mock price
+P252,tomato sauce,Grocery,Kissan,pack,Blinkit,95,109,13.8,4.0,661,179,yes,25,150,18,4.3,tomato sauce,none - mock price
+P253,mayonnaise,Grocery,Generic,pack,Blinkit,110,132,18.9,4.4,3774,44,yes,25,150,18,4.3,mayonnaise,none - mock price
+P254,oats instant,Grocery,Quaker,pack,Blinkit,95,109,19.3,4.4,1462,102,yes,25,150,18,4.3,oats instant,none - mock price
+P255,cornflakes plain,Grocery,Kellogg,pack,Blinkit,125,148,15.5,4.2,1369,42,yes,25,150,18,4.3,cornflakes,none - mock price
+P256,muesli,Grocery,Generic,pack,Blinkit,210,240,17.9,4.6,1589,170,yes,25,150,18,4.3,muesli,none - mock price
+P257,dry fruits mix,Grocery,Generic,pack,Blinkit,260,300,15.3,4.0,883,183,yes,25,150,18,4.3,dry fruits mix,none - mock price
+P258,saffron,Spices,Generic,pack,Blinkit,450,529,16.8,4.8,2217,149,yes,25,150,18,4.3,kesar|kunkuma puvvu,none - mock price
+P259,tamarind,Grocery,Generic,kg,Blinkit,130,157,22.9,4.0,3614,97,yes,25,150,18,4.3,imli|chintapandu,none - mock price
+P260,coconut milk,Grocery,Generic,pack,Blinkit,75,90,22.2,4.6,412,131,yes,25,150,18,4.3,coconut milk,none - mock price
+P261,peanut oil,Oil & Ghee,Generic,litre,Blinkit,190,227,16.3,4.5,1660,55,yes,25,150,18,4.3,peanut oil,none - mock price
+P262,rice bran oil,Oil & Ghee,Fortune,litre,Blinkit,170,190,15.3,4.6,1026,24,yes,25,150,18,4.3,rice bran oil,none - mock price
+P263,atta multigrain,Grains & Flour,Aashirvaad,kg,Blinkit,95,111,14.4,4.4,2535,175,yes,25,150,18,4.3,multigrain atta,none - mock price
+P264,wheat flour chakki,Grains & Flour,Generic,kg,Blinkit,78,92,18.5,4.7,1663,189,yes,25,150,18,4.3,chakki atta,none - mock price
+P265,suji halwa mix,Grains & Flour,Generic,pack,Blinkit,60,67,16.4,4.8,3926,92,yes,25,150,18,4.3,suji mix,none - mock price
+P266,custard powder,Grocery,Generic,pack,Blinkit,55,62,17.7,4.6,4027,152,yes,25,150,18,4.3,custard powder,none - mock price
+P267,baking powder,Grocery,Generic,pack,Blinkit,45,50,16.0,4.1,3944,31,yes,25,150,18,4.3,baking powder,none - mock price
+P268,yeast,Grocery,Generic,pack,Blinkit,50,57,14.0,4.1,4453,134,yes,25,150,18,4.3,yeast,none - mock price
+P269,gelatin,Grocery,Generic,pack,Blinkit,65,75,13.3,4.5,4452,25,yes,25,150,18,4.3,gelatin,none - mock price
+P270,chana masala,Spices,Generic,pack,Blinkit,80,91,15.4,4.1,169,94,yes,25,150,18,4.3,chana masala,none - mock price
+P271,pav bhaji masala,Spices,Generic,pack,Blinkit,85,95,12.6,4.1,992,168,yes,25,150,18,4.3,pav bhaji masala,none - mock price
+P272,tea masala,Spices,Generic,pack,Blinkit,75,84,15.5,4.8,3303,75,yes,25,150,18,4.3,tea masala,none - mock price
+P273,pepper powder,Spices,Generic,pack,Blinkit,90,102,11.8,4.6,2186,67,yes,25,150,18,4.3,pepper powder,none - mock price
+P274,cumin powder,Spices,Generic,pack,Blinkit,80,95,15.8,4.2,4543,35,yes,25,150,18,4.3,cumin powder|jeera powder,none - mock price
+P275,coriander seeds,Spices,Generic,kg,Blinkit,220,251,13.5,4.2,395,109,yes,25,150,18,4.3,coriander seeds,none - mock price
+P276,fennel seeds,Spices,Generic,kg,Blinkit,240,288,18.4,4.6,4863,135,yes,25,150,18,4.3,saunf|sompu,none - mock price
+P277,poppy seeds,Spices,Generic,pack,Blinkit,130,152,14.5,4.3,705,97,yes,25,150,18,4.3,khus khus|gasagasalu,none - mock price
+P278,nutmeg,Spices,Generic,pack,Blinkit,140,167,16.2,4.6,1388,181,yes,25,150,18,4.3,jaiphal|jajikaya,none - mock price
+P279,mace,Spices,Generic,pack,Blinkit,160,186,18.8,4.3,3332,134,yes,25,150,18,4.3,javantri,none - mock price
+P280,star anise,Spices,Generic,pack,Blinkit,150,177,16.9,4.4,2462,30,yes,25,150,18,4.3,star anise,none - mock price
+P281,black cardamom,Spices,Generic,pack,Blinkit,170,204,16.7,4.6,1542,83,yes,25,150,18,4.3,black cardamom,none - mock price
+P282,green chilli pickle,Grocery,Generic,pack,Blinkit,90,108,16.7,4.2,1002,68,yes,25,150,18,4.3,chilli pickle,none - mock price
+P283,mango pickle,Grocery,Generic,pack,Blinkit,120,134,12.7,4.4,987,83,yes,25,150,18,4.3,mango pickle|avakaya,none - mock price
+P284,lemon pickle,Grocery,Generic,pack,Blinkit,110,129,14.7,4.5,2109,46,yes,25,150,18,4.3,lemon pickle|nimma kaya,none - mock price
+P285,garlic pickle,Grocery,Generic,pack,Blinkit,115,132,12.9,4.0,1593,122,yes,25,150,18,4.3,garlic pickle,none - mock price
+P286,mixed pickle,Grocery,Generic,pack,Blinkit,105,127,20.5,4.6,1010,164,yes,25,150,18,4.3,mixed pickle,none - mock price
+P287,curry paste,Grocery,Generic,pack,Blinkit,95,114,16.7,4.7,2717,20,yes,25,150,18,4.3,curry paste,none - mock price
+P288,ginger garlic paste,Grocery,Generic,pack,Blinkit,70,80,13.8,4.6,3341,85,yes,25,150,18,4.3,ginger garlic paste,none - mock price
+P289,tamarind paste,Grocery,Generic,pack,Blinkit,65,74,16.2,4.1,1902,84,yes,25,150,18,4.3,tamarind paste,none - mock price
+P290,aloo bhujia,Snacks,Haldiram,pack,Blinkit,55,65,15.4,4.0,453,147,yes,25,150,18,4.3,aloo bhujia,none - mock price
+P291,sev,Snacks,Generic,pack,Blinkit,48,55,12.7,4.4,4199,38,yes,25,150,18,4.3,sev,none - mock price
+P292,khakra,Snacks,Generic,pack,Blinkit,60,71,16.9,4.1,4229,51,yes,25,150,18,4.3,khakra,none - mock price
+P293,thepla mix,Grocery,Generic,pack,Blinkit,70,82,14.6,4.7,3056,98,yes,25,150,18,4.3,thepla mix,none - mock price
+P294,upma mix,Grocery,MTR,pack,Blinkit,55,64,20.3,4.1,1633,85,yes,25,150,18,4.3,upma mix,none - mock price
+P295,poha mix,Grocery,Generic,pack,Blinkit,50,60,20.0,4.8,2963,98,yes,25,150,18,4.3,poha mix,none - mock price
+P296,idli mix,Grocery,MTR,pack,Blinkit,60,68,16.2,4.3,1481,46,yes,25,150,18,4.3,idli mix,none - mock price
+P297,vada mix,Grocery,Generic,pack,Blinkit,65,73,17.8,4.1,1322,75,yes,25,150,18,4.3,vada mix,none - mock price
+P298,gulab jamun mix,Grocery,Generic,pack,Blinkit,95,106,12.3,4.7,864,180,yes,25,150,18,4.3,gulab jamun mix,none - mock price
+P299,kheer mix,Grocery,Generic,pack,Blinkit,85,99,14.1,4.6,2853,41,yes,25,150,18,4.3,kheer mix,none - mock price
+P300,custard apple,Fruits,Generic,kg,Blinkit,140,157,17.2,4.8,2868,171,yes,25,150,18,4.3,custard apple|sitaphal,none - mock price

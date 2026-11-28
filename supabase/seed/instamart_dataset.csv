@@ -1,0 +1,301 @@
+product_id,item,category,brand,unit,platform,price_inr,mrp_inr,discount_pct,rating,review_count,stock_qty,in_stock,delivery_fee_inr,free_above_inr,avg_delivery_min,platform_rating,aliases,real_example_product
+P001,atta,Grocery,Generic,kg,Swiggy Instamart,83,93,19.4,4.3,4091,148,yes,20,150,22,4.2,wheat flour|gehu atta|godhuma pindi,none - mock price
+P002,maida,Grocery,Generic,kg,Swiggy Instamart,44,55,20.0,4.8,4465,151,yes,20,150,22,4.2,refined flour|maida,none - mock price
+P003,besan,Grocery,Generic,kg,Swiggy Instamart,65,76,14.5,4.0,1646,33,yes,20,150,22,4.2,gram flour|senaga pindi,none - mock price
+P004,sooji,Grocery,Generic,kg,Swiggy Instamart,53,60,13.3,4.1,3547,138,yes,20,150,22,4.2,rava|bombay rava,none - mock price
+P005,rice basmati,Grocery,Generic,kg,Swiggy Instamart,103,131,21.4,4.1,4691,110,yes,20,150,22,4.2,basmati rice|basmati biyyam,none - mock price
+P006,rice sona masoori,Grocery,Generic,kg,Swiggy Instamart,63,76,17.1,4.3,4349,58,yes,20,150,22,4.2,sona masoori|sona masoori biyyam,none - mock price
+P007,poha,Grocery,Generic,kg,Swiggy Instamart,55,62,14.5,4.5,2512,187,yes,20,150,22,4.2,flattened rice|atukulu,none - mock price
+P008,oats,Grocery,Generic,kg,Swiggy Instamart,138,162,17.3,4.1,3319,100,yes,20,150,22,4.2,oats,none - mock price
+P009,wheat,Grocery,Generic,kg,Swiggy Instamart,45,52,13.5,4.1,53,44,yes,20,150,22,4.2,gehun|godhuma,none - mock price
+P010,jowar,Grocery,Generic,kg,Swiggy Instamart,59,66,16.7,4.4,1598,179,yes,20,150,22,4.2,sorghum|jonna,none - mock price
+P011,bajra,Grocery,Generic,kg,Swiggy Instamart,51,65,21.5,4.7,2156,195,yes,20,150,22,4.2,pearl millet|sajja,none - mock price
+P012,corn flour,Grocery,Generic,kg,Swiggy Instamart,64,73,15.1,4.5,3178,18,yes,20,150,22,4.2,makka pindi,none - mock price
+P013,idli rice,Grocery,Generic,kg,Swiggy Instamart,57,67,14.9,4.5,3545,132,yes,20,150,22,4.2,idli biyyam,none - mock price
+P014,toor dal,Grocery,Generic,kg,Swiggy Instamart,151,186,18.8,4.2,963,54,yes,20,150,22,4.2,arhar dal|kandi pappu,none - mock price
+P015,moong dal,Grocery,Generic,kg,Swiggy Instamart,122,146,16.4,4.3,3440,95,yes,20,150,22,4.2,pesara pappu,none - mock price
+P016,chana dal,Grocery,Generic,kg,Swiggy Instamart,97,112,15.2,4.0,158,91,yes,20,150,22,4.2,senaga pappu,none - mock price
+P017,masoor dal,Grocery,Generic,kg,Swiggy Instamart,109,123,14.6,4.4,3205,14,yes,20,150,22,4.2,red lentil|erra pappu,none - mock price
+P018,urad dal,Grocery,Generic,kg,Swiggy Instamart,151,169,17.2,4.6,434,126,yes,20,150,22,4.2,minapa pappu,none - mock price
+P019,rajma,Grocery,Generic,kg,Swiggy Instamart,151,169,13.0,4.1,382,188,yes,20,150,22,4.2,kidney beans|rajma,none - mock price
+P020,chana,Grocery,Generic,kg,Swiggy Instamart,92,106,15.1,4.4,779,122,yes,20,150,22,4.2,chickpeas|senagalu,none - mock price
+P021,moong whole,Grocery,Generic,kg,Swiggy Instamart,127,148,15.5,4.2,1078,105,yes,20,150,22,4.2,whole moong|pesalu,none - mock price
+P022,green peas,Grocery,Generic,kg,Swiggy Instamart,79,99,20.2,4.7,3489,49,yes,20,150,22,4.2,matar|batani,none - mock price
+P023,soya chunks,Grocery,Generic,kg,Swiggy Instamart,116,134,14.2,4.6,964,44,yes,20,150,22,4.2,soya,none - mock price
+P024,sunflower oil,Grocery,Generic,litre,Swiggy Instamart,158,185,16.8,4.5,3908,33,yes,20,150,22,4.2,sunflower oil,none - mock price
+P025,groundnut oil,Grocery,Generic,litre,Swiggy Instamart,178,207,16.4,4.4,1079,154,yes,20,150,22,4.2,peanut oil|palli noone,none - mock price
+P026,mustard oil,Grocery,Generic,litre,Swiggy Instamart,171,200,14.5,4.1,2580,20,yes,20,150,22,4.2,sarso tel|avalu noone,none - mock price
+P027,coconut oil,Grocery,Generic,litre,Swiggy Instamart,210,246,14.6,4.7,4288,123,yes,20,150,22,4.2,kobbari noone,none - mock price
+P028,olive oil,Grocery,Generic,litre,Swiggy Instamart,481,539,19.7,4.5,2736,129,yes,20,150,22,4.2,olive oil,none - mock price
+P029,ghee,Grocery,Generic,litre,Swiggy Instamart,661,745,12.8,4.7,2579,140,yes,20,150,22,4.2,ghee|neyyi,none - mock price
+P030,sugar,Grocery,Generic,kg,Swiggy Instamart,47,53,18.9,4.8,634,22,yes,20,150,22,4.2,cheeni|chakera,none - mock price
+P031,jaggery,Grocery,Generic,kg,Swiggy Instamart,69,78,15.4,4.7,2680,53,yes,20,150,22,4.2,gur|bellam,none - mock price
+P032,salt,Grocery,Generic,kg,Swiggy Instamart,29,34,17.6,4.2,4380,158,yes,20,150,22,4.2,namak|uppu,none - mock price
+P033,oil,Grocery,Generic,litre,Swiggy Instamart,170,190,13.2,4.4,2942,65,yes,20,150,22,4.2,tel|noone,none - mock price
+P034,turmeric powder,Grocery,Generic,kg,Swiggy Instamart,230,260,15.4,4.7,4594,107,yes,20,150,22,4.2,haldi|pasupu,none - mock price
+P035,chilli powder,Grocery,Generic,kg,Swiggy Instamart,241,291,17.2,4.1,3731,146,yes,20,150,22,4.2,lal mirch|karam,none - mock price
+P036,coriander powder,Grocery,Generic,kg,Swiggy Instamart,231,269,14.1,4.0,4419,59,yes,20,150,22,4.2,dhaniya|dhaniyalu,none - mock price
+P037,garam masala,Grocery,Generic,pack,Swiggy Instamart,91,102,20.6,4.2,4307,102,yes,20,150,22,4.2,garam masala,none - mock price
+P038,cumin seeds,Grocery,Generic,kg,Swiggy Instamart,369,451,18.2,4.1,2347,129,yes,20,150,22,4.2,jeera|jeelakarra,none - mock price
+P039,mustard seeds,Grocery,Generic,kg,Swiggy Instamart,138,160,13.8,4.1,1084,125,yes,20,150,22,4.2,rai|avalu,none - mock price
+P040,black pepper,Grocery,Generic,pack,Swiggy Instamart,94,113,16.8,4.3,827,145,yes,20,150,22,4.2,kali mirch|miriyalu,none - mock price
+P041,cardamom,Grocery,Generic,pack,Swiggy Instamart,115,134,14.2,4.5,4703,48,yes,20,150,22,4.2,elaichi|elakulu,none - mock price
+P042,cinnamon,Grocery,Generic,pack,Swiggy Instamart,72,85,15.3,4.1,4831,28,yes,20,150,22,4.2,dalchini|dalchina chekka,none - mock price
+P043,cloves,Grocery,Generic,pack,Swiggy Instamart,117,131,16.0,4.2,1356,126,yes,20,150,22,4.2,laung|lavangalu,none - mock price
+P044,bay leaves,Grocery,Generic,pack,Swiggy Instamart,43,50,14.0,4.3,888,84,yes,20,150,22,4.2,tej patta|biryani aaku,none - mock price
+P045,ginger powder,Grocery,Generic,pack,Swiggy Instamart,65,78,16.7,4.6,97,52,yes,20,150,22,4.2,sonth|shonti,none - mock price
+P046,milk,Grocery,Generic,litre,Swiggy Instamart,172,232,25.9,4.4,4299,39,yes,20,150,22,4.2,doodh|paalu,none - mock price
+P047,curd,Grocery,Generic,pack,Swiggy Instamart,32,39,17.9,4.3,3896,200,yes,20,150,22,4.2,dahi|perugu,none - mock price
+P048,paneer,Grocery,Generic,pack,Swiggy Instamart,97,109,18.3,4.7,1550,64,yes,20,150,22,4.2,paneer,none - mock price
+P049,cheese,Grocery,Generic,pack,Swiggy Instamart,128,152,15.8,4.3,3557,85,yes,20,150,22,4.2,cheese,none - mock price
+P050,butter,Grocery,Generic,pack,Swiggy Instamart,57,65,16.9,4.7,1522,112,yes,20,150,22,4.2,makhan|venna,none - mock price
+P051,buttermilk,Grocery,Generic,litre,Swiggy Instamart,25,30,16.7,4.7,4765,98,yes,20,150,22,4.2,chaas|majjiga,none - mock price
+P052,milk powder,Grocery,Generic,pack,Swiggy Instamart,233,265,17.0,4.7,1224,199,yes,20,150,22,4.2,milk powder,none - mock price
+P053,eggs,Grocery,Generic,dozen,Swiggy Instamart,88,99,21.2,4.1,3140,195,yes,20,150,22,4.2,ande|guddu,none - mock price
+P054,cream,Grocery,Generic,pack,Swiggy Instamart,70,81,13.6,4.2,759,181,yes,20,150,22,4.2,cream,none - mock price
+P055,yogurt,Grocery,Generic,pack,Swiggy Instamart,46,52,17.3,4.1,3155,96,yes,20,150,22,4.2,yogurt,none - mock price
+P056,onions,Grocery,Generic,kg,Swiggy Instamart,100,112,19.6,4.5,3911,75,yes,20,150,22,4.2,pyaaz|ullipayalu,none - mock price
+P057,tomato,Grocery,Generic,kg,Swiggy Instamart,40,45,15.6,4.1,562,50,yes,20,150,22,4.2,tamatar|tomata,none - mock price
+P058,potato,Grocery,Generic,kg,Swiggy Instamart,38,43,18.6,4.6,2013,63,yes,20,150,22,4.2,aloo|bangaladumpa,none - mock price
+P059,brinjal,Grocery,Generic,kg,Swiggy Instamart,43,54,20.4,4.1,4186,113,yes,20,150,22,4.2,baingan|vankaya,none - mock price
+P060,ladyfinger,Grocery,Generic,kg,Swiggy Instamart,52,62,16.1,4.7,2561,72,yes,20,150,22,4.2,bhindi|bendakaya,none - mock price
+P061,cauliflower,Grocery,Generic,kg,Swiggy Instamart,51,57,15.8,4.7,1117,112,yes,20,150,22,4.2,phool gobhi|cauliflower,none - mock price
+P062,cabbage,Grocery,Generic,kg,Swiggy Instamart,33,37,16.2,4.6,4347,143,yes,20,150,22,4.2,patta gobhi|cabbage,none - mock price
+P063,carrot,Grocery,Generic,kg,Swiggy Instamart,57,68,16.2,4.6,342,147,yes,20,150,22,4.2,gajar|carrot,none - mock price
+P064,beans,Grocery,Generic,kg,Swiggy Instamart,65,76,14.5,4.6,803,137,yes,20,150,22,4.2,green beans|beans,none - mock price
+P065,capsicum,Grocery,Generic,kg,Swiggy Instamart,70,82,14.6,4.5,1267,83,yes,20,150,22,4.2,shimla mirch|capsicum,none - mock price
+P066,cucumber,Grocery,Generic,kg,Swiggy Instamart,37,43,18.6,4.1,1039,47,yes,20,150,22,4.2,kheera|dosakaya,none - mock price
+P067,lemon,Grocery,Generic,kg,Swiggy Instamart,85,95,22.1,4.0,4392,187,yes,20,150,22,4.2,nimbu|nimma,none - mock price
+P068,ginger,Grocery,Generic,kg,Swiggy Instamart,126,142,15.5,4.7,4815,23,yes,20,150,22,4.2,adrak|allam,none - mock price
+P069,garlic,Grocery,Generic,kg,Swiggy Instamart,167,202,17.3,4.6,2603,193,yes,20,150,22,4.2,lehsun|vellulli,none - mock price
+P070,coriander leaves,Grocery,Generic,pack,Swiggy Instamart,16,18,16.7,4.1,2407,161,yes,20,150,22,4.2,hara dhaniya|kothimeera,none - mock price
+P071,curry leaves,Grocery,Generic,pack,Swiggy Instamart,12,13,15.4,4.2,3445,115,yes,20,150,22,4.2,kadi patta|karivepaku,none - mock price
+P072,spinach,Grocery,Generic,pack,Swiggy Instamart,26,29,20.7,4.1,3072,72,yes,20,150,22,4.2,palak|palakura,none - mock price
+P073,beetroot,Grocery,Generic,kg,Swiggy Instamart,47,58,19.0,4.0,1026,193,yes,20,150,22,4.2,chukandar|beetroot,none - mock price
+P074,radish,Grocery,Generic,kg,Swiggy Instamart,40,48,16.7,4.3,4191,43,yes,20,150,22,4.2,mooli|mullangi,none - mock price
+P075,pumpkin,Grocery,Generic,kg,Swiggy Instamart,37,41,17.1,4.2,2093,189,yes,20,150,22,4.2,kaddu|gummadikaya,none - mock price
+P076,bottle gourd,Grocery,Generic,kg,Swiggy Instamart,40,47,14.9,4.5,3368,130,yes,20,150,22,4.2,lauki|sorakaya,none - mock price
+P077,bitter gourd,Grocery,Generic,kg,Swiggy Instamart,60,67,13.4,4.2,823,193,yes,20,150,22,4.2,karela|kakarakaya,none - mock price
+P078,drumstick,Grocery,Generic,kg,Swiggy Instamart,87,101,14.9,4.0,3375,189,yes,20,150,22,4.2,sahjan|munagakaya,none - mock price
+P079,raw banana,Grocery,Generic,kg,Swiggy Instamart,46,55,18.2,4.0,4463,140,yes,20,150,22,4.2,kacha kela|arati kaya,none - mock price
+P080,sweet corn,Grocery,Generic,pack,Swiggy Instamart,35,43,18.6,4.7,2752,154,yes,20,150,22,4.2,makka|sweet corn,none - mock price
+P081,banana,Grocery,Generic,dozen,Swiggy Instamart,48,56,16.1,4.4,4770,17,yes,20,150,22,4.2,kela|arati pandu,none - mock price
+P082,apple,Grocery,Generic,kg,Swiggy Instamart,142,159,14.5,4.0,1180,96,yes,20,150,22,4.2,seb|apple,none - mock price
+P083,orange,Grocery,Generic,kg,Swiggy Instamart,86,101,14.9,4.4,4401,113,yes,20,150,22,4.2,santra|orange,none - mock price
+P084,mango,Grocery,Generic,kg,Swiggy Instamart,123,138,18.8,4.5,3193,22,yes,20,150,22,4.2,aam|mamidi,none - mock price
+P085,papaya,Grocery,Generic,kg,Swiggy Instamart,59,66,19.7,4.7,4123,111,yes,20,150,22,4.2,papita|boppayi,none - mock price
+P086,grapes,Grocery,Generic,kg,Swiggy Instamart,102,130,21.5,4.5,3346,147,yes,20,150,22,4.2,angoor|draksha,none - mock price
+P087,pomegranate,Grocery,Generic,kg,Swiggy Instamart,154,172,16.3,4.4,377,57,yes,20,150,22,4.2,anar|danimma,none - mock price
+P088,watermelon,Grocery,Generic,kg,Swiggy Instamart,33,39,15.4,4.6,3071,98,yes,20,150,22,4.2,tarbooz|puchakaya,none - mock price
+P089,guava,Grocery,Generic,kg,Swiggy Instamart,71,84,16.7,4.5,2934,157,yes,20,150,22,4.2,amrood|jama,none - mock price
+P090,pineapple,Grocery,Generic,kg,Swiggy Instamart,89,100,15.0,4.5,776,140,yes,20,150,22,4.2,ananas|pineapple,none - mock price
+P091,lemon fruit,Grocery,Generic,kg,Swiggy Instamart,76,94,19.1,4.4,2033,180,yes,20,150,22,4.2,nimbu,none - mock price
+P092,coconut,Grocery,Generic,piece,Swiggy Instamart,35,39,15.4,4.5,3765,127,yes,20,150,22,4.2,nariyal|kobbari kaya,none - mock price
+P093,bread,Grocery,Generic,pack,Swiggy Instamart,45,50,12.0,4.3,1432,10,yes,20,150,22,4.2,bread,none - mock price
+P094,biscuits,Grocery,Generic,pack,Swiggy Instamart,31,35,14.3,4.8,2067,99,yes,20,150,22,4.2,biscuit,none - mock price
+P095,chips,Grocery,Generic,pack,Swiggy Instamart,23,30,23.3,4.3,222,42,yes,20,150,22,4.2,chips,none - mock price
+P096,namkeen,Grocery,Generic,pack,Swiggy Instamart,54,62,12.9,4.0,2187,152,yes,20,150,22,4.2,namkeen,none - mock price
+P097,noodles,Grocery,Generic,pack,Swiggy Instamart,43,54,20.4,4.1,3283,127,yes,20,150,22,4.2,noodles|maggi,none - mock price
+P098,pasta,Grocery,Generic,pack,Swiggy Instamart,84,95,14.7,4.7,3555,70,yes,20,150,22,4.2,pasta,none - mock price
+P099,tea,Grocery,Generic,pack,Swiggy Instamart,135,157,14.0,4.0,181,166,yes,20,150,22,4.2,chai|tea,none - mock price
+P100,coffee,Grocery,Generic,pack,Swiggy Instamart,192,215,19.5,4.2,2129,33,yes,20,150,22,4.2,coffee,none - mock price
+P101,juice,Grocery,Generic,litre,Swiggy Instamart,100,112,16.1,4.4,3553,81,yes,20,150,22,4.2,juice,none - mock price
+P102,soft drink,Grocery,Generic,litre,Swiggy Instamart,51,62,17.7,4.7,847,187,yes,20,150,22,4.2,cold drink,none - mock price
+P103,water bottle,Grocery,Generic,litre,Swiggy Instamart,23,27,18.5,4.2,2851,19,yes,20,150,22,4.2,water bottle,none - mock price
+P104,sugar free,Grocery,Generic,pack,Swiggy Instamart,96,109,17.4,4.1,3374,10,yes,20,150,22,4.2,sugar free,none - mock price
+P105,honey,Grocery,Generic,pack,Swiggy Instamart,142,177,19.8,4.0,3813,35,yes,20,150,22,4.2,shahad|thene,none - mock price
+P106,jam,Grocery,Generic,pack,Swiggy Instamart,91,106,14.2,4.3,3465,111,yes,20,150,22,4.2,jam,none - mock price
+P107,ketchup,Grocery,Generic,pack,Swiggy Instamart,79,95,16.8,4.5,898,83,yes,20,150,22,4.2,ketchup,none - mock price
+P108,pickle,Grocery,Generic,pack,Swiggy Instamart,119,133,18.8,4.6,3657,77,yes,20,150,22,4.2,achar|ooragaya,none - mock price
+P109,papad,Grocery,Generic,pack,Swiggy Instamart,42,47,19.1,4.7,4534,132,yes,20,150,22,4.2,papad|appadam,none - mock price
+P110,vermicelli,Grocery,Generic,pack,Swiggy Instamart,44,50,12.0,4.1,2594,14,yes,20,150,22,4.2,seviyan|semiya,none - mock price
+P111,cornflakes,Grocery,Generic,pack,Swiggy Instamart,130,146,17.8,4.2,2728,59,yes,20,150,22,4.2,cornflakes,none - mock price
+P112,peanut butter,Grocery,Generic,pack,Swiggy Instamart,166,186,14.0,4.2,525,37,yes,20,150,22,4.2,peanut butter,none - mock price
+P113,chocolate,Grocery,Generic,pack,Swiggy Instamart,63,73,16.4,4.7,3884,56,yes,20,150,22,4.2,chocolate,none - mock price
+P114,ice cream,Grocery,Generic,pack,Swiggy Instamart,142,168,16.7,4.3,2905,165,yes,20,150,22,4.2,ice cream,none - mock price
+P115,detergent,Grocery,Generic,pack,Swiggy Instamart,125,140,14.3,4.6,2070,81,yes,20,150,22,4.2,detergent,none - mock price
+P116,soap,Grocery,Generic,pack,Swiggy Instamart,46,52,19.2,4.2,113,138,yes,20,150,22,4.2,soap|sabun,none - mock price
+P117,shampoo,Grocery,Generic,pack,Swiggy Instamart,137,153,15.0,4.7,704,20,yes,20,150,22,4.2,shampoo,none - mock price
+P118,toothpaste,Grocery,Generic,pack,Swiggy Instamart,91,102,21.6,4.3,975,86,yes,20,150,22,4.2,toothpaste,none - mock price
+P119,toilet cleaner,Grocery,Generic,pack,Swiggy Instamart,104,123,16.3,4.5,1089,43,yes,20,150,22,4.2,toilet cleaner,none - mock price
+P120,green chilli,Vegetables,Generic,kg,Swiggy Instamart,61,68,13.2,4.0,3035,79,yes,20,150,22,4.2,hari mirch|pachi mirchi,none - mock price
+P121,spring onion,Vegetables,Generic,kg,Swiggy Instamart,53,63,15.9,4.5,2134,136,yes,20,150,22,4.2,hara pyaaz,none - mock price
+P122,mint leaves,Vegetables,Generic,pack,Swiggy Instamart,18,20,15.0,4.3,100,91,yes,20,150,22,4.2,pudina,none - mock price
+P123,fenugreek leaves,Vegetables,Generic,pack,Swiggy Instamart,23,26,15.4,4.3,4475,173,yes,20,150,22,4.2,methi|menthaku,none - mock price
+P124,amaranth leaves,Vegetables,Generic,pack,Swiggy Instamart,25,29,13.8,4.4,1187,25,yes,20,150,22,4.2,thotakura,none - mock price
+P125,raw mango,Vegetables,Generic,kg,Swiggy Instamart,90,101,15.8,4.3,1457,98,yes,20,150,22,4.2,kacha aam|mamidi kaya,none - mock price
+P126,tender coconut,Vegetables,Generic,piece,Swiggy Instamart,40,46,13.0,4.1,2927,29,yes,20,150,22,4.2,nariyal pani,none - mock price
+P127,green peas fresh,Vegetables,Generic,kg,Swiggy Instamart,101,113,15.9,4.1,4047,102,yes,20,150,22,4.2,matar,none - mock price
+P128,baby corn,Vegetables,Generic,pack,Swiggy Instamart,44,52,15.4,4.2,473,145,yes,20,150,22,4.2,baby corn,none - mock price
+P129,mushroom,Vegetables,Generic,pack,Swiggy Instamart,52,62,16.1,4.5,1055,15,yes,20,150,22,4.2,mushroom|puttagodugu,none - mock price
+P130,sweet potato,Vegetables,Generic,kg,Swiggy Instamart,49,55,16.4,4.2,1177,17,yes,20,150,22,4.2,shakarkand|chilakada dumpa,none - mock price
+P131,yam,Vegetables,Generic,kg,Swiggy Instamart,63,71,12.7,4.8,245,192,yes,20,150,22,4.2,suran|kandagadda,none - mock price
+P132,cluster beans,Vegetables,Generic,kg,Swiggy Instamart,56,65,16.9,4.5,4041,26,yes,20,150,22,4.2,gavar|goruchikkudu,none - mock price
+P133,ridge gourd,Vegetables,Generic,kg,Swiggy Instamart,44,55,20.0,4.2,4120,29,yes,20,150,22,4.2,turai|beerakaya,none - mock price
+P134,snake gourd,Vegetables,Generic,kg,Swiggy Instamart,47,53,17.0,4.3,4312,60,yes,20,150,22,4.2,padwal|potlakaya,none - mock price
+P135,ash gourd,Vegetables,Generic,kg,Swiggy Instamart,36,43,16.3,4.8,1629,142,yes,20,150,22,4.2,petha|boodida gummadikaya,none - mock price
+P136,curry banana,Vegetables,Generic,kg,Swiggy Instamart,50,58,15.5,4.3,3312,68,yes,20,150,22,4.2,curry banana,none - mock price
+P137,ivy gourd,Vegetables,Generic,kg,Swiggy Instamart,53,59,20.3,4.4,859,17,yes,20,150,22,4.2,kundru|dondakaya,none - mock price
+P138,broad beans,Vegetables,Generic,kg,Swiggy Instamart,71,82,17.1,4.2,4768,139,yes,20,150,22,4.2,sem|chikkudu,none - mock price
+P139,turnip,Vegetables,Generic,kg,Swiggy Instamart,40,47,14.9,4.3,2600,114,yes,20,150,22,4.2,shaljam,none - mock price
+P140,kiwi,Fruits,Zespri,kg,Swiggy Instamart,301,337,22.0,4.1,727,87,yes,20,150,22,4.2,kiwi,none - mock price
+P141,strawberry,Fruits,Generic,pack,Swiggy Instamart,129,144,19.4,4.1,3338,187,yes,20,150,22,4.2,strawberry,none - mock price
+P142,plum,Fruits,Generic,kg,Swiggy Instamart,164,184,14.1,4.3,3696,166,yes,20,150,22,4.2,aloo bukhara,none - mock price
+P143,peach,Fruits,Generic,kg,Swiggy Instamart,184,206,15.5,4.6,224,173,yes,20,150,22,4.2,aadu,none - mock price
+P144,pear,Fruits,Generic,kg,Swiggy Instamart,132,151,13.9,4.2,158,89,yes,20,150,22,4.2,nashpati,none - mock price
+P145,muskmelon,Fruits,Generic,kg,Swiggy Instamart,46,56,17.9,4.4,2097,30,yes,20,150,22,4.2,kharbooja,none - mock price
+P146,dates,Fruits,Generic,pack,Swiggy Instamart,129,157,17.8,4.6,4483,184,yes,20,150,22,4.2,khajoor|kharjuram,none - mock price
+P147,figs,Fruits,Generic,pack,Swiggy Instamart,176,202,13.4,4.3,4353,13,yes,20,150,22,4.2,anjeer,none - mock price
+P148,raisins,Fruits,Generic,pack,Swiggy Instamart,103,127,18.9,4.2,1016,85,yes,20,150,22,4.2,kishmish|endu draksha,none - mock price
+P149,cashew nuts,Fruits,Generic,pack,Swiggy Instamart,202,246,17.9,4.2,1615,193,yes,20,150,22,4.2,kaju|jeedipappu,none - mock price
+P150,almonds,Fruits,Generic,pack,Swiggy Instamart,245,312,21.5,4.1,1237,110,yes,20,150,22,4.2,badam,none - mock price
+P151,walnuts,Fruits,Generic,pack,Swiggy Instamart,324,363,17.4,4.0,1104,132,yes,20,150,22,4.2,akhrot,none - mock price
+P152,pistachios,Fruits,Generic,pack,Swiggy Instamart,336,381,13.6,4.3,2547,94,yes,20,150,22,4.2,pista,none - mock price
+P153,peanuts,Fruits,Generic,kg,Swiggy Instamart,102,114,16.7,4.2,4427,133,yes,20,150,22,4.2,moongphali|palli,none - mock price
+P154,coconut dry,Fruits,Generic,pack,Swiggy Instamart,66,74,13.5,4.2,4451,176,yes,20,150,22,4.2,khopra|endu kobbari,none - mock price
+P155,ragi flour,Grains & Flour,Aashirvaad,kg,Swiggy Instamart,63,71,16.9,4.7,255,107,yes,20,150,22,4.2,ragi|nachni,none - mock price
+P156,jowar flour,Grains & Flour,Generic,kg,Swiggy Instamart,54,66,18.2,4.6,3869,121,yes,20,150,22,4.2,jonna pindi,none - mock price
+P157,bajra flour,Grains & Flour,Generic,kg,Swiggy Instamart,56,65,13.8,4.6,2855,151,yes,20,150,22,4.2,sajja pindi,none - mock price
+P158,rice flour,Grains & Flour,Generic,kg,Swiggy Instamart,53,64,17.2,4.1,4400,122,yes,20,150,22,4.2,chawal atta|biyyam pindi,none - mock price
+P159,quinoa,Grains & Flour,Generic,kg,Swiggy Instamart,302,338,17.2,4.8,1276,112,yes,20,150,22,4.2,quinoa,none - mock price
+P160,semolina fine,Grains & Flour,Generic,kg,Swiggy Instamart,53,60,13.3,4.2,3994,14,yes,20,150,22,4.2,rava,none - mock price
+P161,barley,Grains & Flour,Generic,kg,Swiggy Instamart,67,84,20.2,4.6,595,154,yes,20,150,22,4.2,jau,none - mock price
+P162,millet mix,Grains & Flour,Generic,kg,Swiggy Instamart,114,137,16.8,4.5,659,108,yes,20,150,22,4.2,millet,none - mock price
+P163,brown rice,Grains & Flour,Generic,kg,Swiggy Instamart,96,114,16.7,4.2,3912,151,yes,20,150,22,4.2,brown rice,none - mock price
+P164,idli batter,Grains & Flour,Generic,pack,Swiggy Instamart,57,64,17.2,4.2,4537,168,yes,20,150,22,4.2,idli batter,none - mock price
+P165,dosa batter,Grains & Flour,Generic,pack,Swiggy Instamart,55,66,16.7,4.2,1865,25,yes,20,150,22,4.2,dosa batter,none - mock price
+P166,horse gram,Pulses & Dal,Generic,kg,Swiggy Instamart,114,128,18.0,4.7,1055,84,yes,20,150,22,4.2,kulthi|ulavalu,none - mock price
+P167,black chana,Pulses & Dal,Generic,kg,Swiggy Instamart,95,110,17.3,4.2,3353,28,yes,20,150,22,4.2,kala chana|nalla senagalu,none - mock price
+P168,kabuli chana,Pulses & Dal,Generic,kg,Swiggy Instamart,109,139,21.6,4.8,3169,24,yes,20,150,22,4.2,kabuli chana,none - mock price
+P169,red kidney beans,Pulses & Dal,Generic,kg,Swiggy Instamart,159,178,13.5,4.2,2496,180,yes,20,150,22,4.2,rajma,none - mock price
+P170,lobiya,Pulses & Dal,Generic,kg,Swiggy Instamart,119,143,16.8,4.0,2885,56,yes,20,150,22,4.2,lobiya|bobbarlu,none - mock price
+P171,sprouted moong,Pulses & Dal,Generic,pack,Swiggy Instamart,44,54,18.5,4.8,599,177,yes,20,150,22,4.2,sprouted moong,none - mock price
+P172,flavoured milk,Dairy & Eggs,Amul,litre,Swiggy Instamart,80,95,15.8,4.7,1651,172,yes,20,150,22,4.2,flavoured milk,none - mock price
+P173,lassi,Dairy & Eggs,Amul,litre,Swiggy Instamart,44,50,12.0,4.3,490,11,yes,20,150,22,4.2,lassi,none - mock price
+P174,cheese slices,Dairy & Eggs,Amul,pack,Swiggy Instamart,135,157,14.0,4.1,452,114,yes,20,150,22,4.2,cheese slices,none - mock price
+P175,mozzarella,Dairy & Eggs,Amul,pack,Swiggy Instamart,148,180,17.8,4.8,581,10,yes,20,150,22,4.2,mozzarella,none - mock price
+P176,condensed milk,Dairy & Eggs,Amul,pack,Swiggy Instamart,134,150,16.7,4.4,4902,80,yes,20,150,22,4.2,condensed milk,none - mock price
+P177,khoya,Dairy & Eggs,Generic,pack,Swiggy Instamart,108,123,14.6,4.5,491,87,yes,20,150,22,4.2,khoya,none - mock price
+P178,mustard oil small,Oil & Ghee,Fortune,litre,Swiggy Instamart,187,209,16.7,4.8,1285,39,yes,20,150,22,4.2,mustard oil,none - mock price
+P179,sesame oil,Oil & Ghee,Generic,litre,Swiggy Instamart,253,283,15.2,4.7,3442,149,yes,20,150,22,4.2,til oil|nuvvula noone,none - mock price
+P180,vanaspati,Oil & Ghee,Generic,kg,Swiggy Instamart,141,159,11.9,4.3,2433,143,yes,20,150,22,4.2,vanaspati,none - mock price
+P181,turmeric whole,Spices,Generic,kg,Swiggy Instamart,252,282,14.9,4.5,3926,118,yes,20,150,22,4.2,haldi whole,none - mock price
+P182,red chilli whole,Spices,Generic,kg,Swiggy Instamart,264,326,19.0,4.4,2512,116,yes,20,150,22,4.2,lal mirch whole|endu mirchi,none - mock price
+P183,fenugreek seeds,Spices,Generic,kg,Swiggy Instamart,166,186,14.0,4.4,4778,90,yes,20,150,22,4.2,methi dana|menthulu,none - mock price
+P184,ajwain,Spices,Generic,pack,Swiggy Instamart,66,82,19.5,4.5,3680,93,yes,20,150,22,4.2,ajwain|vamu,none - mock price
+P185,asafoetida,Spices,Generic,pack,Swiggy Instamart,85,102,16.7,4.1,1335,133,yes,20,150,22,4.2,hing|inguva,none - mock price
+P186,sambar powder,Spices,Generic,pack,Swiggy Instamart,74,84,11.9,4.1,4059,74,yes,20,150,22,4.2,sambar powder,none - mock price
+P187,rasam powder,Spices,Generic,pack,Swiggy Instamart,73,82,17.1,4.7,4989,105,yes,20,150,22,4.2,rasam powder,none - mock price
+P188,biryani masala,Spices,Generic,pack,Swiggy Instamart,102,114,16.7,4.1,2628,144,yes,20,150,22,4.2,biryani masala,none - mock price
+P189,chicken masala,Spices,Generic,pack,Swiggy Instamart,85,108,21.3,4.8,1521,167,yes,20,150,22,4.2,chicken masala,none - mock price
+P190,chat masala,Spices,Generic,pack,Swiggy Instamart,70,78,20.5,4.7,3928,149,yes,20,150,22,4.2,chat masala,none - mock price
+P191,popcorn,Snacks,Act II,pack,Swiggy Instamart,34,40,15.0,4.4,3287,130,yes,20,150,22,4.2,popcorn,none - mock price
+P192,murukku,Snacks,Generic,pack,Swiggy Instamart,55,65,15.4,4.6,908,103,yes,20,150,22,4.2,murukku|chakralu,none - mock price
+P193,mixture,Snacks,Haldiram,pack,Swiggy Instamart,60,71,15.5,4.7,2517,159,yes,20,150,22,4.2,mixture,none - mock price
+P194,rusk,Bakery,Britannia,pack,Swiggy Instamart,49,57,15.8,4.5,1277,14,yes,20,150,22,4.2,rusk,none - mock price
+P195,muffin,Bakery,Generic,pack,Swiggy Instamart,61,73,16.4,4.5,1591,146,yes,20,150,22,4.2,muffin,none - mock price
+P196,croissant,Bakery,Generic,pack,Swiggy Instamart,79,88,14.8,4.6,3748,106,yes,20,150,22,4.2,croissant,none - mock price
+P197,cake mix,Bakery,Generic,pack,Swiggy Instamart,110,130,15.4,4.2,1341,95,yes,20,150,22,4.2,cake mix,none - mock price
+P198,wafers,Snacks,Lays,pack,Swiggy Instamart,29,36,19.4,4.4,2079,73,yes,20,150,22,4.2,wafers,none - mock price
+P199,peanut chikki,Snacks,Generic,pack,Swiggy Instamart,43,50,14.0,4.1,4143,87,yes,20,150,22,4.2,chikki,none - mock price
+P200,energy bar,Snacks,Generic,pack,Swiggy Instamart,52,62,17.7,4.6,4364,158,yes,20,150,22,4.2,energy bar,none - mock price
+P201,green tea,Beverages,Lipton,pack,Swiggy Instamart,172,193,21.2,4.5,2947,71,yes,20,150,22,4.2,green tea,none - mock price
+P202,cold coffee,Beverages,Generic,pack,Swiggy Instamart,90,101,18.8,4.4,1430,171,yes,20,150,22,4.2,cold coffee,none - mock price
+P203,energy drink,Beverages,Red Bull,litre,Swiggy Instamart,107,123,14.6,4.1,2949,194,yes,20,150,22,4.2,energy drink,none - mock price
+P204,soda,Beverages,Generic,litre,Swiggy Instamart,33,40,17.5,4.4,4726,103,yes,20,150,22,4.2,soda,none - mock price
+P205,buttermilk flavoured,Beverages,Amul,litre,Swiggy Instamart,31,35,14.3,4.1,2502,81,yes,20,150,22,4.2,buttermilk,none - mock price
+P206,rose syrup,Beverages,Rooh Afza,pack,Swiggy Instamart,128,143,20.3,4.6,4067,78,yes,20,150,22,4.2,rose syrup,none - mock price
+P207,horlicks,Beverages,Horlicks,pack,Swiggy Instamart,208,249,16.5,4.4,4768,46,yes,20,150,22,4.2,horlicks,none - mock price
+P208,bournvita,Beverages,Bournvita,pack,Swiggy Instamart,218,258,15.5,4.4,3487,136,yes,20,150,22,4.2,bournvita,none - mock price
+P209,coconut water,Beverages,Generic,litre,Swiggy Instamart,58,65,15.4,4.6,3494,63,yes,20,150,22,4.2,coconut water,none - mock price
+P210,sugarcane juice,Beverages,Generic,litre,Swiggy Instamart,57,67,14.9,4.5,4567,83,yes,20,150,22,4.2,sugarcane juice,none - mock price
+P211,frozen peas,Frozen,Generic,pack,Swiggy Instamart,69,84,17.9,4.1,1048,46,yes,20,150,22,4.2,frozen peas,none - mock price
+P212,frozen corn,Frozen,Generic,pack,Swiggy Instamart,69,82,15.9,4.0,3648,46,yes,20,150,22,4.2,frozen corn,none - mock price
+P213,frozen paneer,Frozen,Generic,pack,Swiggy Instamart,100,118,16.1,4.0,1129,168,yes,20,150,22,4.2,frozen paneer,none - mock price
+P214,ice cream vanilla,Frozen,Amul,pack,Swiggy Instamart,148,168,14.3,4.3,1754,49,yes,20,150,22,4.2,ice cream vanilla,none - mock price
+P215,ice cream chocolate,Frozen,Amul,pack,Swiggy Instamart,155,179,14.0,4.1,2365,44,yes,20,150,22,4.2,ice cream chocolate,none - mock price
+P216,ready dosa mix,Frozen,MTR,pack,Swiggy Instamart,65,74,12.2,4.7,2000,148,yes,20,150,22,4.2,ready dosa,none - mock price
+P217,floor cleaner,Household,Lizol,pack,Swiggy Instamart,118,140,15.7,4.6,3349,60,yes,20,150,22,4.2,floor cleaner,none - mock price
+P218,dishwash liquid,Household,Vim,pack,Swiggy Instamart,124,160,22.5,4.8,3095,143,yes,20,150,22,4.2,dishwash,none - mock price
+P219,dishwash bar,Household,Vim,pack,Swiggy Instamart,46,52,17.3,4.5,281,94,yes,20,150,22,4.2,dishwash bar,none - mock price
+P220,phenyl,Household,Generic,litre,Swiggy Instamart,91,102,16.7,4.8,544,111,yes,20,150,22,4.2,phenyl,none - mock price
+P221,mosquito repellent,Household,Good Knight,pack,Swiggy Instamart,72,87,17.2,4.1,2579,74,yes,20,150,22,4.2,mosquito repellent,none - mock price
+P222,air freshener,Household,Godrej,pack,Swiggy Instamart,149,167,16.2,4.1,3213,166,yes,20,150,22,4.2,air freshener,none - mock price
+P223,laundry powder,Household,Surf Excel,pack,Swiggy Instamart,181,215,16.3,4.8,2398,144,yes,20,150,22,4.2,laundry powder,none - mock price
+P224,toilet paper,Household,Generic,pack,Swiggy Instamart,85,105,19.0,4.2,140,157,yes,20,150,22,4.2,toilet paper,none - mock price
+P225,tissue paper,Household,Generic,pack,Swiggy Instamart,53,62,16.1,4.7,1003,131,yes,20,150,22,4.2,tissue,none - mock price
+P226,aluminium foil,Household,Generic,pack,Swiggy Instamart,91,106,14.2,4.8,1799,57,yes,20,150,22,4.2,aluminium foil,none - mock price
+P227,garbage bags,Household,Generic,pack,Swiggy Instamart,71,84,16.7,4.8,3602,96,yes,20,150,22,4.2,garbage bags,none - mock price
+P228,sponge,Household,Scotch-Brite,pack,Swiggy Instamart,33,39,15.4,4.6,4699,88,yes,20,150,22,4.2,sponge,none - mock price
+P229,face wash,Personal Care,Himalaya,pack,Swiggy Instamart,150,168,15.5,4.5,1297,200,yes,20,150,22,4.2,face wash,none - mock price
+P230,body lotion,Personal Care,Nivea,pack,Swiggy Instamart,167,202,17.3,4.7,915,152,yes,20,150,22,4.2,body lotion,none - mock price
+P231,sunscreen,Personal Care,Generic,pack,Swiggy Instamart,236,264,16.7,4.7,1084,198,yes,20,150,22,4.2,sunscreen,none - mock price
+P232,hair oil,Personal Care,Parachute,pack,Swiggy Instamart,138,155,20.0,4.2,1253,33,yes,20,150,22,4.2,hair oil,none - mock price
+P233,conditioner,Personal Care,Generic,pack,Swiggy Instamart,162,181,14.9,4.3,3083,76,yes,20,150,22,4.2,conditioner,none - mock price
+P234,razor,Personal Care,Gillette,pack,Swiggy Instamart,102,114,16.7,4.3,4566,60,yes,20,150,22,4.2,razor,none - mock price
+P235,sanitary pads,Personal Care,Whisper,pack,Swiggy Instamart,106,127,16.5,4.1,3481,110,yes,20,150,22,4.2,sanitary pads,none - mock price
+P236,hand wash,Personal Care,Dettol,pack,Swiggy Instamart,82,95,16.8,4.6,4412,152,yes,20,150,22,4.2,hand wash,none - mock price
+P237,toothbrush,Personal Care,Colgate,pack,Swiggy Instamart,53,62,14.5,4.6,2096,67,yes,20,150,22,4.2,toothbrush,none - mock price
+P238,mouthwash,Personal Care,Listerine,pack,Swiggy Instamart,153,171,17.5,4.2,443,112,yes,20,150,22,4.2,mouthwash,none - mock price
+P239,deodorant,Personal Care,Axe,pack,Swiggy Instamart,185,218,15.1,4.2,4606,193,yes,20,150,22,4.2,deodorant,none - mock price
+P240,lip balm,Personal Care,Generic,pack,Swiggy Instamart,77,86,15.1,4.5,3092,17,yes,20,150,22,4.2,lip balm,none - mock price
+P241,diapers,Baby Care,Pampers,pack,Swiggy Instamart,268,314,14.6,4.3,3885,106,yes,20,150,22,4.2,diapers,none - mock price
+P242,baby food,Baby Care,Cerelac,pack,Swiggy Instamart,252,282,14.9,4.4,1378,117,yes,20,150,22,4.2,baby food,none - mock price
+P243,baby oil,Baby Care,Johnson,pack,Swiggy Instamart,169,189,16.9,4.7,1082,33,yes,20,150,22,4.2,baby oil,none - mock price
+P244,baby soap,Baby Care,Johnson,pack,Swiggy Instamart,75,84,17.9,4.5,2339,37,yes,20,150,22,4.2,baby soap,none - mock price
+P245,dog food,Pet Care,Pedigree,pack,Swiggy Instamart,313,365,14.2,4.2,499,69,yes,20,150,22,4.2,dog food,none - mock price
+P246,cat food,Pet Care,Whiskas,pack,Swiggy Instamart,278,337,17.5,4.0,3299,111,yes,20,150,22,4.2,cat food,none - mock price
+P247,salt iodised,Sugar & Salt,Tata,kg,Swiggy Instamart,28,34,17.6,4.0,2249,90,yes,20,150,22,4.2,salt,none - mock price
+P248,rock salt,Sugar & Salt,Generic,kg,Swiggy Instamart,54,63,14.3,4.8,330,139,yes,20,150,22,4.2,rock salt|saindhava lavanam,none - mock price
+P249,brown sugar,Sugar & Salt,Generic,kg,Swiggy Instamart,73,84,14.3,4.7,1708,130,yes,20,150,22,4.2,brown sugar,none - mock price
+P250,vinegar,Grocery,Generic,litre,Swiggy Instamart,64,73,13.7,4.7,3911,62,yes,20,150,22,4.2,vinegar,none - mock price
+P251,soya sauce,Grocery,Generic,pack,Swiggy Instamart,91,102,16.7,4.4,2000,13,yes,20,150,22,4.2,soya sauce,none - mock price
+P252,tomato sauce,Grocery,Kissan,pack,Swiggy Instamart,97,109,13.8,4.0,661,179,yes,20,150,22,4.2,tomato sauce,none - mock price
+P253,mayonnaise,Grocery,Generic,pack,Swiggy Instamart,118,132,18.9,4.4,3774,44,yes,20,150,22,4.2,mayonnaise,none - mock price
+P254,oats instant,Grocery,Quaker,pack,Swiggy Instamart,88,109,19.3,4.4,1462,102,yes,20,150,22,4.2,oats instant,none - mock price
+P255,cornflakes plain,Grocery,Kellogg,pack,Swiggy Instamart,125,148,15.5,4.2,1369,42,yes,20,150,22,4.2,cornflakes,none - mock price
+P256,muesli,Grocery,Generic,pack,Swiggy Instamart,197,240,17.9,4.6,1589,170,yes,20,150,22,4.2,muesli,none - mock price
+P257,dry fruits mix,Grocery,Generic,pack,Swiggy Instamart,268,300,15.3,4.0,883,183,yes,20,150,22,4.2,dry fruits mix,none - mock price
+P258,saffron,Spices,Generic,pack,Swiggy Instamart,440,529,16.8,4.8,2217,149,yes,20,150,22,4.2,kesar|kunkuma puvvu,none - mock price
+P259,tamarind,Grocery,Generic,kg,Swiggy Instamart,140,157,22.9,4.0,3614,97,yes,20,150,22,4.2,imli|chintapandu,none - mock price
+P260,coconut milk,Grocery,Generic,pack,Swiggy Instamart,70,90,22.2,4.6,412,131,yes,20,150,22,4.2,coconut milk,none - mock price
+P261,peanut oil,Oil & Ghee,Generic,litre,Swiggy Instamart,191,227,16.3,4.5,1660,55,yes,20,150,22,4.2,peanut oil,none - mock price
+P262,rice bran oil,Oil & Ghee,Fortune,litre,Swiggy Instamart,161,190,15.3,4.6,1026,24,yes,20,150,22,4.2,rice bran oil,none - mock price
+P263,atta multigrain,Grains & Flour,Aashirvaad,kg,Swiggy Instamart,97,111,14.4,4.4,2535,175,yes,20,150,22,4.2,multigrain atta,none - mock price
+P264,wheat flour chakki,Grains & Flour,Generic,kg,Swiggy Instamart,75,92,18.5,4.7,1663,189,yes,20,150,22,4.2,chakki atta,none - mock price
+P265,suji halwa mix,Grains & Flour,Generic,pack,Swiggy Instamart,58,67,16.4,4.8,3926,92,yes,20,150,22,4.2,suji mix,none - mock price
+P266,custard powder,Grocery,Generic,pack,Swiggy Instamart,55,62,17.7,4.6,4027,152,yes,20,150,22,4.2,custard powder,none - mock price
+P267,baking powder,Grocery,Generic,pack,Swiggy Instamart,44,50,16.0,4.1,3944,31,yes,20,150,22,4.2,baking powder,none - mock price
+P268,yeast,Grocery,Generic,pack,Swiggy Instamart,51,57,14.0,4.1,4453,134,yes,20,150,22,4.2,yeast,none - mock price
+P269,gelatin,Grocery,Generic,pack,Swiggy Instamart,67,75,13.3,4.5,4452,25,yes,20,150,22,4.2,gelatin,none - mock price
+P270,chana masala,Spices,Generic,pack,Swiggy Instamart,81,91,15.4,4.1,169,94,yes,20,150,22,4.2,chana masala,none - mock price
+P271,pav bhaji masala,Spices,Generic,pack,Swiggy Instamart,83,95,12.6,4.1,992,168,yes,20,150,22,4.2,pav bhaji masala,none - mock price
+P272,tea masala,Spices,Generic,pack,Swiggy Instamart,73,84,15.5,4.8,3303,75,yes,20,150,22,4.2,tea masala,none - mock price
+P273,pepper powder,Spices,Generic,pack,Swiggy Instamart,91,102,11.8,4.6,2186,67,yes,20,150,22,4.2,pepper powder,none - mock price
+P274,cumin powder,Spices,Generic,pack,Swiggy Instamart,85,95,15.8,4.2,4543,35,yes,20,150,22,4.2,cumin powder|jeera powder,none - mock price
+P275,coriander seeds,Spices,Generic,kg,Swiggy Instamart,217,251,13.5,4.2,395,109,yes,20,150,22,4.2,coriander seeds,none - mock price
+P276,fennel seeds,Spices,Generic,kg,Swiggy Instamart,257,288,18.4,4.6,4863,135,yes,20,150,22,4.2,saunf|sompu,none - mock price
+P277,poppy seeds,Spices,Generic,pack,Swiggy Instamart,136,152,14.5,4.3,705,97,yes,20,150,22,4.2,khus khus|gasagasalu,none - mock price
+P278,nutmeg,Spices,Generic,pack,Swiggy Instamart,149,167,16.2,4.6,1388,181,yes,20,150,22,4.2,jaiphal|jajikaya,none - mock price
+P279,mace,Spices,Generic,pack,Swiggy Instamart,151,186,18.8,4.3,3332,134,yes,20,150,22,4.2,javantri,none - mock price
+P280,star anise,Spices,Generic,pack,Swiggy Instamart,147,177,16.9,4.4,2462,30,yes,20,150,22,4.2,star anise,none - mock price
+P281,black cardamom,Spices,Generic,pack,Swiggy Instamart,182,204,16.7,4.6,1542,83,yes,20,150,22,4.2,black cardamom,none - mock price
+P282,green chilli pickle,Grocery,Generic,pack,Swiggy Instamart,96,108,16.7,4.2,1002,68,yes,20,150,22,4.2,chilli pickle,none - mock price
+P283,mango pickle,Grocery,Generic,pack,Swiggy Instamart,119,134,12.7,4.4,987,83,yes,20,150,22,4.2,mango pickle|avakaya,none - mock price
+P284,lemon pickle,Grocery,Generic,pack,Swiggy Instamart,115,129,14.7,4.5,2109,46,yes,20,150,22,4.2,lemon pickle|nimma kaya,none - mock price
+P285,garlic pickle,Grocery,Generic,pack,Swiggy Instamart,115,132,12.9,4.0,1593,122,yes,20,150,22,4.2,garlic pickle,none - mock price
+P286,mixed pickle,Grocery,Generic,pack,Swiggy Instamart,113,127,20.5,4.6,1010,164,yes,20,150,22,4.2,mixed pickle,none - mock price
+P287,curry paste,Grocery,Generic,pack,Swiggy Instamart,102,114,16.7,4.7,2717,20,yes,20,150,22,4.2,curry paste,none - mock price
+P288,ginger garlic paste,Grocery,Generic,pack,Swiggy Instamart,71,80,13.8,4.6,3341,85,yes,20,150,22,4.2,ginger garlic paste,none - mock price
+P289,tamarind paste,Grocery,Generic,pack,Swiggy Instamart,66,74,16.2,4.1,1902,84,yes,20,150,22,4.2,tamarind paste,none - mock price
+P290,aloo bhujia,Snacks,Haldiram,pack,Swiggy Instamart,57,65,15.4,4.0,453,147,yes,20,150,22,4.2,aloo bhujia,none - mock price
+P291,sev,Snacks,Generic,pack,Swiggy Instamart,49,55,12.7,4.4,4199,38,yes,20,150,22,4.2,sev,none - mock price
+P292,khakra,Snacks,Generic,pack,Swiggy Instamart,59,71,16.9,4.1,4229,51,yes,20,150,22,4.2,khakra,none - mock price
+P293,thepla mix,Grocery,Generic,pack,Swiggy Instamart,71,82,14.6,4.7,3056,98,yes,20,150,22,4.2,thepla mix,none - mock price
+P294,upma mix,Grocery,MTR,pack,Swiggy Instamart,51,64,20.3,4.1,1633,85,yes,20,150,22,4.2,upma mix,none - mock price
+P295,poha mix,Grocery,Generic,pack,Swiggy Instamart,54,60,20.0,4.8,2963,98,yes,20,150,22,4.2,poha mix,none - mock price
+P296,idli mix,Grocery,MTR,pack,Swiggy Instamart,61,68,16.2,4.3,1481,46,yes,20,150,22,4.2,idli mix,none - mock price
+P297,vada mix,Grocery,Generic,pack,Swiggy Instamart,60,73,17.8,4.1,1322,75,yes,20,150,22,4.2,vada mix,none - mock price
+P298,gulab jamun mix,Grocery,Generic,pack,Swiggy Instamart,93,106,12.3,4.7,864,180,yes,20,150,22,4.2,gulab jamun mix,none - mock price
+P299,kheer mix,Grocery,Generic,pack,Swiggy Instamart,87,99,14.1,4.6,2853,41,yes,20,150,22,4.2,kheer mix,none - mock price
+P300,custard apple,Fruits,Generic,kg,Swiggy Instamart,130,157,17.2,4.8,2868,171,yes,20,150,22,4.2,custard apple|sitaphal,none - mock price

@@ -1,0 +1,11 @@
+{
+  "name": "cartpilot-voice-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Gnani Prisma (STT) + Timbre (TTS) + Gemini reason proxy. No npm dependencies.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node voice.js"
+  }
+}
