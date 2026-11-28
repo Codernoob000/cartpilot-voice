@@ -36,7 +36,8 @@ const TIMBRE_MODEL = env("TIMBRE_MODEL") || "timbre-v2.5";
 const TIMBRE_VOICE = env("TIMBRE_VOICE") || "Nalini";        // case-sensitive, per-model catalog
 const TIMBRE_LANGUAGE = env("TIMBRE_LANGUAGE") || "en-IN";
 const GEMINI_API_KEY = env("GEMINI_API_KEY");
-const GEMINI_MODEL = env("GEMINI_MODEL") || "gemini-2.5-flash";
+const GEMINI_MODEL = env("GEMINI_MODEL") || "gemini-3.5-flash-lite";
+const GEMINI_FALLBACK_MODELS = ["gemini-flash-lite-latest", "gemini-flash-latest"];
 
 const keys = () => ({
   gnani: Boolean(GNANI_API_KEY),
@@ -163,26 +164,39 @@ async function reason(req, res) {
     "",
     JSON.stringify(analysis),
   ].join("\n");
-  const r = await fetch(
-    `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(GEMINI_MODEL)}:generateContent`,
-    {
-      method: "POST",
-      headers: { "Content-Type": "application/json", "x-goog-api-key": GEMINI_API_KEY },
-      body: JSON.stringify({
-        contents: [{ role: "user", parts: [{ text: prompt }] }],
-        generationConfig: { temperature: 0.2, maxOutputTokens: 120 },
-      }),
-      signal: AbortSignal.timeout(10000),
-    },
-  );
-  if (!r.ok) return send(res, 502, { reason: null, error: `gemini HTTP ${r.status}` });
-  const data = await r.json();
-  const text = (data.candidates?.[0]?.content?.parts ?? []).map((p) => p.text ?? "").join("").trim().split("\n")[0];
-  // Grounding guard (plan section 6): must contain the real saving figure.
-  if (!text || !text.includes(savingRupees)) {
-    return send(res, 200, { reason: null, error: "ungrounded reply" });
+  // Gemini is intermittently 404/503 under load, so try a few Flash models inside one
+  // overall deadline. The reason is a nice-to-have: on failure the engine uses its template.
+  const models = [...new Set([GEMINI_MODEL, ...GEMINI_FALLBACK_MODELS])];
+  const deadline = Date.now() + 12000;
+  const errors = [];
+  for (const model of models) {
+    const left = deadline - Date.now();
+    if (left < 1000) break;
+    try {
+      const r = await fetch(
+        `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`,
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json", "x-goog-api-key": GEMINI_API_KEY },
+          body: JSON.stringify({
+            contents: [{ role: "user", parts: [{ text: prompt }] }],
+            generationConfig: { temperature: 0.2, maxOutputTokens: 1024 },
+          }),
+          signal: AbortSignal.timeout(Math.min(left, 8000)),
+        },
+      );
+      if (!r.ok) { errors.push(`${model}: HTTP ${r.status}`); continue; }
+      const data = await r.json();
+      const text = (data.candidates?.[0]?.content?.parts ?? [])
+        .filter((p) => !p.thought).map((p) => p.text ?? "").join("").trim().split("\n")[0];
+      // Grounding guard (plan section 6): must contain the real saving figure.
+      if (!text || !text.includes(savingRupees)) return send(res, 200, { reason: null, error: "ungrounded reply" });
+      return send(res, 200, { reason: text, model });
+    } catch (err) {
+      errors.push(`${model}: ${err.name === "TimeoutError" ? "timeout" : err.message}`);
+    }
   }
-  return send(res, 200, { reason: text });
+  return send(res, 502, { reason: null, error: `gemini unavailable (${errors.join("; ")})` });
 }
 
 // ---------- server ----------
