@@ -1,20 +1,19 @@
-export default function PulseCart({ size = 44 }: { size?: number }) {
+export default function PulseCart({ size = 34 }: { size?: number }) {
   return (
     <svg
       width={size}
       height={size}
-      viewBox="0 0 24 24"
+      viewBox="0 0 48 48"
       fill="none"
-      stroke="#1c1917"
-      strokeWidth="2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      aria-label="Shopping cart with pulse"
+      stroke="#1C1917"
+      strokeWidth="3"
+      strokeLinecap="square"
+      aria-hidden="true"
     >
-      <circle cx="8" cy="21" r="1" />
-      <circle cx="19" cy="21" r="1" />
-      <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12" />
-      <path d="M2 12h3l2-4 3 8 2-4h6" stroke="#62c6bf" />
+      <path d="M4 7h5l3.2 24.2a2.5 2.5 0 0 0 2.5 2.2h20.4a2.5 2.5 0 0 0 2.5-2L40.5 13H11" />
+      <polyline points="14,22 20,22 22.5,16.5 26,27 28.5,22 35,22" stroke="#1f7a74" strokeWidth="3.4" />
+      <circle cx="17" cy="40" r="2.6" fill="#1C1917" stroke="none" />
+      <circle cx="33" cy="40" r="2.6" fill="#1C1917" stroke="none" />
     </svg>
   )
 }

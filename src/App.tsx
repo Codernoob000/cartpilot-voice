@@ -1,18 +1,25 @@
 import { useState } from 'react'
 import Home from './components/Home'
+import Listening from './components/Listening'
+
+type Screen = 'home' | 'listening' | 'verification'
 
 export default function App() {
-  const [screen, setScreen] = useState<'home' | 'listening'>('home')
+  const [screen, setScreen] = useState<Screen>('home')
 
   if (screen === 'listening') {
+    return <Listening onDone={() => setScreen('verification')} onBack={() => setScreen('home')} />
+  }
+
+  if (screen === 'verification') {
     return (
-      <div className="mx-auto flex min-h-screen max-w-md flex-col items-center justify-center px-5">
-        <p className="text-lg font-semibold">Listening screen — next step</p>
+      <div className="mx-auto flex min-h-screen max-w-2xl flex-col items-center justify-center px-6 text-center">
+        <p className="font-display text-lg font-extrabold">Verification screen — next step</p>
         <button
-          onClick={() => setScreen('home')}
-          className="mt-4 bg-venice px-5 py-3 font-semibold text-white"
+          onClick={() => setScreen('listening')}
+          className="mt-4 border-2 border-ink bg-venice px-5 py-3 font-display font-extrabold text-ink"
         >
-          Back home
+          Back to listening
         </button>
       </div>
     )
