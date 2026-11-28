@@ -1,8 +1,10 @@
 import { useState } from 'react'
 import Home from './components/Home'
 import Listening from './components/Listening'
-
-type Screen = 'home' | 'listening' | 'verification'
+import Verification from './components/Verification'
+import Checking from './components/Checking'
+import Proposal from './components/Proposal'
+type Screen = 'home' | 'listening' | 'verification' | 'checking' | 'proposal'
 
 export default function App() {
   const [screen, setScreen] = useState<Screen>('home')
@@ -12,18 +14,16 @@ export default function App() {
   }
 
   if (screen === 'verification') {
-    return (
-      <div className="mx-auto flex min-h-screen max-w-2xl flex-col items-center justify-center px-6 text-center">
-        <p className="font-display text-lg font-extrabold">Verification screen — next step</p>
-        <button
-          onClick={() => setScreen('listening')}
-          className="mt-4 border-2 border-ink bg-venice px-5 py-3 font-display font-extrabold text-ink"
-        >
-          Back to listening
-        </button>
-      </div>
-    )
+    return <Verification onConfirm={() => setScreen('checking')} onBack={() => setScreen('listening')} />
   }
+
+  if (screen === 'checking') {
+    return <Checking onDone={() => setScreen('proposal')} onBack={() => setScreen('verification')} />
+  }
+
+  if (screen === 'proposal') {
+  return <Proposal onDone={() => setScreen('home')} onBack={() => setScreen('checking')} />
+}
 
   return <Home onStart={() => setScreen('listening')} />
 }
