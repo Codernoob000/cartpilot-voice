@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold: #f3a257;
+  --color-lemon: #f8ed43;
+  --color-venice: #62c6bf;
+  --color-venice-dark: #1f7a74;
+  --color-ink: #1c1917;
+  --color-paper: #ffffff;
+  --font-display: "Archivo", sans-serif;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+}
+
+body {
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+@keyframes barPulse { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }
+@keyframes floaty { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.045); } }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
