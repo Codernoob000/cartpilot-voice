@@ -1,0 +1,28 @@
+# One command: `docker compose up` → app on http://localhost:5173, voice server on :8787.
+# Works with NO .env files: the app uses the bundled fallback catalog and the voice
+# server answers "key not set", so the full flow still runs by typing.
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        # Public values only (anon key is safe in the frontend). Empty = bundled fallback.
+        VITE_SUPABASE_URL: ${VITE_SUPABASE_URL:-}
+        VITE_SUPABASE_ANON_KEY: ${VITE_SUPABASE_ANON_KEY:-}
+        VITE_VOICE_URL: ${VITE_VOICE_URL:-http://localhost:8787}
+    ports:
+      - "5173:5173"
+    depends_on:
+      - voice
+
+  voice:
+    build:
+      context: ./server
+    env_file:
+      - path: ./server/.env   # Gnani / Timbre / Gemini keys — optional
+        required: false
+    environment:
+      PORT: "8787"
+    ports:
+      - "8787:8787"
