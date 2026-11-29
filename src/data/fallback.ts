@@ -12,7 +12,7 @@ export const shops: FallbackShop[] = [{"id":1,"name":"Blinkit","slug":"blinkit",
 export const fees: FallbackFee[] = [{"shopId":1,"deliveryFeePaise":2500,"freeAbovePaise":15000},{"shopId":2,"deliveryFeePaise":2000,"freeAbovePaise":15000},{"shopId":3,"deliveryFeePaise":3000,"freeAbovePaise":15000}];
 
 export const products: FallbackProduct[] = [
-  {"id":1,"code":"P001","name":"atta","category":"Grocery","brand":"Generic","unit":"kg","aliases":["wheat flour","gehu atta","godhuma pindi"],"mrpPaise":9300,"discountPct":19.4,"rating":4.3,"reviewCount":4091},
+  {"id":1,"code":"P001","name":"atta","category":"Grocery","brand":"Generic","unit":"kg","aliases":["wheat flour","gehu atta","godhuma pindi","aata","ata","gothuma pindi","gehu ka atta","gehu ka aata"],"mrpPaise":9300,"discountPct":19.4,"rating":4.3,"reviewCount":4091},
   {"id":2,"code":"P002","name":"maida","category":"Grocery","brand":"Generic","unit":"kg","aliases":["refined flour","maida"],"mrpPaise":5500,"discountPct":20.0,"rating":4.8,"reviewCount":4465},
   {"id":3,"code":"P003","name":"besan","category":"Grocery","brand":"Generic","unit":"kg","aliases":["gram flour","senaga pindi"],"mrpPaise":7600,"discountPct":14.5,"rating":4.0,"reviewCount":1646},
   {"id":4,"code":"P004","name":"sooji","category":"Grocery","brand":"Generic","unit":"kg","aliases":["rava","bombay rava"],"mrpPaise":6000,"discountPct":13.3,"rating":4.1,"reviewCount":3547},
@@ -57,7 +57,7 @@ export const products: FallbackProduct[] = [
   {"id":43,"code":"P043","name":"cloves","category":"Grocery","brand":"Generic","unit":"pack","aliases":["laung","lavangalu"],"mrpPaise":13100,"discountPct":16.0,"rating":4.2,"reviewCount":1356},
   {"id":44,"code":"P044","name":"bay leaves","category":"Grocery","brand":"Generic","unit":"pack","aliases":["tej patta","biryani aaku"],"mrpPaise":5000,"discountPct":14.0,"rating":4.3,"reviewCount":888},
   {"id":45,"code":"P045","name":"ginger powder","category":"Grocery","brand":"Generic","unit":"pack","aliases":["sonth","shonti"],"mrpPaise":7800,"discountPct":16.7,"rating":4.6,"reviewCount":97},
-  {"id":46,"code":"P046","name":"milk","category":"Grocery","brand":"Generic","unit":"litre","aliases":["doodh","paalu"],"mrpPaise":23200,"discountPct":25.9,"rating":4.4,"reviewCount":4299},
+  {"id":46,"code":"P046","name":"milk","category":"Grocery","brand":"Generic","unit":"litre","aliases":["doodh","paalu","palu","dudh"],"mrpPaise":23200,"discountPct":25.9,"rating":4.4,"reviewCount":4299},
   {"id":47,"code":"P047","name":"curd","category":"Grocery","brand":"Generic","unit":"pack","aliases":["dahi","perugu"],"mrpPaise":3900,"discountPct":17.9,"rating":4.3,"reviewCount":3896},
   {"id":48,"code":"P048","name":"paneer","category":"Grocery","brand":"Generic","unit":"pack","aliases":["paneer"],"mrpPaise":10900,"discountPct":18.3,"rating":4.7,"reviewCount":1550},
   {"id":49,"code":"P049","name":"cheese","category":"Grocery","brand":"Generic","unit":"pack","aliases":["cheese"],"mrpPaise":15200,"discountPct":15.8,"rating":4.3,"reviewCount":3557},
@@ -67,7 +67,7 @@ export const products: FallbackProduct[] = [
   {"id":53,"code":"P053","name":"eggs","category":"Grocery","brand":"Generic","unit":"dozen","aliases":["ande","guddu"],"mrpPaise":9900,"discountPct":21.2,"rating":4.1,"reviewCount":3140},
   {"id":54,"code":"P054","name":"cream","category":"Grocery","brand":"Generic","unit":"pack","aliases":["cream"],"mrpPaise":8100,"discountPct":13.6,"rating":4.2,"reviewCount":759},
   {"id":55,"code":"P055","name":"yogurt","category":"Grocery","brand":"Generic","unit":"pack","aliases":["yogurt"],"mrpPaise":5200,"discountPct":17.3,"rating":4.1,"reviewCount":3155},
-  {"id":56,"code":"P056","name":"onions","category":"Grocery","brand":"Generic","unit":"kg","aliases":["pyaaz","ullipayalu"],"mrpPaise":11200,"discountPct":19.6,"rating":4.5,"reviewCount":3911},
+  {"id":56,"code":"P056","name":"onions","category":"Grocery","brand":"Generic","unit":"kg","aliases":["pyaaz","ullipayalu","pyaz","ullipaya"],"mrpPaise":11200,"discountPct":19.6,"rating":4.5,"reviewCount":3911},
   {"id":57,"code":"P057","name":"tomato","category":"Grocery","brand":"Generic","unit":"kg","aliases":["tamatar","tomata"],"mrpPaise":4500,"discountPct":15.6,"rating":4.1,"reviewCount":562},
   {"id":58,"code":"P058","name":"potato","category":"Grocery","brand":"Generic","unit":"kg","aliases":["aloo","bangaladumpa"],"mrpPaise":4300,"discountPct":18.6,"rating":4.6,"reviewCount":2013},
   {"id":59,"code":"P059","name":"brinjal","category":"Grocery","brand":"Generic","unit":"kg","aliases":["baingan","vankaya"],"mrpPaise":5400,"discountPct":20.4,"rating":4.1,"reviewCount":4186},

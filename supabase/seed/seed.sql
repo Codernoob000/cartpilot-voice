@@ -9,7 +9,7 @@ insert into shops (id, name, slug, avg_delivery_min, platform_rating) values
   (3, 'Zepto', 'zepto', 15, 4.4);
 
 insert into products (id, product_code, name, category, brand, unit, aliases, mrp_paise, discount_pct, rating, review_count) values
-  (1, 'P001', 'atta', 'Grocery', 'Generic', 'kg', array['wheat flour','gehu atta','godhuma pindi']::text[], 9300, 19.4, 4.3, 4091),
+  (1, 'P001', 'atta', 'Grocery', 'Generic', 'kg', array['wheat flour','gehu atta','godhuma pindi','aata','ata','gothuma pindi','gehu ka atta','gehu ka aata']::text[], 9300, 19.4, 4.3, 4091),
   (2, 'P002', 'maida', 'Grocery', 'Generic', 'kg', array['refined flour','maida']::text[], 5500, 20.0, 4.8, 4465),
   (3, 'P003', 'besan', 'Grocery', 'Generic', 'kg', array['gram flour','senaga pindi']::text[], 7600, 14.5, 4.0, 1646),
   (4, 'P004', 'sooji', 'Grocery', 'Generic', 'kg', array['rava','bombay rava']::text[], 6000, 13.3, 4.1, 3547),
@@ -54,7 +54,7 @@ insert into products (id, product_code, name, category, brand, unit, aliases, mr
   (43, 'P043', 'cloves', 'Grocery', 'Generic', 'pack', array['laung','lavangalu']::text[], 13100, 16.0, 4.2, 1356),
   (44, 'P044', 'bay leaves', 'Grocery', 'Generic', 'pack', array['tej patta','biryani aaku']::text[], 5000, 14.0, 4.3, 888),
   (45, 'P045', 'ginger powder', 'Grocery', 'Generic', 'pack', array['sonth','shonti']::text[], 7800, 16.7, 4.6, 97),
-  (46, 'P046', 'milk', 'Grocery', 'Generic', 'litre', array['doodh','paalu']::text[], 23200, 25.9, 4.4, 4299),
+  (46, 'P046', 'milk', 'Grocery', 'Generic', 'litre', array['doodh','paalu','palu','dudh']::text[], 23200, 25.9, 4.4, 4299),
   (47, 'P047', 'curd', 'Grocery', 'Generic', 'pack', array['dahi','perugu']::text[], 3900, 17.9, 4.3, 3896),
   (48, 'P048', 'paneer', 'Grocery', 'Generic', 'pack', array['paneer']::text[], 10900, 18.3, 4.7, 1550),
   (49, 'P049', 'cheese', 'Grocery', 'Generic', 'pack', array['cheese']::text[], 15200, 15.8, 4.3, 3557),
@@ -64,7 +64,7 @@ insert into products (id, product_code, name, category, brand, unit, aliases, mr
   (53, 'P053', 'eggs', 'Grocery', 'Generic', 'dozen', array['ande','guddu']::text[], 9900, 21.2, 4.1, 3140),
   (54, 'P054', 'cream', 'Grocery', 'Generic', 'pack', array['cream']::text[], 8100, 13.6, 4.2, 759),
   (55, 'P055', 'yogurt', 'Grocery', 'Generic', 'pack', array['yogurt']::text[], 5200, 17.3, 4.1, 3155),
-  (56, 'P056', 'onions', 'Grocery', 'Generic', 'kg', array['pyaaz','ullipayalu']::text[], 11200, 19.6, 4.5, 3911),
+  (56, 'P056', 'onions', 'Grocery', 'Generic', 'kg', array['pyaaz','ullipayalu','pyaz','ullipaya']::text[], 11200, 19.6, 4.5, 3911),
   (57, 'P057', 'tomato', 'Grocery', 'Generic', 'kg', array['tamatar','tomata']::text[], 4500, 15.6, 4.1, 562),
   (58, 'P058', 'potato', 'Grocery', 'Generic', 'kg', array['aloo','bangaladumpa']::text[], 4300, 18.6, 4.6, 2013),
   (59, 'P059', 'brinjal', 'Grocery', 'Generic', 'kg', array['baingan','vankaya']::text[], 5400, 20.4, 4.1, 4186),

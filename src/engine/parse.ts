@@ -95,7 +95,7 @@ const UNIT_MAP: Record<string, UnitRule> = {
 };
 
 const LEADING_FILLER = /^(?:please|get me|i need|need|buy|add|give me|mujhe|chahiye|kavali|and|aur)\s+/i;
-const TRAILING_FILLER = /\s+(?:please|chahiye|kavali)$/i;
+const TRAILING_FILLER = /\s+(?:please|chahiye|kavali)[.!?]*$/i;
 
 function parseNumberToken(token: string): number | null {
   const clean = token.toLowerCase().trim();

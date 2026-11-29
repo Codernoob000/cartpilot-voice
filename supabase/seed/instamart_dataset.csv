@@ -1,5 +1,5 @@
 product_id,item,category,brand,unit,platform,price_inr,mrp_inr,discount_pct,rating,review_count,stock_qty,in_stock,delivery_fee_inr,free_above_inr,avg_delivery_min,platform_rating,aliases,real_example_product
-P001,atta,Grocery,Generic,kg,Swiggy Instamart,83,93,19.4,4.3,4091,148,yes,20,150,22,4.2,wheat flour|gehu atta|godhuma pindi,none - mock price
+P001,atta,Grocery,Generic,kg,Swiggy Instamart,83,93,19.4,4.3,4091,148,yes,20,150,22,4.2,wheat flour|gehu atta|godhuma pindi|aata|ata|gothuma pindi|gehu ka atta|gehu ka aata,none - mock price
 P002,maida,Grocery,Generic,kg,Swiggy Instamart,44,55,20.0,4.8,4465,151,yes,20,150,22,4.2,refined flour|maida,none - mock price
 P003,besan,Grocery,Generic,kg,Swiggy Instamart,65,76,14.5,4.0,1646,33,yes,20,150,22,4.2,gram flour|senaga pindi,none - mock price
 P004,sooji,Grocery,Generic,kg,Swiggy Instamart,53,60,13.3,4.1,3547,138,yes,20,150,22,4.2,rava|bombay rava,none - mock price
@@ -44,7 +44,7 @@ P042,cinnamon,Grocery,Generic,pack,Swiggy Instamart,72,85,15.3,4.1,4831,28,yes,2
 P043,cloves,Grocery,Generic,pack,Swiggy Instamart,117,131,16.0,4.2,1356,126,yes,20,150,22,4.2,laung|lavangalu,none - mock price
 P044,bay leaves,Grocery,Generic,pack,Swiggy Instamart,43,50,14.0,4.3,888,84,yes,20,150,22,4.2,tej patta|biryani aaku,none - mock price
 P045,ginger powder,Grocery,Generic,pack,Swiggy Instamart,65,78,16.7,4.6,97,52,yes,20,150,22,4.2,sonth|shonti,none - mock price
-P046,milk,Grocery,Generic,litre,Swiggy Instamart,172,232,25.9,4.4,4299,39,yes,20,150,22,4.2,doodh|paalu,none - mock price
+P046,milk,Grocery,Generic,litre,Swiggy Instamart,172,232,25.9,4.4,4299,39,yes,20,150,22,4.2,doodh|paalu|palu|dudh,none - mock price
 P047,curd,Grocery,Generic,pack,Swiggy Instamart,32,39,17.9,4.3,3896,200,yes,20,150,22,4.2,dahi|perugu,none - mock price
 P048,paneer,Grocery,Generic,pack,Swiggy Instamart,97,109,18.3,4.7,1550,64,yes,20,150,22,4.2,paneer,none - mock price
 P049,cheese,Grocery,Generic,pack,Swiggy Instamart,128,152,15.8,4.3,3557,85,yes,20,150,22,4.2,cheese,none - mock price
@@ -54,7 +54,7 @@ P052,milk powder,Grocery,Generic,pack,Swiggy Instamart,233,265,17.0,4.7,1224,199
 P053,eggs,Grocery,Generic,dozen,Swiggy Instamart,88,99,21.2,4.1,3140,195,yes,20,150,22,4.2,ande|guddu,none - mock price
 P054,cream,Grocery,Generic,pack,Swiggy Instamart,70,81,13.6,4.2,759,181,yes,20,150,22,4.2,cream,none - mock price
 P055,yogurt,Grocery,Generic,pack,Swiggy Instamart,46,52,17.3,4.1,3155,96,yes,20,150,22,4.2,yogurt,none - mock price
-P056,onions,Grocery,Generic,kg,Swiggy Instamart,100,112,19.6,4.5,3911,75,yes,20,150,22,4.2,pyaaz|ullipayalu,none - mock price
+P056,onions,Grocery,Generic,kg,Swiggy Instamart,100,112,19.6,4.5,3911,75,yes,20,150,22,4.2,pyaaz|ullipayalu|pyaz|ullipaya,none - mock price
 P057,tomato,Grocery,Generic,kg,Swiggy Instamart,40,45,15.6,4.1,562,50,yes,20,150,22,4.2,tamatar|tomata,none - mock price
 P058,potato,Grocery,Generic,kg,Swiggy Instamart,38,43,18.6,4.6,2013,63,yes,20,150,22,4.2,aloo|bangaladumpa,none - mock price
 P059,brinjal,Grocery,Generic,kg,Swiggy Instamart,43,54,20.4,4.1,4186,113,yes,20,150,22,4.2,baingan|vankaya,none - mock price
