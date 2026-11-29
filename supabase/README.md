@@ -84,4 +84,4 @@ const voice = await fetch(`${import.meta.env.VITE_VOICE_URL}/api/voice/status`).
 | `POST /api/reason` | `{ items, prices, fees, totalPaise, savingPaise }` | `{ reason }`, or `{ reason: null, error }` → engine uses the template |
 
 The reason route rejects any Gemini reply that does not contain the real saving (e.g. "18").
-The Gnani/Timbre request formats are marked `TODO(Sync 1)` in `voice.js` until the docs and credits are confirmed.
+Gnani Prisma STT, Timbre TTS and Gemini were all tested end to end on 29 Nov (Docker + Chrome).

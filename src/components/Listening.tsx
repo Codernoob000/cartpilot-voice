@@ -1,38 +1,135 @@
 import { useEffect, useRef, useState } from 'react'
 import PulseCart from './PulseCart'
+import { transcribe, voiceStatus } from '../lib/flow'
 
 const BARS = 36
 const BAR_COLORS = ['#f3a257', '#1C1917', '#62c6bf']
+const MAX_CLIP_MS = 28000 // Gnani REST takes up to 30 s per clip
 
 type MicState = 'asking' | 'granted' | 'denied' | 'unavailable'
+// gnani: record -> voice server (Prisma STT). browser: Web Speech API. type: keyboard only.
+type Mode = 'starting' | 'gnani' | 'browser' | 'type'
 
-export default function Listening({ onDone, onBack }: { onDone: () => void; onBack: () => void }) {
+// Minimal shape of the browser speech API (not in every TS DOM lib).
+type Recognition = {
+  lang: string
+  continuous: boolean
+  interimResults: boolean
+  onresult: ((e: { results: ArrayLike<ArrayLike<{ transcript: string }>> }) => void) | null
+  onend: (() => void) | null
+  onerror: (() => void) | null
+  start: () => void
+  stop: () => void
+}
+function makeRecognition(): Recognition | null {
+  const w = window as unknown as Record<string, (new () => Recognition) | undefined>
+  const Ctor = w.SpeechRecognition ?? w.webkitSpeechRecognition
+  return Ctor ? new Ctor() : null
+}
+
+export default function Listening({ onDone, onBack }: { onDone: (transcript: string) => void; onBack: () => void }) {
   const [listening, setListening] = useState(true)
   const [stopped, setStopped] = useState(false)
-  const [micState, setMicState] = useState<MicState>('asking')
+  const [micState, setMicState] = useState<MicState>(() => ('mediaDevices' in navigator ? 'asking' : 'unavailable'))
+  const [recordingOver, setRecordingOver] = useState(false)
+  const [mode, setMode] = useState<Mode>('starting')
+  const [heard, setHeard] = useState('')
+  const [busy, setBusy] = useState(false)
+  const [error, setError] = useState('')
   const [showType, setShowType] = useState(false)
   const [typedList, setTypedList] = useState('')
   const streamRef = useRef<MediaStream | null>(null)
+  const recorderRef = useRef<MediaRecorder | null>(null)
+  const recognitionRef = useRef<Recognition | null>(null)
+  const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null)
 
-  // --- MIC PERMISSION: asks the browser for the microphone when this screen opens ---
+  // --- MIC PERMISSION + pick the speech engine when this screen opens ---
   useEffect(() => {
-    if (!navigator.mediaDevices?.getUserMedia) {
-      setMicState('unavailable')
-      return
-    }
-    navigator.mediaDevices
-      .getUserMedia({ audio: true })
-      .then((stream) => {
-        streamRef.current = stream
-        setMicState('granted')
-      })
-      .catch(() => setMicState('denied'))
+    let cancelled = false
+    const micReady: Promise<MediaStream | null> = navigator.mediaDevices?.getUserMedia
+      ? navigator.mediaDevices.getUserMedia({ audio: true }).then(
+          (stream) => { streamRef.current = stream; setMicState('granted'); return stream },
+          () => { setMicState('denied'); return null },
+        )
+      : Promise.resolve(null)
+
+    Promise.all([micReady, voiceStatus()]).then(([stream, status]) => {
+      if (cancelled) return
+      if (!stream) { setMode('type'); return }
+      if (status.gnani && typeof MediaRecorder !== 'undefined') {
+        const chunks: Blob[] = []
+        const rec = new MediaRecorder(stream)
+        rec.ondataavailable = (e) => { if (e.data.size) chunks.push(e.data) }
+        rec.onstop = async () => {
+          setRecordingOver(true)
+          setBusy(true)
+          try {
+            const text = await transcribe(new Blob(chunks, { type: rec.mimeType || 'audio/webm' }))
+            setHeard(text)
+            if (!text) setError('We did not catch any words. Try again or type your list.')
+          } catch (e) {
+            setError(`Speech service failed (${(e as Error).message}). Type your list instead.`)
+            setShowType(true)
+          } finally {
+            setBusy(false)
+          }
+        }
+        rec.start()
+        recorderRef.current = rec
+        timerRef.current = setTimeout(() => { if (rec.state !== 'inactive') { rec.stop(); setListening(false); setStopped(true) } }, MAX_CLIP_MS)
+        setMode('gnani')
+        return
+      }
+      const recog = makeRecognition()
+      if (recog) {
+        recog.lang = 'en-IN'
+        recog.continuous = true
+        recog.interimResults = true
+        recog.onresult = (e) => {
+          setHeard(Array.from(e.results).map((r) => r[0]?.transcript ?? '').join(' ').trim())
+        }
+        recog.onerror = () => { setError('Browser speech stopped. You can type your list instead.') }
+        recog.start()
+        recognitionRef.current = recog
+        setMode('browser')
+        return
+      }
+      setMode('type')
+    })
+
     return () => {
+      cancelled = true
+      if (timerRef.current) clearTimeout(timerRef.current)
+      const rec = recorderRef.current
+      if (rec && rec.state !== 'inactive') { rec.onstop = null; rec.stop() }
+      if (recognitionRef.current) { recognitionRef.current.onend = null; recognitionRef.current.stop() }
       streamRef.current?.getTracks().forEach((t) => t.stop())
     }
   }, [])
 
+  const pause = () => {
+    setListening(false)
+    if (recorderRef.current?.state === 'recording') recorderRef.current.pause()
+    recognitionRef.current?.stop()
+  }
+  const resume = () => {
+    setListening(true)
+    setStopped(false)
+    if (recorderRef.current?.state === 'paused') recorderRef.current.resume()
+    if (mode === 'browser') { try { recognitionRef.current?.start() } catch { /* already running */ } }
+  }
+  const finish = () => {
+    setListening(false)
+    setStopped(true)
+    if (timerRef.current) clearTimeout(timerRef.current)
+    const rec = recorderRef.current
+    if (rec && rec.state !== 'inactive') rec.stop()
+    recognitionRef.current?.stop()
+  }
+
   const micBlocked = micState === 'denied' || micState === 'unavailable'
+  const noSpeech = micBlocked || mode === 'type'
+  const canResume = mode === 'browser' || (mode === 'gnani' && !recordingOver)
 
   return (
     <div className="min-h-screen bg-white font-sans text-ink">
@@ -40,7 +137,11 @@ export default function Listening({ onDone, onBack }: { onDone: () => void; onBa
         <span className="inline-block bg-ink px-3 py-1.5 font-mono text-xs font-semibold uppercase tracking-[0.14em] text-lemon">
           {micBlocked
             ? 'Mic blocked — type instead'
-            : stopped
+            : mode === 'type'
+              ? 'No speech service — type your list'
+              : busy
+                ? 'Understanding your list…'
+                : stopped
               ? 'Speaking stopped'
               : listening
                 ? 'Listening — speak now'
@@ -50,7 +151,7 @@ export default function Listening({ onDone, onBack }: { onDone: () => void; onBa
         <div className="relative mx-auto mt-6 flex h-[230px] w-[230px] items-center justify-center">
           <div
             className="absolute inset-0"
-            style={{ animation: 'floaty 3.2s ease-in-out infinite', animationPlayState: listening && !micBlocked ? 'running' : 'paused' }}
+            style={{ animation: 'floaty 3.2s ease-in-out infinite', animationPlayState: listening && !noSpeech && !stopped ? 'running' : 'paused' }}
             aria-hidden="true"
           >
             {Array.from({ length: BARS }).map((_, i) => {
@@ -65,7 +166,7 @@ export default function Listening({ onDone, onBack }: { onDone: () => void; onBa
                     background: BAR_COLORS[i % 3],
                     transform: `translate(-50%,-50%) rotate(${angle}deg) translateY(-104px)`,
                     animation: `barPulse ${0.9 + (i % 5) * 0.22}s ease-in-out ${i * 0.06}s infinite`,
-                    animationPlayState: listening && !micBlocked ? 'running' : 'paused',
+                    animationPlayState: listening && !noSpeech && !stopped ? 'running' : 'paused',
                   }}
                 />
               )
@@ -74,9 +175,9 @@ export default function Listening({ onDone, onBack }: { onDone: () => void; onBa
           <button
             type="button"
             aria-label="Pulse Cart — tap to pause or resume listening"
-            onClick={() => (listening ? setListening(false) : (setListening(true), setStopped(false)))}
+            onClick={() => (listening ? pause() : canResume && resume())}
             className="relative z-10 flex h-32 w-32 items-center justify-center rounded-full border-[2.5px] border-ink bg-lemon"
-            style={{ opacity: stopped || micBlocked ? 0.35 : 1 }}
+            style={{ opacity: stopped || noSpeech ? 0.35 : 1 }}
           >
             <PulseCart size={72} />
           </button>
@@ -86,10 +187,21 @@ export default function Listening({ onDone, onBack }: { onDone: () => void; onBa
 
         <div className="mx-auto max-w-[520px] border-2 border-ink bg-[#fdfcf6] p-4 text-left">
           <div className="font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-ink/60">What it heard</div>
-          <p className="mt-2 text-lg font-bold leading-relaxed">
-            “2 kilos atta, <span className="text-venice-dark">1 litre milk</span>, 1 kilo onions…”
+          <p className="mt-2 min-h-[1.75rem] text-lg font-bold leading-relaxed">
+            {heard
+              ? `“${heard}”`
+              : <span className="text-ink/40">{busy ? 'Listening back…' : mode === 'gnani' ? 'Speak your list, then press Done speaking.' : 'Say something like “2 kilos atta, 1 litre milk, 1 kilo onions”'}</span>}
+          </p>
+          <p className="mt-1 font-mono text-[10.5px] font-semibold uppercase tracking-wide text-ink/40">
+            {mode === 'gnani' ? 'Gnani Prisma speech' : mode === 'browser' ? 'Browser speech' : mode === 'type' ? 'Typing' : 'Starting…'}
           </p>
         </div>
+
+        {error && (
+          <div className="mx-auto mt-4 max-w-[520px] border-2 border-ink bg-lemon p-3 text-left text-[13px] font-bold leading-relaxed">
+            {error}
+          </div>
+        )}
 
         {micBlocked && (
           <div className="mx-auto mt-4 max-w-[520px] border-2 border-ink bg-lemon p-3 text-left">
@@ -100,19 +212,21 @@ export default function Listening({ onDone, onBack }: { onDone: () => void; onBa
           </div>
         )}
 
-        {micBlocked || showType ? (
+        {noSpeech || showType ? (
           <div className="mx-auto mt-4 flex max-w-[520px] gap-2">
             <input
               value={typedList}
               onChange={(e) => setTypedList(e.target.value)}
+              onKeyDown={(e) => { if (e.key === 'Enter' && typedList.trim()) onDone(typedList.trim()) }}
               placeholder="Type your list — e.g. 2 kilos atta, 1 litre milk, 1 kilo onions"
               className="min-w-0 flex-1 border-2 border-ink bg-white px-3 py-2.5 text-sm font-semibold"
               aria-label="Type your grocery list"
             />
             <button
               type="button"
-              onClick={onDone}
-              className="shrink-0 border-2 border-ink bg-gold px-4 py-2.5 font-display text-sm font-extrabold text-ink"
+              onClick={() => typedList.trim() && onDone(typedList.trim())}
+              disabled={!typedList.trim()}
+              className="shrink-0 border-2 border-ink bg-gold px-4 disabled:opacity-40 py-2.5 font-display text-sm font-extrabold text-ink"
             >
               Use this list
             </button>
@@ -128,30 +242,31 @@ export default function Listening({ onDone, onBack }: { onDone: () => void; onBa
         )}
 
         <div className="mt-5 flex flex-wrap justify-center gap-2.5">
-          {!stopped ? (
+          {noSpeech ? null : !stopped ? (
             <button
               type="button"
-              onClick={() => { setListening(false); setStopped(true) }}
+              onClick={finish}
               className="border-2 border-ink bg-ink px-6 py-3 font-display text-sm font-extrabold text-white"
             >
               Done speaking
             </button>
-          ) : (
+          ) : canResume && (
             <button
               type="button"
-              onClick={() => { setListening(true); setStopped(false) }}
+              onClick={resume}
               className="border-2 border-ink bg-white px-6 py-3 font-display text-sm font-extrabold text-ink"
             >
               Keep listening
             </button>
           )}
-          {stopped && (
+          {stopped && !noSpeech && (
             <button
               type="button"
-              onClick={onDone}
-              className="border-2 border-ink bg-gold px-6 py-3 font-display text-sm font-extrabold text-ink shadow-[4px_4px_0_#1C1917]"
+              onClick={() => onDone(heard)}
+              disabled={busy || !heard}
+              className="border-2 border-ink bg-gold px-6 py-3 font-display text-sm font-extrabold text-ink shadow-[4px_4px_0_#1C1917] disabled:opacity-40"
             >
-              Check my list
+              {busy ? 'Understanding…' : 'Check my list'}
             </button>
           )}
         </div>

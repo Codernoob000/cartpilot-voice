@@ -57,7 +57,7 @@ function loadDataset(filePath: string): Record<string, string>[] {
 }
 
 const here = path.dirname(fileURLToPath(import.meta.url));
-const datasetDir = path.resolve(here, "../../../dataset");
+const datasetDir = path.resolve(here, "../../supabase/seed");
 
 const blinkitRows = loadDataset(path.join(datasetDir, "blinkit_dataset.csv"));
 const instamartRows = loadDataset(path.join(datasetDir, "instamart_dataset.csv"));
