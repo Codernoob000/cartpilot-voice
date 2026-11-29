@@ -84,10 +84,19 @@ const serverReason: ReasonFetcher = async (payload) => {
 
 // ---------- engine steps ----------
 
+/** Below this, a match is a guess (e.g. "iphone charger" -> "moong whole" at 0.32); real
+ *  misspellings ("biskut", "millk", "gothamapindi") score 0.6+. Guesses start as "skipped". */
+const MIN_MATCH = 0.5;
+
 /** Transcript -> matched catalogue items (for the Verification screen). */
 export async function analyse(transcript: string): Promise<MatchedItem[]> {
   const products = await getProducts();
-  return matchItems(parseTranscript(transcript), products);
+  const spoken = parseTranscript(transcript);
+  return matchItems(spoken, products).map((m, i) =>
+    m.productId > 0 && m.confidence < MIN_MATCH
+      ? { ...m, productId: 0, productCode: "", name: spoken[i].name, confidence: 0, needsVerification: true }
+      : m,
+  );
 }
 
 export interface SingleShopTotal { shop: string; totalPaise: number }

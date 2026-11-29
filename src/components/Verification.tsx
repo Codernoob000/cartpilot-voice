@@ -29,6 +29,7 @@ export default function Verification({
 
   const pickCandidate = (idx: number, productId: number) => {
     const it = items![idx]
+    if (productId === 0) { update(idx, { productId: 0, productCode: '', needsVerification: true }); return }
     const c = it.candidates.find((x) => x.productId === productId)
     if (c) update(idx, { productId: c.productId, productCode: c.productCode, name: c.name, unit: c.unit, confidence: c.confidence, needsVerification: false })
   }
@@ -112,13 +113,14 @@ export default function Verification({
                         />
                         <span className="ml-1">{UNIT_LABEL[item.unit] ?? item.unit}</span>
                       </label>
-                      {item.candidates.length > 1 && (
+                      {(item.candidates.length > 1 || missing) && item.candidates.length > 0 && (
                         <select
                           value={item.productId}
                           onChange={(e) => pickCandidate(idx, Number(e.target.value))}
                           className="border-2 border-ink bg-white px-2 py-1 text-[13px] font-semibold"
                           aria-label={`Which product for ${item.name}`}
                         >
+                          {missing && <option value={0}>Skip — not sold here</option>}
                           {item.candidates.map((c) => (
                             <option key={c.productId} value={c.productId}>{cap(c.name)} ({c.unit})</option>
                           ))}
