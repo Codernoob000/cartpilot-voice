@@ -15,9 +15,9 @@ type Recognition = {
   lang: string
   continuous: boolean
   interimResults: boolean
-  onresult: ((e: { results: ArrayLike<ArrayLike<{ transcript: string }>> }) => void) | null
+  onresult: ((e: { resultIndex: number; results: ArrayLike<ArrayLike<{ transcript: string }> & { isFinal: boolean }> }) => void) | null
   onend: (() => void) | null
-  onerror: (() => void) | null
+  onerror: ((e: { error: string }) => void) | null
   start: () => void
   stop: () => void
 }
@@ -42,6 +42,10 @@ export default function Listening({ onDone, onBack }: { onDone: (transcript: str
   const recorderRef = useRef<MediaRecorder | null>(null)
   const recognitionRef = useRef<Recognition | null>(null)
   const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null)
+  // Browser speech: Chrome ends a session after a few silent seconds, so keep restarting
+  // while the user still wants to talk, and keep the words from earlier sessions.
+  const wantRef = useRef(false)
+  const finalRef = useRef('')
 
   // --- MIC PERMISSION + pick the speech engine when this screen opens ---
   useEffect(() => {
@@ -82,13 +86,37 @@ export default function Listening({ onDone, onBack }: { onDone: (transcript: str
       }
       const recog = makeRecognition()
       if (recog) {
+        // Release our permission stream so the speech engine gets the mic to itself.
+        stream.getTracks().forEach((t) => t.stop())
+        streamRef.current = null
         recog.lang = 'en-IN'
         recog.continuous = true
         recog.interimResults = true
         recog.onresult = (e) => {
-          setHeard(Array.from(e.results).map((r) => r[0]?.transcript ?? '').join(' ').trim())
+          let interim = ''
+          for (let i = e.resultIndex; i < e.results.length; i++) {
+            const r = e.results[i]
+            if (r.isFinal) finalRef.current += ` ${r[0]?.transcript ?? ''}`
+            else interim += ` ${r[0]?.transcript ?? ''}`
+          }
+          setHeard(`${finalRef.current} ${interim}`.replace(/\s+/g, ' ').trim())
         }
-        recog.onerror = () => { setError('Browser speech stopped. You can type your list instead.') }
+        recog.onerror = (e) => {
+          if (e.error === 'no-speech' || e.error === 'aborted') return // onend restarts it
+          wantRef.current = false
+          setShowType(true)
+          setError(
+            e.error === 'not-allowed' || e.error === 'service-not-allowed'
+              ? 'The browser blocked speech recognition for this site. Allow the microphone (lock icon in the address bar) and reload, or type your list.'
+              : e.error === 'network'
+                ? 'The browser could not reach its speech service (it needs internet; some networks, VPNs and Brave block it). Type your list instead.'
+                : `Browser speech failed (${e.error}). Type your list instead.`,
+          )
+        }
+        recog.onend = () => {
+          if (wantRef.current) { try { recog.start() } catch { /* already restarting */ } }
+        }
+        wantRef.current = true
         recog.start()
         recognitionRef.current = recog
         setMode('browser')
@@ -99,6 +127,7 @@ export default function Listening({ onDone, onBack }: { onDone: (transcript: str
 
     return () => {
       cancelled = true
+      wantRef.current = false
       if (timerRef.current) clearTimeout(timerRef.current)
       const rec = recorderRef.current
       if (rec && rec.state !== 'inactive') { rec.onstop = null; rec.stop() }
@@ -108,23 +137,35 @@ export default function Listening({ onDone, onBack }: { onDone: (transcript: str
   }, [])
 
   const pause = () => {
+    wantRef.current = false
     setListening(false)
     if (recorderRef.current?.state === 'recording') recorderRef.current.pause()
     recognitionRef.current?.stop()
   }
   const resume = () => {
+    setError('')
     setListening(true)
     setStopped(false)
     if (recorderRef.current?.state === 'paused') recorderRef.current.resume()
-    if (mode === 'browser') { try { recognitionRef.current?.start() } catch { /* already running */ } }
+    if (mode === 'browser') { wantRef.current = true; try { recognitionRef.current?.start() } catch { /* already running */ } }
   }
   const finish = () => {
+    wantRef.current = false
     setListening(false)
     setStopped(true)
     if (timerRef.current) clearTimeout(timerRef.current)
     const rec = recorderRef.current
     if (rec && rec.state !== 'inactive') rec.stop()
     recognitionRef.current?.stop()
+    if (mode === 'browser') {
+      // Last words arrive just after stop(); if still nothing, offer typing.
+      setTimeout(() => {
+        if (!finalRef.current.trim()) {
+          setError('We did not catch any words. Tap "Keep listening" and speak again, or type your list.')
+          setShowType(true)
+        }
+      }, 1200)
+    }
   }
 
   const micBlocked = micState === 'denied' || micState === 'unavailable'
