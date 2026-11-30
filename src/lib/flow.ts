@@ -14,7 +14,10 @@ import type { MatchedItem, Proposal, ReasonFetcher, Shop } from "../engine/index
 import { getFees, getOffers, getPrices, getProducts, getShops } from "./catalog.ts";
 
 const viteEnv = (import.meta as unknown as { env?: Record<string, string | undefined> }).env;
-export const VOICE_URL = (viteEnv?.VITE_VOICE_URL || "http://localhost:8787").replace(/\/$/, "");
+// VITE_VOICE_URL set (Docker / local) -> that voice server. Not set: on localhost use the
+// local server, anywhere else (Vercel) use the same site's /api functions.
+const onLocalhost = typeof location !== "undefined" && /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+export const VOICE_URL = (viteEnv?.VITE_VOICE_URL || (onLocalhost ? "http://localhost:8787" : "")).replace(/\/$/, "");
 
 export const rupees = (paise: number) => `₹${Math.round(paise / 100)}`;
 
@@ -30,8 +33,40 @@ export async function voiceStatus(): Promise<VoiceStatus> {
   return { gnani: false, timbre: false, gemini: false };
 }
 
+/** Browser recording (webm/ogg/mp4) -> 16 kHz mono 16-bit WAV, so no server needs ffmpeg. */
+async function toWav16k(audio: Blob): Promise<Blob> {
+  const Ctx = window.AudioContext ?? (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext;
+  const ctx = new Ctx();
+  try {
+    const decoded = await ctx.decodeAudioData(await audio.arrayBuffer());
+    const rate = 16000;
+    const offline = new OfflineAudioContext(1, Math.max(1, Math.ceil(decoded.duration * rate)), rate);
+    const src = offline.createBufferSource();
+    src.buffer = decoded;
+    src.connect(offline.destination);
+    src.start();
+    const pcm = (await offline.startRendering()).getChannelData(0);
+    const buf = new ArrayBuffer(44 + pcm.length * 2);
+    const v = new DataView(buf);
+    const str = (o: number, t: string) => { for (let i = 0; i < t.length; i++) v.setUint8(o + i, t.charCodeAt(i)); };
+    str(0, "RIFF"); v.setUint32(4, 36 + pcm.length * 2, true); str(8, "WAVE");
+    str(12, "fmt "); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
+    v.setUint32(24, rate, true); v.setUint32(28, rate * 2, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true);
+    str(36, "data"); v.setUint32(40, pcm.length * 2, true);
+    for (let i = 0; i < pcm.length; i++) {
+      const x = Math.max(-1, Math.min(1, pcm[i]));
+      v.setInt16(44 + i * 2, x < 0 ? x * 0x8000 : x * 0x7fff, true);
+    }
+    return new Blob([buf], { type: "audio/wav" });
+  } finally {
+    void ctx.close();
+  }
+}
+
 /** Recorded audio -> text via Gnani Prisma. Throws with a readable message on failure. */
-export async function transcribe(audio: Blob): Promise<string> {
+export async function transcribe(recording: Blob): Promise<string> {
+  // Convert in the browser; if that fails, send the original (the Docker server can convert it).
+  const audio = await toWav16k(recording).catch(() => recording);
   const r = await fetch(`${VOICE_URL}/api/stt`, {
     method: "POST",
     headers: { "Content-Type": audio.type || "application/octet-stream" },

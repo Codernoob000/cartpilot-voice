@@ -2,6 +2,6 @@
 FROM node:20-alpine
 RUN apk add --no-cache ffmpeg
 WORKDIR /srv
-COPY package.json voice.js ./
+COPY package.json voice.js handlers.js ./
 EXPOSE 8787
 CMD ["node", "voice.js"]

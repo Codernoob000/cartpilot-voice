@@ -73,8 +73,14 @@ const voice = await fetch(`${import.meta.env.VITE_VOICE_URL}/api/voice/status`).
 
 ## Voice server
 
-`docker compose up` runs it on `:8787`, or `node server/voice.js` locally. Keys go in `server/.env` only
-(see `server/.env.example`); every key is optional.
+The routes live in `server/handlers.js` and run in two places:
+
+- **Local / Docker:** `docker compose up` (or `node server/voice.js`) on `:8787`. Keys in `server/.env`.
+- **Vercel:** `api/*.js` serverless functions on the same site. Keys as Vercel env vars of type
+  **Secret** (`GNANI_API_KEY`, `GEMINI_API_KEY`), never `VITE_*`.
+
+Every key is optional. The browser converts recordings to 16 kHz WAV before upload, so no ffmpeg is
+needed on Vercel (Docker still has it as a backup).
 
 | Route | Body | Reply |
 |---|---|---|
