@@ -16,8 +16,10 @@ function cfg() {
     gnaniKey,
     sttUrl: env("GNANI_STT_URL") || "https://api.vachana.ai/stt/v3",
     sttModel: env("GNANI_STT_MODEL") || "prisma-v3.0",
-    // Prisma v3.0 takes 1–4 comma-separated codes, so mixed English/Hindi/Telugu lists work.
-    sttLanguage: env("GNANI_LANGUAGE") || "en-IN,hi-IN,te-IN",
+    // en-IN still understands Hindi/Telugu speech but writes it in Latin letters
+    // ("do kilo aata", "palu"), which is what the engine matches. With "en-IN,hi-IN,te-IN"
+    // Gnani switches to Devanagari/Telugu script and the engine finds nothing.
+    sttLanguage: env("GNANI_LANGUAGE") || "en-IN",
     timbreKey: env("TIMBRE_API_KEY") || gnaniKey,
     ttsUrl: env("TIMBRE_TTS_URL") || "https://api.vachana.ai/api/v1/tts/inference",
     ttsModel: env("TIMBRE_MODEL") || "timbre-v2.5",
