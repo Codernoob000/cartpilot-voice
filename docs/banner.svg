@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="150" viewBox="0 0 960 150">
+  <rect x="1" y="1" width="958" height="148" fill="#ffffff" stroke="#1C1917" stroke-width="2"/>
+  <rect x="0" y="0" width="150" height="150" fill="#f8ed43"/>
+  <line x1="150" y1="0" x2="150" y2="150" stroke="#1C1917" stroke-width="2"/>
+  <g transform="translate(27,27) scale(2)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 7h5l3.2 24.2a2.5 2.5 0 0 0 2.5 2.2h20.4a2.5 2.5 0 0 0 2.5-2L40.5 13H11" stroke="#1C1917" stroke-width="2.2"/>
+    <polyline points="14,22 20,22 22.5,16.5 26,27 28.5,22 35,22" stroke="#1f7a74" stroke-width="3.4"/>
+    <circle cx="17" cy="40" r="2.6" fill="#1C1917" stroke="none"/>
+    <circle cx="33" cy="40" r="2.6" fill="#1C1917" stroke="none"/>
+  </g>
+  <text x="180" y="70" font-family="Archivo, Arial, sans-serif" font-size="46" font-weight="700" fill="#1C1917">CartPilot Voice</text>
+  <text x="180" y="112" font-family="Manrope, Arial, sans-serif" font-size="21" fill="#5c564e">Speak your grocery list. We find the <tspan font-weight="700" fill="#1f7a74">lowest total</tspan>.</text>
+</svg>

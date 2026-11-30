@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#1C1917"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="960" height="600" fill="#ffffff"/>
+  <text x="20" y="34" font-family="Manrope, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2.5" fill="#5c564e">ARCHITECTURE</text>
+
+  <!-- You -->
+  <rect x="25" y="85" width="170" height="90" fill="#1C1917"/>
+  <rect x="20" y="80" width="170" height="90" fill="#f8ed43" stroke="#1C1917" stroke-width="2"/>
+  <text x="105" y="120" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="20" font-weight="700" fill="#1C1917">You</text>
+  <text x="105" y="148" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="13" fill="#1C1917">speak or type the list</text>
+
+  <!-- Web app -->
+  <rect x="315" y="85" width="250" height="110" fill="#1C1917"/>
+  <rect x="310" y="80" width="250" height="110" fill="#ffffff" stroke="#1C1917" stroke-width="2"/>
+  <text x="435" y="116" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="20" font-weight="700" fill="#1C1917">Web app</text>
+  <text x="435" y="142" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="13" fill="#1C1917">React 19 · Vite · Tailwind</text>
+  <text x="435" y="164" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="13" fill="#5c564e">five screens, one flow</text>
+
+  <!-- Engine -->
+  <rect x="655" y="85" width="290" height="110" fill="#1C1917"/>
+  <rect x="650" y="80" width="290" height="110" fill="#ffffff" stroke="#1C1917" stroke-width="2"/>
+  <text x="795" y="116" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="19" font-weight="700" fill="#1C1917">Engine — pure TypeScript</text>
+  <text x="795" y="142" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="13" fill="#1C1917">parse · match · optimise · verify · reason</text>
+  <text x="795" y="164" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="13" fill="#5c564e">all money in integer paise</text>
+
+  <!-- Arrows, row 1 -->
+  <line x1="190" y1="135" x2="306" y2="135" stroke="#1C1917" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="248" y="122" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="12" fill="#5c564e">voice or typed list</text>
+  <line x1="560" y1="135" x2="646" y2="135" stroke="#1C1917" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="603" y="122" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="12" fill="#5c564e">to price</text>
+
+  <!-- Voice server -->
+  <rect x="315" y="295" width="250" height="120" fill="#1C1917"/>
+  <rect x="310" y="290" width="250" height="120" fill="#ffffff" stroke="#1C1917" stroke-width="2"/>
+  <text x="435" y="324" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="19" font-weight="700" fill="#1C1917">Voice server</text>
+  <text x="435" y="348" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="13" fill="#1C1917">Node 20 · port 8787</text>
+  <text x="435" y="370" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="13" fill="#1C1917">Gnani STT · Timbre TTS</text>
+  <text x="435" y="392" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="13" fill="#5c564e">Gemini writes the reason</text>
+
+  <!-- Price data -->
+  <rect x="655" y="295" width="290" height="120" fill="#1C1917"/>
+  <rect x="650" y="290" width="290" height="120" fill="#ffffff" stroke="#1C1917" stroke-width="2"/>
+  <text x="795" y="324" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="19" font-weight="700" fill="#1C1917">Price data</text>
+  <text x="795" y="348" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="13" fill="#1C1917">Supabase Postgres</text>
+  <text x="795" y="370" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="13" fill="#1C1917">300 products · 900 prices · fees</text>
+  <text x="795" y="392" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="13" fill="#5c564e">bundled copy works offline</text>
+
+  <!-- Vertical two-way arrows -->
+  <line x1="435" y1="190" x2="435" y2="286" stroke="#1C1917" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <text x="447" y="242" font-family="Manrope, Arial, sans-serif" font-size="12" fill="#5c564e">audio / transcript</text>
+  <line x1="795" y1="190" x2="795" y2="286" stroke="#1C1917" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <text x="783" y="242" text-anchor="end" font-family="Manrope, Arial, sans-serif" font-size="12" fill="#5c564e">prices + fees</text>
+
+  <!-- Proposal path: web app -> approval -->
+  <path d="M380,190 V240 H165 V476" fill="none" stroke="#1C1917" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="272" y="228" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="12" fill="#5c564e">proposal</text>
+
+  <!-- Approval -->
+  <rect x="25" y="485" width="290" height="100" fill="#1C1917"/>
+  <rect x="20" y="480" width="290" height="100" fill="#62c6bf" stroke="#1C1917" stroke-width="2"/>
+  <text x="165" y="518" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="19" font-weight="700" fill="#1C1917">You approve</text>
+  <text x="165" y="544" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="13" fill="#1C1917">slide to confirm — nothing is ordered</text>
+
+  <!-- Carts -->
+  <rect x="355" y="485" width="290" height="100" fill="#1C1917"/>
+  <rect x="350" y="480" width="290" height="100" fill="#f8ed43" stroke="#1C1917" stroke-width="2"/>
+  <text x="495" y="518" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="19" font-weight="700" fill="#1C1917">Carts prepared</text>
+  <text x="495" y="544" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="13" fill="#1C1917">Blinkit + Instamart</text>
+  <text x="495" y="566" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="13" fill="#1C1917">you pay in the shop apps</text>
+
+  <!-- Arrow Approval -> Carts -->
+  <line x1="310" y1="530" x2="346" y2="530" stroke="#1C1917" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="328" y="518" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="12" fill="#5c564e">yes</text>
+
+  <!-- Never pays note -->
+  <text x="795" y="518" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="15" font-weight="700" fill="#1C1917">The app never pays.</text>
+  <text x="795" y="542" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="13" fill="#5c564e">No payment code in the repo.</text>
+</svg>

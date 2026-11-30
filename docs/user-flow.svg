@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240">
+  <rect x="0" y="0" width="960" height="240" fill="#ffffff"/>
+  <text x="0" y="24" font-family="Manrope, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2.5" fill="#5c564e">HOW IT WORKS</text>
+
+  <!-- Step 1 -->
+  <rect x="4" y="44" width="160" height="170" fill="#1C1917"/>
+  <rect x="0" y="40" width="160" height="170" fill="#ffffff" stroke="#1C1917" stroke-width="2"/>
+  <rect x="0" y="40" width="160" height="44" fill="#f8ed43"/>
+  <line x1="0" y1="84" x2="160" y2="84" stroke="#1C1917" stroke-width="2"/>
+  <text x="80" y="72" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="26" font-weight="700" fill="#1C1917">1</text>
+  <text x="80" y="118" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C1917">Speak</text>
+  <text x="80" y="144" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="12" fill="#5c564e">Say the list in</text>
+  <text x="80" y="162" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="12" fill="#5c564e">your own language</text>
+
+  <!-- Step 2 -->
+  <rect x="204" y="44" width="160" height="170" fill="#1C1917"/>
+  <rect x="200" y="40" width="160" height="170" fill="#ffffff" stroke="#1C1917" stroke-width="2"/>
+  <rect x="200" y="40" width="160" height="44" fill="#f8ed43"/>
+  <line x1="200" y1="84" x2="360" y2="84" stroke="#1C1917" stroke-width="2"/>
+  <text x="280" y="72" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="26" font-weight="700" fill="#1C1917">2</text>
+  <text x="280" y="118" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C1917">Check</text>
+  <text x="280" y="144" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="12" fill="#5c564e">See what it heard,</text>
+  <text x="280" y="162" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="12" fill="#5c564e">fix anything wrong</text>
+
+  <!-- Step 3 -->
+  <rect x="404" y="44" width="160" height="170" fill="#1C1917"/>
+  <rect x="400" y="40" width="160" height="170" fill="#ffffff" stroke="#1C1917" stroke-width="2"/>
+  <rect x="400" y="40" width="160" height="44" fill="#f8ed43"/>
+  <line x1="400" y1="84" x2="560" y2="84" stroke="#1C1917" stroke-width="2"/>
+  <text x="480" y="72" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="26" font-weight="700" fill="#1C1917">3</text>
+  <text x="480" y="118" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C1917">Compare</text>
+  <text x="480" y="144" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="12" fill="#5c564e">Priced on 3 shops,</text>
+  <text x="480" y="162" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="12" fill="#5c564e">fees included</text>
+
+  <!-- Step 4 -->
+  <rect x="604" y="44" width="160" height="170" fill="#1C1917"/>
+  <rect x="600" y="40" width="160" height="170" fill="#ffffff" stroke="#1C1917" stroke-width="2"/>
+  <rect x="600" y="40" width="160" height="44" fill="#f8ed43"/>
+  <line x1="600" y1="84" x2="760" y2="84" stroke="#1C1917" stroke-width="2"/>
+  <text x="680" y="72" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="26" font-weight="700" fill="#1C1917">4</text>
+  <text x="680" y="118" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C1917">Proposal</text>
+  <text x="680" y="144" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="12" fill="#5c564e">Cheapest total, with</text>
+  <text x="680" y="162" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="12" fill="#5c564e">proof per shop</text>
+
+  <!-- Step 5 -->
+  <rect x="804" y="44" width="160" height="170" fill="#1C1917"/>
+  <rect x="800" y="40" width="160" height="170" fill="#ffffff" stroke="#1C1917" stroke-width="2"/>
+  <rect x="800" y="40" width="160" height="44" fill="#62c6bf"/>
+  <line x1="800" y1="84" x2="960" y2="84" stroke="#1C1917" stroke-width="2"/>
+  <text x="880" y="72" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="26" font-weight="700" fill="#1C1917">5</text>
+  <text x="880" y="118" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C1917">Approve</text>
+  <text x="880" y="144" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="12" fill="#5c564e">Slide to confirm —</text>
+  <text x="880" y="162" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="12" fill="#5c564e">carts prepared</text>
+
+  <!-- Arrows between cards -->
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#1C1917"/>
+    </marker>
+  </defs>
+  <line x1="164" y1="125" x2="196" y2="125" stroke="#1C1917" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="364" y1="125" x2="396" y2="125" stroke="#1C1917" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="564" y1="125" x2="596" y2="125" stroke="#1C1917" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="764" y1="125" x2="796" y2="125" stroke="#1C1917" stroke-width="2" marker-end="url(#arrow)"/>
+</svg>
