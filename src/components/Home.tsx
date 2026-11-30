@@ -234,7 +234,7 @@ export default function Home({ onStart }: { onStart: () => void }) {
           </div>
 
           <p className="mt-4 border-2 border-ink bg-[#fdfcf6] px-3 py-2 font-mono text-xs font-semibold">
-            GitHub: GitHub URL
+            GitHub: https://github.com/Codernoob000/cartpilot-voice
           </p>
         </section>
       </div>
