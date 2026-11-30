@@ -37,15 +37,15 @@ This is a sample run of the app on its mock catalog, not a benchmark.
 
 The five screens, in order. Taken from the running app (localhost, 28 Nov 2026).
 
-![Home — "Say your grocery list. We find the lowest total."](docs/screenshots/1-home.png)
+![Home — "Say your grocery list. We find the lowest total."](docs/1-home.png)
 
-![Listening — the waveform ring around the Pulse Cart while you speak.](docs/screenshots/2-listening.png)
+![Listening — the waveform ring around the Pulse Cart while you speak.](docs/2-listening.png)
 
-![Verification — what the app heard. Tap any item to fix it before anything is priced.](docs/screenshots/3-verification.png)
+![Verification — what the app heard. Tap any item to fix it before anything is priced.](docs/3-verification.png)
 
-![Checking — one shop at a time: prices, delivery fee and offers, then a double-check.](docs/screenshots/4-checking.png)
+![Checking — one shop at a time: prices, delivery fee and offers, then a double-check.](docs/4-checking.png)
 
-![Proposal — lowest total ₹412, you save ₹18, slide to confirm.](docs/screenshots/5-proposal.png)
+![Proposal — lowest total ₹412, you save ₹18, slide to confirm.](docs/5-proposal.png)
 
 ## How it works
 
