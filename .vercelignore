@@ -1,0 +1,7 @@
+# Never upload local secrets or build output with the Vercel CLI
+.env
+.env.*
+!.env.example
+server/.env
+node_modules
+dist
