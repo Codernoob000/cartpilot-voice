@@ -234,7 +234,15 @@ export default function Home({ onStart }: { onStart: () => void }) {
           </div>
 
           <p className="mt-4 border-2 border-ink bg-[#fdfcf6] px-3 py-2 font-mono text-xs font-semibold">
-            GitHub: https://github.com/Codernoob000/cartpilot-voice
+            GitHub:{' '}
+            <a
+              href="https://github.com/Codernoob000/cartpilot-voice"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline hover:text-venice-dark"
+            >
+              github.com/Codernoob000/cartpilot-voice
+            </a>
           </p>
         </section>
       </div>
